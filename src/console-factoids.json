@@ -1,0 +1,198 @@
+[
+  {
+    "description": "Cost of a Data Breach Report 2023",
+    "source": "IBM, 2024"
+  },
+  {
+    "description": "Nearly half of small and mid-size businesses (SMBs) in North America lack a cyberattack incident response plan.",
+    "source": "MSSP Alert News, 2023"
+  },
+  {
+    "description": "The IT skills gap is only getting wider in 2024 and there is more demand than ever to recruit the best skills.",
+    "source": "Tectrade, 2024"
+  },
+  {
+    "description": "Gartner Forecasts Worldwide IT Spending to Grow 5.5% in 2023",
+    "source": "Gartner, 2023"
+  },
+  {
+    "description": "Gartner Forecasts Worldwide Public Cloud End-User Spending to Reach $679 Billion in 2024",
+    "source": "Gartner, 2023"
+  },
+  {
+    "description": "Deloitte Outsourcing Survey (2016), employers are using the cloud to: Accelerate To Value, Reduce Implementation Times and Improve Functionality.",
+    "source": "Deloitte"
+  },
+  {
+    "description": "59% Of Workers Think That Their Organization Has Been Too Slow At Delivering Apps For The Workplace.",
+    "source": "Staffbase"
+  },
+  {
+    "description": "71% Spend Over Two Hours A Week Accessing Company Information On Mobile.​",
+    "source": "Fierce Mobile IT"
+  },
+  {
+    "description": "Remote Work Statistics And Trends In 2024",
+    "source": "Forbes, 2024"
+  },
+  {
+    "description": "2024 Predictions: Mass Migration From The Cloud To The Edge",
+    "source": "Forbes, 2024"
+  },
+  {
+    "description": "Microsoft, OpenAI reveal ChatGPT use by state-sponsored hackers.",
+    "source": "SC Media, 2024"
+  },
+  {
+    "description": "Data loss can have serious implications for businesses. Despite this, a surprising number of businesses don’t have a recovery plan.",
+    "source": "Comparitech, 2024"
+  },
+  {
+    "description": "23% of businesses never test their disaster recovery plan.",
+    "source": "Spiceworks"
+  },
+  {
+    "description": "Top Cyber Risk Trends That Must Be on Your Radar in 2024",
+    "source": "Metricstream, 2024"
+  },
+  {
+    "description": "75% of business executives claim they want to outsource IT services.",
+    "source": "Blackbear, 2023"
+  },
+  {
+    "description": "Wi-Fi authentication bypass vulnerabilities found in open source software could expose many enterprise and home networks to attacks.",
+    "source": "SecurityWeek, 2024"
+  },
+  {
+    "description": "An older, but relevant article: Don’t “Blow Off” Cybersecurity",
+    "source": "The Grapevine Magazine, 2021"
+  },
+  {
+    "description": "How Nation-State Actors Target Your Business: New Research Exposes Major SaaS Vulnerabilities.",
+    "source": "The Hacker News, 2024"
+  },
+  {
+    "description": "Southern Water cyberattack expected to hit hundreds of thousands of customers.",
+    "source": "The Register, 2024"
+  },
+  {
+    "description": "Prudential Financial Discloses Data Breach",
+    "source": "SecurityWeek, 2024"
+  },
+  {
+    "description": "New macOS Backdoor Linked to Prominent Ransomware Groups.",
+    "source": "SecurityWeek, 2024"
+  },
+  {
+    "description": "Chicago children’s hospital confirms cyberattack, continues to provide care.",
+    "source": "CybersecurityDive, 2024"
+  },
+  {
+    "description": "Infosys subsidiary named as source of Bank of America data leak.",
+    "source": "The Register, 2024"
+  },
+  {
+    "description": "Global cybercrime damage predicted to hit $10.5 trillion annually by 2025",
+    "source": "Cybersecurity Ventures, 2023"
+  },
+  {
+    "description": "Global cybersecurity spending will exceed $1.75 trillion cumulatively from 2021-2025",
+    "source": "Cybersecurity Ventures, 2023"
+  },
+  {
+    "description": "The world will have 3.5 million unfilled cybersecurity jobs in 2023",
+    "source": "Cybersecurity Ventures, 2023"
+  },
+  {
+    "description": "Global ransomware damage costs are predicted to exceed $265 billion by 2031",
+    "source": "Cybersecurity Ventures, 2023"
+  },
+  {
+    "description": "The cyberinsurance market is predicted to hit $14.8 billion annually by 2025",
+    "source": "Cybersecurity Ventures, 2023"
+  },
+  {
+    "description": "Cryptocrime is predicted to cost the world $30 billion annually by 2025",
+    "source": "Cybersecurity Ventures, 2023"
+  },
+  {
+    "description": "Why SMB Cybersecurity May Be Changing for the Better",
+    "source": "SecurityIntelligence, 2023"
+  },
+  {
+    "description": "Ransomware Payments Exceed $1 Billion in 2023, Hitting Record High After 2022 Decline.",
+    "source": "Chainalysis, 2024"
+  },
+  {
+    "description": "AT&T acknowledges data leak that hit 73 million current and former users.",
+    "source": "Arstechnica, 2024"
+  },
+  {
+    "description": "FCC gives telecom companies 7 days to alert authorities of discovered data breaches",
+    "source": "NextGov, 2024"
+  },
+  {
+    "description": "Threat actors leveraged a vulnerability in a “widely used software tool” to launch a cyberattack.",
+    "source": "Health IT Security, 2023"
+  },
+  {
+    "description": "Cybersecurity researchers have uncovered a sophisticated toolkit targeting Apple macOS systems.",
+    "source": "The Hacker News, 2023"
+  },
+  {
+    "description": "US federal government agencies have been hit in a global cyberattack that exploits a vulnerability in widely used software.",
+    "source": "CNN, 2023"
+  },
+  {
+    "description": "Global cybercrime costs to grow by 15 percent per year over the next three years, reaching $8 trillion USD globally this year and $10.5 trillion USD annually by 2025",
+    "source": "Cybersecurity Ventures"
+  },
+  {
+    "description": "In Q3 2023 phishing volumes increased by 173% compared to the previous quarter and malware volumes nearly set a record for the highest total of any quarter",
+    "source": "Vade Secure"
+  },
+  {
+    "description": "Zoom announced patches for seven vulnerabilities in its desktop and mobile applications, including a critical-severity bug in Windows software.",
+    "source": "SecurityWeek, 2024"
+  },
+  {
+    "description": "QNAP has disclosed and released fixes for two new vulnerabilities, one of them a zero-day discovered in early November 2023.",
+    "source": "The Register, 2024"
+  },
+  {
+    "description": "Cybercriminals are stealing Face ID scans to break into mobile banking accounts.",
+    "source": "The Register, 2024"
+  },
+  {
+    "description": "Your Mac Is Not Virus Proof. It Never Has Been.",
+    "source": "Gizmodo, 2024"
+  },
+  {
+    "description": "Ivanti discloses fifth vulnerability, doesn't credit researchers who found it.",
+    "source": "The Register, 2024"
+  },
+  {
+    "description": "Deepfake face swap attacks on ID verification systems up 704%.",
+    "source": "SC Media, 2024"
+  },
+  {
+    "description": "Chinese Hackers Using Deepfakes in Advanced Mobile Banking Malware Attacks",
+    "source": "The Hacker News, 2024"
+  },
+  {
+    "description": "Cybersecurity Tactics FinServ Institutions Can Bank On in 2024",
+    "source": "The Hacker News, 2024"
+  },
+  {
+    "description": "Proofpoint researchers identified the return of email-based Bumblebee malware attacking US businesses.",
+    "source": "Proofpoint, 2024"
+  },
+  {
+    "description": "Ransomware Attacks Increased by 68% in 2023 according to Malwarebytes' New \\\"2024 ThreatDown State of Malware Report\\\"",
+    "source": "PR Newswire, 2024"
+  },
+  {
+    "description": "The 10 Biggest Cloud Outages Of 2025: AWS, Google And Microsoft",
+    "source": "CRN, 2025"
+  }
+]

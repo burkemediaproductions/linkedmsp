@@ -1,0 +1,89 @@
+/* LinkedMSP V10: founded on approved V9, content unchanged. */
+/* Founder: gray full-bleed area, small white label overlapping John's image. */
+.lm-founder-section{background:var(--lm-gray);max-width:none;padding:50px max(4vw,24px) 110px}
+.lm-founder-section>.lm-section-title,.lm-founder-section>.lm-founder{max-width:1430px;margin-left:auto;margin-right:auto}
+.lm-founder-section>.lm-section-title{margin-bottom:64px}
+.lm-founder{grid-template-columns:minmax(300px,30%) minmax(0,1fr);gap:45px;align-items:center}
+.lm-founder-photo{position:relative;min-width:0;align-self:center}
+.lm-founder-photo>img{width:100%;height:auto;max-height:590px;object-fit:cover;display:block;border-radius:0;box-shadow:0 0 20px #42424270}
+.lm-founder-caption{position:absolute;bottom:-9px;left:26px;width:auto;max-width:calc(100% - 52px);min-width:158px;padding:12px 20px;background:#fff;color:#222;box-shadow:0 4px 15px #0002;display:flex;flex-direction:column;gap:8px}
+.lm-founder-caption h3{font-family:Raleway,Arial,sans-serif;font-weight:500;font-size:16px;color:#222;white-space:nowrap;margin:0}
+.lm-founder-caption h3:after{content:'';display:block;background:var(--lm-red);height:2px;width:90px;margin-top:7px}
+.lm-founder-caption p{font-family:Raleway,Arial,sans-serif;font-size:13px;margin:0;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.lm-founder-caption .lm-founder-linkedin{display:inline-flex;align-items:center;color:#0278b3;line-height:1;text-decoration:none;flex:none}
+.lm-founder-caption .lm-founder-linkedin:hover,.lm-founder-caption .lm-founder-linkedin:focus-visible{color:#02567e}
+.lm-founder-content{min-width:0}
+.lm-founder-box{background:white;box-shadow:none;padding:50px 38px}
+.lm-founder-box .rich ul{list-style:none;margin:20px 0 25px;padding:0}
+.lm-founder-box .rich li{list-style:none;position:relative;padding:11px 0 11px 35px;margin:0}
+.lm-founder-box .rich li:before{content:'';position:absolute;left:0;top:17px;width:18px;height:18px;background:url('/assets/bullet.webp') center/contain no-repeat}
+/* Cybersecurity six-part area: keep the warning icon fully visible on every screen. */
+.lm-service-body:has(.lm-cyber-intro){background:var(--lm-gray)}
+.lm-service-body .lm-cyber-intro{background:transparent;grid-template-columns:44% 56%;gap:0;align-items:stretch;isolation:isolate;margin-bottom:110px}
+.lm-service-body .lm-cyber-intro>.lm-feature-media{min-height:700px;padding:24px 26px 24px 0;display:flex;align-items:center;justify-content:center;z-index:1;overflow:visible}
+.lm-service-body .lm-cyber-intro>.lm-feature-media>img{width:100%;height:auto;max-height:620px;min-height:0;object-fit:contain;object-position:center center;transform:none;box-shadow:0 0 20px #42424255;background:transparent}
+.lm-service-body .lm-cyber-intro>.lm-feature-copy{background:#fff;padding:50px 40px;z-index:2;min-width:0}
+.lm-approach-links{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 9px}
+.lm-approach-links a .lm-approach-chevron{right:-8px}
+
+/* The Cost of Cyberattacks should match the live site's image-plus-overlay composition. */
+.lm-cyber-cost-section{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;background:#fff;max-width:1410px;margin:120px auto 110px;padding:55px 0;overflow:visible}
+.lm-cyber-cost-copy{padding:0 40px 0 85px}
+.lm-cyber-cost-copy h3,.lm-cyber-risk-copy h3{font-size:clamp(31px,2.6vw,46px);color:var(--lm-blue);margin:0 0 30px}
+.lm-cyber-cost-copy h3:after,.lm-cyber-risk-copy h3:after{content:'';display:block;width:100px;height:2px;background:var(--lm-red);margin:16px 0 0}
+.lm-cyber-cost-copy .rich,.lm-cyber-risk-copy .rich{font-size:17px;line-height:1.75}
+.lm-cyber-cost-media{position:relative;padding:0 35px 0 0;display:flex;justify-content:flex-end;align-items:flex-start;min-width:0}
+.lm-cyber-cost-media img{width:100%;height:auto;max-height:540px;object-fit:cover;box-shadow:0 0 20px #42424255;display:block}
+.lm-cyber-cost-fact{position:absolute;left:14%;bottom:-46px;background:#f2f2f2;padding:28px 26px 26px;max-width:530px;width:72%;box-shadow:0 8px 24px #0002;z-index:4}
+.lm-cyber-cost-fact p{margin:0;font-size:18px;line-height:1.55;color:#222}
+.lm-cyber-cost-rule{display:block;width:100px;height:2px;background:var(--lm-red);margin:22px 0 18px}
+.lm-cyber-cost-fact small{display:block;font-size:15px;font-style:italic;font-weight:700;color:var(--lm-blue)}
+
+/* Merge the quote into the You Can Reduce Your Risk section instead of using a standalone quote block. */
+.lm-cyber-risk-section{display:grid;grid-template-columns:44% 56%;align-items:center;gap:0;max-width:1410px;margin:140px auto 110px;overflow:visible}
+.lm-cyber-risk-media{padding:0 24px 0 0;min-width:0}
+.lm-cyber-risk-media img{width:100%;height:auto;max-height:540px;object-fit:cover;box-shadow:0 0 20px #42424255;display:block}
+.lm-cyber-risk-copy{background:#fff;padding:42px 40px 40px;min-width:0}
+.lm-cyber-risk-quote{font:600 clamp(33px,3.2vw,60px)/1.28 'Playfair Display',Georgia,serif;margin:0 0 30px;color:var(--lm-blue)}
+.lm-cyber-risk-quote em{font-style:italic}
+.lm-cyber-risk-quote:after{content:'';display:block;width:100px;height:2px;background:var(--lm-red);margin:22px 0 0}
+
+@media(max-width:1050px){
+ .lm-founder{grid-template-columns:minmax(230px,34%) minmax(0,1fr);gap:28px}
+ .lm-founder-box{padding:32px 27px}
+ .lm-service-body .lm-cyber-intro{grid-template-columns:42% 58%}
+ .lm-service-body .lm-cyber-intro>.lm-feature-media{padding-right:20px}
+ .lm-service-body .lm-cyber-intro>.lm-feature-media>img{max-height:500px}
+ .lm-cyber-cost-section{grid-template-columns:52% 48%;gap:26px;padding:42px 0 50px}
+ .lm-cyber-cost-copy{padding:0 26px 0 42px}
+ .lm-cyber-cost-fact{left:8%;width:82%;bottom:-38px}
+ .lm-cyber-risk-section{grid-template-columns:42% 58%;margin-top:120px}
+}
+@media(max-width:720px){
+ .lm-founder-section{padding:45px 0 75px}
+ .lm-founder-section>.lm-section-title{margin-bottom:42px}
+ .lm-founder{display:flex;flex-direction:column;gap:0;margin:0 20px}
+ .lm-founder-photo{width:100%;max-width:440px;align-self:center;z-index:2}
+ .lm-founder-photo>img{max-height:none;width:100%;height:auto}
+ .lm-founder-caption{left:18px;bottom:-12px;min-width:150px}
+ .lm-founder-content{width:100%;margin:0;z-index:1}
+ .lm-founder-box{padding:50px 24px 30px}
+ .lm-service-body .lm-cyber-intro{display:flex;flex-direction:column;min-height:0;gap:0}
+ .lm-service-body .lm-cyber-intro>.lm-feature-media{order:0!important;min-height:0;margin:0 12px 0 24px;padding:0;display:block;z-index:3}
+ .lm-service-body .lm-cyber-intro>.lm-feature-media>img{width:100%;height:auto;min-height:0;max-height:none;object-fit:contain;aspect-ratio:auto;transform:none;display:block}
+ .lm-service-body .lm-cyber-intro>.lm-feature-copy{order:1!important;margin:-14px 14px 0 20px;padding:35px 24px;z-index:2}
+ .lm-approach-links{display:flex;flex-direction:column;align-items:stretch;gap:0;margin:30px auto 40px;max-width:300px}
+ .lm-approach-links a{min-height:100px;padding:5px 10px 34px;display:flex;flex-direction:column;justify-content:flex-start}
+ .lm-approach-links a .lm-approach-chevron{position:absolute;top:auto;right:auto;bottom:5px;left:50%;transform:translateX(-50%) rotate(90deg);font-size:29px;line-height:1}
+ .lm-approach-links a:last-child{min-height:68px;padding-bottom:3px}
+ .lm-cyber-cost-section,.lm-cyber-risk-section{display:flex;flex-direction:column;gap:0;background:transparent;margin:65px 0 85px;padding:0 20px}
+ .lm-cyber-cost-media,.lm-cyber-risk-media{width:100%;padding:0;display:block}
+ .lm-cyber-cost-media img,.lm-cyber-risk-media img{width:100%;height:auto;max-height:none;display:block}
+ .lm-cyber-cost-fact{position:relative;left:auto;bottom:auto;width:auto;max-width:none;margin:-58px 18px 0 18px;padding:22px 20px 20px}
+ .lm-cyber-cost-fact p{font-size:17px}
+ .lm-cyber-cost-copy,.lm-cyber-risk-copy{background:#fff;width:100%;padding:34px 24px 24px}
+ .lm-cyber-cost-copy{padding-top:30px}
+ .lm-cyber-risk-copy{margin-top:0}
+ .lm-cyber-risk-quote{font-size:31px;margin-bottom:25px}
+ .lm-cyber-cost-copy h3,.lm-cyber-risk-copy h3{font-size:27px;margin-bottom:22px}
+}

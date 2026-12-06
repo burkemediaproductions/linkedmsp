@@ -1,0 +1,1151 @@
+{
+  "values": [
+    {
+      "id": "2188",
+      "title": "Security",
+      "slug": "security",
+      "html": "<p>Linked MSP helps you proactively monitor your cybersecurity by discovering new vulnerabilities quickly and suggesting ways to mitigate them before an attack. Linked MSP manages your cybersecurity for you and with you. We monitor your network, your systems and your various applications to identify threats. We observe the evolving threat environment and we make sure that your security controls are up-to-date and configured properly.</p>",
+      "image": "/wp-content/uploads/2025/04/Secuirty.webp",
+      "facts": [
+        {
+          "text": "Data loss can have serious implications for businesses. Despite this, a surprising number of businesses don’t have a recovery plan.",
+          "source": "Comparitech, 2024",
+          "url": "https://www.comparitech.com/data-recovery-software/disaster-recovery-data-loss-statistics/"
+        },
+        {
+          "text": "Why SMB Cybersecurity May Be Changing for the Better",
+          "source": "SecurityIntelligence, 2023",
+          "url": "https://securityintelligence.com/articles/why-smb-cybersecurity-changing-for-better/"
+        }
+      ],
+      "order": 1,
+      "group": ""
+    },
+    {
+      "id": "2187",
+      "title": "Vigilance",
+      "slug": "vigilance",
+      "html": "<p>From internet-facing servers, firewalls, computers, emails and even social media platforms, Linked MSP protects your company by employing the latest safeguards to monitor the vulnerable places where you can get attacked. Linked MSP also works closely with your 3rd party Auditor(s) and alerts you to issues that could become problems if not addressed.</p>",
+      "image": "/wp-content/uploads/2025/04/Vigilance.webp",
+      "facts": [
+        {
+          "text": "23% of businesses never test their disaster recovery plan.",
+          "source": "Spiceworks",
+          "url": "https://www.spiceworks.com/"
+        }
+      ],
+      "order": 2,
+      "group": ""
+    },
+    {
+      "id": "2186",
+      "title": "Compliance",
+      "slug": "compliance",
+      "html": "<p>Linked MSP helps you comply with rules and regulations (such as NIST, HIPAA and PCI) and prepares you for audits by working closely with your Qualified Security Assessor. We monitor both your perimeter and internal systems to protect personal data and payment information from malicious attacks.</p>",
+      "image": "/wp-content/uploads/2025/04/Compliance.webp",
+      "facts": [
+        {
+          "text": "Top Cyber Risk Trends That Must Be on Your Radar in 2024",
+          "source": "Metricstream, 2024",
+          "url": "https://www.metricstream.com/blog/cyber-risk-trends-2024.html#:~:text=Given%20the%20growing%20frequency%2C%20scale,a%2014.3%25%20increase%20from%202023."
+        }
+      ],
+      "order": 3,
+      "group": ""
+    },
+    {
+      "id": "2185",
+      "title": "Collaboration",
+      "slug": "collaboration",
+      "html": "<p>From supplementing your IT Team to special project needs Linked MSP has you covered with our collaborative Professionally Managed IT Services. As your partner, we work with you to ensure that you understand the issues and options available to maintain a strong IT system that can become a strategic asset for your business.</p>",
+      "image": "/wp-content/uploads/2025/04/Collaboration.webp",
+      "facts": [
+        {
+          "text": "75% of business executives claim they want to outsource IT services.",
+          "source": "Blackbear, 2023",
+          "url": "https://blackbear.global/blog/2023-it-outsourcing-trends-to-watch-in-2024/"
+        }
+      ],
+      "order": 4,
+      "group": ""
+    }
+  ],
+  "commitments": [
+    {
+      "id": "2191",
+      "title": "Bringing Enterprise Level Security to Small and Middle Market Clients",
+      "slug": "bringing-enterprise-level-security-to-small-and-middle-market-clients",
+      "html": "<p>Many IT providers grow quickly. They sell a great deal of new business, sign up many clients and achieve rapid entry into the IT services market, but they overcommit. We have witnessed that overcommitting almost always yields poor results. Our commitment is to establishing long term relationships with our clients.</p>",
+      "image": "/wp-content/uploads/2025/04/dfjhb38rb.jpg",
+      "facts": [],
+      "order": 1,
+      "group": ""
+    },
+    {
+      "id": "2192",
+      "title": "Hire, Train, and Employ",
+      "slug": "hire-train-and-employ",
+      "html": "<p>While there are many options for people who work in the IT Managed Service field, Linked MSP finds that only a very small number have the experience, capability and commitment to serve on our team. We seek to hire only those IT professionals who have the same passion as we do for protecting our clients’ vital IT interests, delivering unwavering customer service, and continuously training to stay abreast of the most important changes in our industry.</p>",
+      "image": "/wp-content/uploads/2025/04/nbdfouhfd_2bfg.jpg",
+      "facts": [],
+      "order": 2,
+      "group": ""
+    },
+    {
+      "id": "2190",
+      "title": "Never Overcommit",
+      "slug": "never-overcommit",
+      "html": "<p>Linked MSP brings enterprise-level cybersecurity protection to our small and middle market clients. We believe that most small companies are inadequately protected from cyberattacks. Rather than invest in cybersecurity strategies and plans that will provide strong levels of protection, we have seen too many companies settle for IT security solutions that are simply too insecure. That is why we founded Linked MSP on the simple premise that we were committed to finding ways to bring effective protection strategies to companies of ALL sizes. We fully understand the financial realities of small and smaller middle market companies. They do not want to OVERPAY for EXCESSIVE security, so we are diligent in developing solutions that are cost-efficient, while most importantly providing protection that is vital to our customers.</p>",
+      "image": "/wp-content/uploads/2025/04/fdjfb_3bfy.jpg",
+      "facts": [],
+      "order": 3,
+      "group": ""
+    }
+  ],
+  "reasons": [
+    {
+      "id": "2193",
+      "title": "Continuous Operations",
+      "slug": "continuous-operations",
+      "html": "<p>A capable Outsourced IT Department like Linked MSP proactively manages your current and future IT needs and challenges, ensuring that you have the support and the data you need. With the speed of business today, you cannot afford to have your operations interrupted because of data breaches or IT failures. Proactive IT management means that your outsourced IT partner is continuously monitoring your network and your critical devices to check for anything out of the norm that could impact your ability to access and manage information.</p>",
+      "image": "/wp-content/uploads/2025/04/dfjeiednb.jpg",
+      "facts": [
+        {
+          "text": "The 10 Biggest Cloud Outages Of 2025: AWS, Google And Microsoft",
+          "source": "CRN, 2025",
+          "url": "https://www.crn.com/news/cloud/2025/the-10-biggest-cloud-outages-of-2025-aws-google-and-microsoft?utm_campaign=Tech%20Times%20Emails&utm_medium=email&_hsenc=p2ANqtz--XG-mTCmm-Mvch__XjnIr8bCcUz54H-pBEh0If66wEPC9L76LcGAvEWi4J6AYKXLwfR7bFxg8mn6Uf2j83iKVAm-9WVkrjaWdn4h3u9ugqtmpLSAo&_hsmi=395340500&utm_content=395340500&utm_source=hs_email"
+        }
+      ],
+      "order": 1,
+      "group": ""
+    },
+    {
+      "id": "2201",
+      "title": "Responsive, Highly Capable Support",
+      "slug": "responsive-highly-capable-support",
+      "html": "<p>Inevitably something will go wrong. It could be a power outage, minor (or major) disaster, broken equipment, cyberattack or an employee who mistakenly or intentionally causes damage to your business. When a problem does occur, an outsourced partner can get you back in business quickly. They will have implemented best practices for a situation like this, minimizing Recovery Time Objectives (RTO) and your Recovery Point Objectives (RPO).</p>\n<ul>\n<li>RTO is the amount of time that passes between application failure and full availability of recovered data.</li>\n<li>RPO is the amount of time between the loss of data and preceding backup.</li>\n</ul>\n<p>Your Outsourced IT Partner will have developed and updated regularly a business continuity and data recovery plan for you. They will be continuously monitoring your network and critical devices to quickly identify a problem, lock down problem areas immediately, and recover any lost data as quickly and efficiently as possible.</p>",
+      "image": "/wp-content/uploads/2025/04/fdi40ffoglg.jpg",
+      "facts": [],
+      "order": 2,
+      "group": ""
+    },
+    {
+      "id": "2200",
+      "title": "Efficient Use Of IT Resources",
+      "slug": "efficient-use-of-it-resources",
+      "html": "<p>Typically, most small companies get more value by outsourcing, than by hiring full time internal people. If they have internal IT support, then Outsourcing certain elements of the IT needs can help them be much more efficient in utilizing those resources.<br />Outsourced IT providers (such as Linked MSP) can supplement internal IT teams effectively by enabling those internal teams to focus on their core areas of expertise, and relying on outsourced partners to supplement the internal knowledge. As a result, companies that outsource some of their IT needs can save money, time and a drain on people.</p>",
+      "image": "/wp-content/uploads/2025/04/sdljdf93fu.jpg",
+      "facts": [],
+      "order": 3,
+      "group": ""
+    },
+    {
+      "id": "2199",
+      "title": "Scalability",
+      "slug": "scalability",
+      "html": "<p>Outsourcing can help companies in need of IT support for rapid or unplanned growth. Rather than hire teams, especially for help in the transition phases of growth, companies will choose to outsource for services that enable them to grow at their pace needed at a particular time.<br />By outsourcing, companies can expand or contract their support quickly, without going through the process of hiring and firing people. Often, in periods of rapid growth, companies will need specific areas of support for limited timeframes. As they scale their business, they can wait to hire full time support as needed, once they fully understand the challenges that their new, larger organization present.</p>",
+      "image": "/wp-content/uploads/2025/04/dfvd8edfb.jpg",
+      "facts": [],
+      "order": 4,
+      "group": ""
+    },
+    {
+      "id": "2198",
+      "title": "Ability To Focus On What You Do Best",
+      "slug": "ability-to-focus-on-what-you-do-best",
+      "html": "<p>Most companies are NOT in the business of Information Technology Management. So rather than devote their valuable resources toward IT management, companies outsource their IT management, so they can focus on what they do best.<br />Several studies support the idea that companies are more profitable, and employees are more productive, when the organization focuses on leveraging their strengths, more than trying to fix their weaknesses internally. Source: Psychology Today (among others).</p>",
+      "image": "/wp-content/uploads/2025/04/fdjrifjfigjfk.jpg",
+      "facts": [],
+      "order": 5,
+      "group": ""
+    },
+    {
+      "id": "2196",
+      "title": "The Current Reality of Cybersecurity",
+      "slug": "the-current-reality-of-cybersecurity",
+      "html": "<p>For small business and smaller middle market companies (&lt;500 employees), recruiting and retaining a complete, full-time cybersecurity support staff is not financially feasible. Companies find they are better served by working with an outsourced cybersecurity partner that can provide the tools, process and trained people to guide them. A true cybersecurity expert will direct them in developing strategies to identify threats, to develop security practices, to monitor threats and weaknesses, to train teams, to minimize attacks when they happen and to accelerate the process of recovery, should a data breach occur.</p>",
+      "image": "/wp-content/uploads/2025/04/fdmdfi934fh.jpg",
+      "facts": [
+        {
+          "text": "Why SMB Cybersecurity May Be Changing for the Better",
+          "source": "SecurityIntelligence, 2023",
+          "url": "https://securityintelligence.com/articles/why-smb-cybersecurity-changing-for-better/"
+        },
+        {
+          "text": "US federal government agencies have been hit in a global cyberattack that exploits a vulnerability in widely used software.",
+          "source": "CNN, 2023",
+          "url": "https://www.cnn.com/2023/06/15/politics/us-government-hit-cybeattack/index.html"
+        }
+      ],
+      "order": 7,
+      "group": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "2084",
+      "title": "Fully Outsourced IT",
+      "slug": "fully-outsourced-it",
+      "html": "<p>For clients choosing to fully outsource their IT department, Linked MSP provides a full range of critical IT support.</p>\n<ul>\n  <li>Business Technology Consulting</li>\n  <li>Hardware and Software Evaluation</li>\n  <li>Network Assessments</li>\n  <li>Desktop and Server Virtualization</li>\n  <li>Network Design</li>\n  <li>Cloud Strategies</li>\n  <li>IT Relocation</li>\n</ul>\n<p>This includes:</p>\n<p>A key element of fully managing a client’s IT department is communication. Linked MSP communicates regularly and clearly, to keep stakeholders and internal leadership teams informed. Our team of IT professionals are proficient in understanding what, why, and how to manage our client’s IT network and infrastructure. We work very hard to make sure that our clients are always fully aware and engaged in the process of understanding their IT systems as well.</p>",
+      "image": "/wp-content/uploads/2025/03/dfkjbg_fb3-1.jpg",
+      "facts": [
+        {
+          "text": "The IT skills gap is only getting wider in 2024 and there is more demand than ever to recruit the best skills.",
+          "source": "Tectrade, 2024",
+          "url": "https://www.tectrade.com/articles/it-skills-gap-is-getting-wider/"
+        }
+      ],
+      "order": 1,
+      "group": "86"
+    },
+    {
+      "id": "2097",
+      "title": "Small and Medium Businesses",
+      "slug": "small-and-medium-businesses",
+      "html": "Regardless of the size of your business, cybercriminals target any vulnerable network. A single unprotected or improperly secured edge device can be all they need to access an entire system. Cyberattacks can occur in several different ways including internet-sourced hacking, malware, ransomware, and other dangerous methods that can damage your network and your reputation. Linked MSP specializes in helping small to medium sized businesses properly prepare and proactively protect their network and their assets.",
+      "image": "/wp-content/uploads/2025/03/smb-msb-lmsp.jpg",
+      "facts": [
+        {
+          "text": "Wi-Fi authentication bypass vulnerabilities found in open source software could expose many enterprise and home networks to attacks.",
+          "source": "SecurityWeek, 2024",
+          "url": "https://www.securityweek.com/new-wi-fi-authentication-bypass-flaws-expose-home-enterprise-networks/"
+        },
+        {
+          "text": "Why SMB Cybersecurity May Be Changing for the Better",
+          "source": "SecurityIntelligence, 2023",
+          "url": "https://securityintelligence.com/articles/why-smb-cybersecurity-changing-for-better/"
+        }
+      ],
+      "order": 1,
+      "group": "88"
+    },
+    {
+      "id": "2344",
+      "title": "Endpoint Security",
+      "slug": "endpoint-security",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 1,
+      "group": ""
+    },
+    {
+      "id": "2844",
+      "title": "CMMC",
+      "slug": "cmmc",
+      "html": "<p>The Cybersecurity Maturity Model Certification (CMMC) ensures that contractors working with the Department of Defense meet strict cybersecurity standards. As a Registered Practitioner Organization, Linked MSP helps your organization prepare for CMMC assessments, manage and maintain requirements, and improve your security posture.</p>\n<img style=\"max-width: 180px;\" src=\"https://linkedmsp.com/wp-content/uploads/2026/01/CyberAB_RPO_Badge-300x300.png\" alt=\"CyberAB RPO Badge\" />\n<ul>\n<li>Assess current cybersecurity practices</li>\n<li>Implement required security controls</li>\n<li>Prepare documentation for audits</li>\n<li>Provide ongoing compliance support</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.acq.osd.mil/cmmc/\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at CMMC</a></p>",
+      "image": "/wp-content/uploads/2025/05/CMMC.webp",
+      "facts": [],
+      "order": 1,
+      "group": "105"
+    },
+    {
+      "id": "2088",
+      "title": "Collaborative IT Resource",
+      "slug": "collaborative-it-resource",
+      "html": "If you have an in-house IT department, you want to leverage their expertise for your competitive advantage – not simply having them focused on “break/fix” or cybersecurity issues. In this case, we walk alongside your existing IT department to help them become a strength you can leverage to drive system innovation throughout your company.\r\n\r\nLinked MSP provides a wide range of IT support on special projects as well as traditional MSP (IT Managed Service Provider) support.\r\n\r\nThis includes:\r\n<ul>\r\n \t<li>Business Technology Consulting</li>\r\n \t<li>Hardware and Software Evaluation</li>\r\n \t<li>Network Assessments</li>\r\n \t<li>Desktop and Server Virtualization</li>\r\n \t<li>Network Design</li>\r\n \t<li>Cloud Strategies</li>\r\n \t<li>IT Relocation</li>\r\n</ul>",
+      "image": "/wp-content/uploads/2025/03/fkjbgf_3bgy.jpg",
+      "facts": [
+        {
+          "text": "Gartner Forecasts Worldwide IT Spending to Grow 5.5% in 2023",
+          "source": "Gartner, 2023",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2023-04-06-gartner-forecasts-worldwide-it-spending-to-grow-5-percent-in-2023"
+        }
+      ],
+      "order": 2,
+      "group": "86"
+    },
+    {
+      "id": "2098",
+      "title": "Wine Industry",
+      "slug": "wine-industry",
+      "html": "<p>As wineries and vineyards invest in new technologies to monitor and collect vital data through the grape growing and winemaking process, it is important to remember that any devices that connect to the network or the Internet are potential points of entry for cybersecurity threats. The same holds true in the tasting rooms and retail counters - wherever customer transactions occur. Linked MSP has served a number of California wineries in Sonoma County, Napa County, and throughout California. We understand the unique challenges for cybersecurity and data management that wineries face.</p>",
+      "image": "/wp-content/uploads/2025/03/sdfkjbf_2bf.jpg",
+      "facts": [
+        {
+          "text": "An older, but relevant article: Don’t “Blow Off” Cybersecurity",
+          "source": "The Grapevine Magazine, 2021",
+          "url": "https://thegrapevinemagazine.net/2021/11/dont-blow-off-cybersecurity/"
+        },
+        {
+          "text": "2024 Predictions: Mass Migration From The Cloud To The Edge",
+          "source": "Forbes, 2024",
+          "url": "https://www.forbes.com/sites/forbestechcouncil/2023/12/07/2024-predictions-mass-migration-from-the-cloud-to-the-edge/?sh=5b7c70b85f3f"
+        }
+      ],
+      "order": 2,
+      "group": "88"
+    },
+    {
+      "id": "2345",
+      "title": "Content Filtering",
+      "slug": "content-filtering",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 2,
+      "group": ""
+    },
+    {
+      "id": "2845",
+      "title": "NIST",
+      "slug": "nist",
+      "html": "<p>The National Institute of Standards and Technology (NIST) Cybersecurity Framework provides a flexible approach to managing cybersecurity risk. Linked MSP helps you align your organization to NIST standards, from governance to recovery.</p>\n<p><img class=\"alignnone size-medium wp-image-2841\" src=\"https://linkedmsp.com/wp-content/uploads/2025/05/NIST-Graphic-300x290.webp\" alt=\"NIST Cybersecurity Framework circle showing Govern, Identify, Protect, Detect, Respond, and Recover segments\" width=\"300\" height=\"290\" /></p>\n<ul>\n<li>Identify assets and risks</li>\n<li>Develop protection strategies</li>\n<li>Implement detection and response measures</li>\n<li>Enhance recovery capabilities</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.nist.gov/cyberframework\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at NIST</a></p>",
+      "image": "/wp-content/uploads/2025/05/nist-1.webp",
+      "facts": [],
+      "order": 2,
+      "group": "105"
+    },
+    {
+      "id": "2085",
+      "title": "Strategy and Planning",
+      "slug": "strategy-and-planning",
+      "html": "<p>Linked MSP provides strategic guidance and technical expertise to your company. We offer a broad range of services to help clients in Information Services strategy and Planning.</p>\n<ul>\n  <li>Business Technology Consulting</li>\n  <li>Reviewing information service needs</li>\n  <li>Project Implementation</li>\n  <li>Risk Avoidance</li>\n  <li>Cloud strategies</li>\n  <li>Network design and mapping</li>\n  <li>General projects and consulting</li>\n</ul>\n<p>These services include:</p>",
+      "image": "/wp-content/uploads/2025/03/dfkjbf_3b.jpg",
+      "facts": [
+        {
+          "text": "Gartner Forecasts Worldwide Public Cloud End-User Spending to Reach $679 Billion in 2024",
+          "source": "Gartner, 2023",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/11-13-2023-gartner-forecasts-worldwide-public-cloud-end-user-spending-to-reach-679-billion-in-20240"
+        }
+      ],
+      "order": 3,
+      "group": "86"
+    },
+    {
+      "id": "2099",
+      "title": "Tribal Government & Tribal Entities",
+      "slug": "tribal-government-tribal-entities",
+      "html": "<p>Tribal government and the gaming industry face significant threats to their data networks and are subject to compliance regulations. There are rigid standards and harsh penalties for non-compliance. Personal information, gaming operations, network infrastructure and company reputations could all be compromised, without appropriate cybersecurity measures in place. Key vectors include outdated software, incomplete administrative policies, weak passwords, lack of email filtering, and web content filtering. It is important to remember that people and culture are a vital part of proper security protocols. With our track record of success with clients in this industry, Linked MSP is familiar with the unique challenges not only for the gaming industry but also for Tribal Governments, Tribal Departments, Gaming Commissions, Casinos, Gas Stations &amp; Convenience Stores, Lending Operations, Farming Operations and other Business Ventures.</p>",
+      "image": "/wp-content/uploads/2025/03/trbl-csno-lmsp.jpg",
+      "facts": [
+        {
+          "text": "US federal government agencies have been hit in a global cyberattack that exploits a vulnerability in widely used software.",
+          "source": "CNN, 2023",
+          "url": "https://www.cnn.com/2023/06/15/politics/us-government-hit-cybeattack/index.html"
+        },
+        {
+          "text": "Cybersecurity researchers have uncovered a sophisticated toolkit targeting Apple macOS systems.",
+          "source": "The Hacker News, 2023",
+          "url": "https://thehackernews.com/2023/06/researchers-discover-new-sophisticated.html"
+        }
+      ],
+      "order": 3,
+      "group": "88"
+    },
+    {
+      "id": "2346",
+      "title": "Email Phishing & Security Training",
+      "slug": "email-phishing-security-training",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 3,
+      "group": ""
+    },
+    {
+      "id": "2846",
+      "title": "HIPAA",
+      "slug": "hipaa",
+      "html": "<p>The Health Insurance Portability and Accountability Act (HIPAA) protects sensitive health information. Linked MSP, a HIPAA compliant organization, works with healthcare providers and their partners to secure electronic health records and maintain HIPAA compliance.</p>\n<script async defer src=\"https://www.hipaatraining.com/badge-script\"></script>\n<div class=\"hipaa-badge\" data-href=\"https://www.hipaatraining.com/badge\" data-color=\"orig\" data-type=\"3\" data-width=\"200px\" data-height=\"120px\"></div>\n<ul>\n<li>Conduct HIPAA risk assessments</li>\n<li>Implement administrative, physical, and technical safeguards</li>\n<li>Train staff on HIPAA requirements</li>\n<li>Support incident response and breach notification</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.hhs.gov/hipaa/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at HHS</a></p>",
+      "image": "/wp-content/uploads/2025/05/hipaa.webp",
+      "facts": [],
+      "order": 3,
+      "group": "105"
+    },
+    {
+      "id": "2089",
+      "title": "Network Support",
+      "slug": "network-support",
+      "html": "<p>Linked MSP provides for the ongoing health and security of your network. Our goal is to optimize and maintain network reliability and uptime. Should disruptions occur, Linked MSP will review and troubleshoot the issue and identify recommendations for remediation. Linked MSP also implements proactive strategies to enhance network responsiveness.</p>\n<ul>\n  <li>Reliability, Resiliency, Recoverability</li>\n  <li>Visibility</li>\n  <li>Network Design</li>\n  <li>Connectivity, Speed, Uptime</li>\n  <li>Scalability</li>\n  <li>Network Assessments</li>\n  <li>IT Relocation</li>\n</ul>",
+      "image": "/wp-content/uploads/2025/03/dskjb39_rb.jpg",
+      "facts": [
+        {
+          "text": "Deloitte Outsourcing Survey (2016), employers are using the cloud to: Accelerate To Value, Reduce Implementation Times and Improve Functionality.",
+          "source": "Deloitte",
+          "url": "https://www2.deloitte.com/us/en.html"
+        }
+      ],
+      "order": 4,
+      "group": "86"
+    },
+    {
+      "id": "2100",
+      "title": "Water Districts",
+      "slug": "water-districts",
+      "html": "<p>According to a recent article published by Berkeley Law, &quot;Water data has become quite a hot topic in California, and rightly so: throughout the state, decision-makers desperately need better information to guide their efforts to better manage this resource. Recent legislation has gotten us to the starting line, but how well new data platforms ultimately serve water management will depend on clear thinking and bold action during implementation.&quot;</p>\n<p>California’s Open and Transparent Water Data Act (AB 1755), passed in 2016, focuses on data integration and interoperability, with implications for Water Districts to &quot;get up to speed&quot; on managing their own data, so they can integrate with the state. Linked MSP has worked with water districts and we understand not only the broad IT challenges water districts face to conform to California law, but also the day-to-day cybersecurity and data management challenges faced by water districts in our state.</p>",
+      "image": "/wp-content/uploads/2025/03/wtr-dst-lmsp.jpg",
+      "facts": [
+        {
+          "text": "Southern Water cyberattack expected to hit hundreds of thousands of customers.",
+          "source": "The Register, 2024",
+          "url": "https://www.theregister.com/2024/02/14/southern_water_cyberattack/"
+        },
+        {
+          "text": "2024 Predictions: Mass Migration From The Cloud To The Edge",
+          "source": "Forbes, 2024",
+          "url": "https://www.forbes.com/sites/forbestechcouncil/2023/12/07/2024-predictions-mass-migration-from-the-cloud-to-the-edge/?sh=5b7c70b85f3f"
+        }
+      ],
+      "order": 4,
+      "group": "88"
+    },
+    {
+      "id": "2347",
+      "title": "Active Directory Auditing",
+      "slug": "active-directory-auditing",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 4,
+      "group": ""
+    },
+    {
+      "id": "2847",
+      "title": "PCI",
+      "slug": "pci",
+      "html": "<p>The Payment Card Industry Data Security Standard (PCI DSS) secures credit card transactions and protects cardholder data. Linked MSP, a Qualified Integrator and Reseller, helps businesses achieve PCI compliance by securing networks and meeting all required standards.</p>\n<p><img style=\"max-width:150px\" src=\"https://linkedmsp.com/wp-content/uploads/2026/01/badge-qir-300x298.webp\" alt=\"PCI Qualified Integrator and Reseller (QIR)\" /></p>\n<ul>\n<li>Assess PCI compliance gaps</li>\n<li>Secure networks and payment systems</li>\n<li>Implement encryption and access controls</li>\n<li>Support compliance reporting and audits</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.pcisecuritystandards.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at PCI Security Standards Council</a></p>",
+      "image": "/wp-content/uploads/2025/05/PCI.webp",
+      "facts": [],
+      "order": 4,
+      "group": "105"
+    },
+    {
+      "id": "2086",
+      "title": "Application Support",
+      "slug": "application-support",
+      "html": "<p>Linked MSP assists clients in their implementation of business and security-related applications. We help our customers evaluate differences in applications, especially relating to matters of network optimization, user productivity and cybersecurity. We provide assistance upgrading your business applications and facilitate the implementation of cybersecurity strategies to enhance application security.</p>\n<ul>\n  <li>Strategy</li>\n  <li>Upgrades &amp; Patches</li>\n  <li>Outside Resources</li>\n  <li>Security</li>\n  <li>Software And Application Evaluation</li>\n</ul>",
+      "image": "/wp-content/uploads/2025/03/dfjh-df_3bf.jpg",
+      "facts": [
+        {
+          "text": "59% Of Workers Think That Their Organization Has Been Too Slow At Delivering Apps For The Workplace.",
+          "source": "Staffbase",
+          "url": "https://staffbase.com/en/"
+        }
+      ],
+      "order": 5,
+      "group": "86"
+    },
+    {
+      "id": "2101",
+      "title": "Financial and Banking",
+      "slug": "financial-and-banking",
+      "html": "<p>Financial providers and Banks have several unique needs when it comes to needs for outsourced IT. They have special needs, in particular in three key areas:</p>\n<p>1) Compliance. Banks have strict compliance regulations they must follow (e.g. GLBA, FISMA). Government entities impose rules to help ensure that customer data is protected, and crime is prevented. The FDIC has further requirements for compliance as well.</p>\n<p>2) Security. Data security and cybersecurity are important for all companies in all industries. For banks, data security is even more crucial. Banks have among the most critical cyber needs for all industries.</p>\n<p>3) Experience. Banking has specific software and digital infrastructure practices and needs. Taking the time to train internal or external IT staff on how banking works and how to use the appropriate software can be a huge time commitment. Outsourcing IT support (some or all) to a company with banking experience, like Linked MSP, can reduce the learning time required in partnering with an outsourced IT partner.</p>",
+      "image": "/wp-content/uploads/2025/03/dfkjb_db2jj.jpg",
+      "facts": [
+        {
+          "text": "Chinese Hackers Using Deepfakes in Advanced Mobile Banking Malware Attacks",
+          "source": "The Hacker News, 2024",
+          "url": "https://thehackernews.com/2024/02/chinese-hackers-using-deepfakes-in.html"
+        },
+        {
+          "text": "Cybersecurity Tactics FinServ Institutions Can Bank On in 2024",
+          "source": "The Hacker News, 2024",
+          "url": "https://thehackernews.com/2024/02/cybersecurity-tactics-finserv.html"
+        }
+      ],
+      "order": 5,
+      "group": "88"
+    },
+    {
+      "id": "2348",
+      "title": "Vulnerability Scanning",
+      "slug": "vulnerability-scanning",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 5,
+      "group": ""
+    },
+    {
+      "id": "2090",
+      "title": "Device Support",
+      "slug": "device-support",
+      "html": "<p>As requested by our clients, Linked MSP will assist in determining and evaluating procurement strategies for technology investments. For environments that have more complex compliance requirements, we scan ALL network devices for potential vulnerabilities. Additionally, we install upgrades, set up new desktops, laptops, printers and other network devices as requested.</p>\n<ul>\n  <li>Strategy</li>\n  <li>Purchase</li>\n  <li>Upkeep</li>\n  <li>Outside Resources</li>\n  <li>Security</li>\n  <li>Desktop &amp; Server Virtualization</li>\n  <li>Hardware assessment and evaluation</li>\n</ul>",
+      "image": "/wp-content/uploads/2025/03/kjndfj_2bg.jpg",
+      "facts": [
+        {
+          "text": "71% Spend Over Two Hours A Week Accessing Company Information On Mobile.​",
+          "source": "Fierce Mobile IT",
+          "url": "https://www.linkedmsp.com/outsourced-it-support/"
+        }
+      ],
+      "order": 6,
+      "group": "86"
+    },
+    {
+      "id": "2102",
+      "title": "Large Private Estates",
+      "slug": "large-private-estates",
+      "html": "<p>Linked MSP also works with large private estates and residences to provide enterprise-level cybersecurity and outsourced IT services to entities that require more stringent support. We work with personal estates and their IT teams to not only provide the latest in cybersecurity, but we also increase data speed, improve uptime, and provide strategy, device and application support that require a more sophisticated and structured approach.</p>",
+      "image": "/wp-content/uploads/2025/03/jhbfd_db3.jpg",
+      "facts": [
+        {
+          "text": "New macOS Backdoor Linked to Prominent Ransomware Groups.",
+          "source": "SecurityWeek, 2024",
+          "url": "https://www.securityweek.com/new-macos-backdoor-linked-to-prominent-ransomware-groups/"
+        },
+        {
+          "text": "Deepfake face swap attacks on ID verification systems up 704%.",
+          "source": "SC Media, 2024",
+          "url": "https://www.scmagazine.com/news/deepfake-face-swap-attacks-on-id-verification-systems-up-704-in-2023"
+        }
+      ],
+      "order": 6,
+      "group": "88"
+    },
+    {
+      "id": "2349",
+      "title": "Systems Configuration Change Tracking",
+      "slug": "systems-configuration-change-tracking",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 6,
+      "group": ""
+    },
+    {
+      "id": "2087",
+      "title": "Remote Workforce Support",
+      "slug": "remote-workforce-support",
+      "html": "<p>As a result of increased time and financial costs of commuting and especially in light of the current Covid-19 circumstances, Linked MSP provides solutions and support for remote workers, including people who are temporarily working at home. Unfortunately, during a crisis such as the Coronavirus, the risk of cyberattacks and other IT problems increases, particularly with the many varied security and connectivity solutions that your work-at-home team is following. We help your remote teams enjoy the same security and high level support that they have become accustomed to inside an office. However, there are several critical steps that companies must take to ensure security and continuity of service.</p>",
+      "image": "/wp-content/uploads/2025/03/sdkjbfdoubfd_2.jpg",
+      "facts": [
+        {
+          "text": "Remote Work Statistics And Trends In 2024",
+          "source": "Forbes, 2024",
+          "url": "https://www.forbes.com/advisor/business/remote-work-statistics/"
+        }
+      ],
+      "order": 7,
+      "group": "86"
+    },
+    {
+      "id": "2103",
+      "title": "Healthcare & Medical Practices",
+      "slug": "healthcare-medical-practices",
+      "html": "<p>Healthcare providers and medical practices face an ever-increasing litany of security and compliance challenges regarding data and IT systems management. This includes protecting and managing patient files and confidential patient information, implementing dual data sources to ensure near universal uptime, remaining compliant with the many laws and practices regarding managing personal health data, and securing the network from internal and external cyberattacks. Medical practices must take extra precautions to ensure the security and integrity of both systems and healthcare data. With our experience in environments under HIPAA requirements, we guide our Healthcare clients to implement a secure IT ecosystem in order to maximize data uptime, remain in compliance, and minimize the risk and impact of cyberattacks.</p>",
+      "image": "/wp-content/uploads/2025/03/dfjnf_rb3.jpg",
+      "facts": [
+        {
+          "text": "US federal government agencies have been hit in a global cyberattack that exploits a vulnerability in widely used software.",
+          "source": "CNN, 2023",
+          "url": "https://www.cnn.com/2023/06/15/politics/us-government-hit-cybeattack/index.html"
+        },
+        {
+          "text": "2024 Predictions: Mass Migration From The Cloud To The Edge",
+          "source": "Forbes, 2024",
+          "url": "https://www.forbes.com/sites/forbestechcouncil/2023/12/07/2024-predictions-mass-migration-from-the-cloud-to-the-edge/?sh=5b7c70b85f3f"
+        }
+      ],
+      "order": 7,
+      "group": "88"
+    },
+    {
+      "id": "2343",
+      "title": "SIEM Application Integration",
+      "slug": "siem-application-integration",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 7,
+      "group": ""
+    },
+    {
+      "id": "2091",
+      "title": "Cloud Migration Strategies",
+      "slug": "cloud-migration-strategies",
+      "html": "Linked MSP provides strategic guidance on moving the right IT systems to the cloud. Not all systems may be appropriate for being moved to the cloud, but as cloud systems and security has improved dramatically, the resistance to cloud-based systems is easing. As security measures for cloud systems have improved dramatically, the barriers are also lowering.",
+      "image": "/wp-content/uploads/2025/03/jhsdh3ubf.jpg",
+      "facts": [
+        {
+          "text": "2024 Predictions: Mass Migration From The Cloud To The Edge",
+          "source": "Forbes, 2024",
+          "url": "https://www.forbes.com/sites/forbestechcouncil/2023/12/07/2024-predictions-mass-migration-from-the-cloud-to-the-edge/?sh=5b7c70b85f3f"
+        }
+      ],
+      "order": 8,
+      "group": "86"
+    },
+    {
+      "id": "2104",
+      "title": "Supply Chain",
+      "slug": "supply-chain",
+      "html": "Cybersecurity is critical to insuring continuity and resiliency within the supply chain and \"cannot be viewed as an IT problem only\" (NIST Cyber Supply Chain Best Practices). Protection of CUI requires a layered approach to security that restricts the access to and dissemination of confidential data from unauthorized access. Areas of defenses such as physical access, logical access, janitorial services, other 3rd party vendors, require documentation and policies on how your organization has met these requirements securely. We provide services to assist you in aligning your technology environment with the NIST 800-171 / CMMC Level 3 including network engineering, updating of existing systems, implementation of new technologies, documentation, and ongoing maintenance. Our goal is to insure you remain compliant throughout the technology lifecycle.",
+      "image": "/wp-content/uploads/2025/03/fhbe_frb-rfu.jpg",
+      "facts": [
+        {
+          "text": "Ivanti discloses fifth vulnerability, doesn't credit researchers who found it.",
+          "source": "The Register, 2024",
+          "url": "https://www.theregister.com/2024/02/09/ivanti_discloses_fifth_ics_vulnerability/"
+        },
+        {
+          "text": "Infosys subsidiary named as source of Bank of America data leak.",
+          "source": "The Register, 2024",
+          "url": "https://www.theregister.com/2024/02/13/infosys_bank_of_america_leak/"
+        }
+      ],
+      "order": 8,
+      "group": "88"
+    },
+    {
+      "id": "2320",
+      "title": "Insurance",
+      "slug": "insurance",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 9,
+      "group": ""
+    },
+    {
+      "id": "2321",
+      "title": "Non-Profits",
+      "slug": "non-profits",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 10,
+      "group": ""
+    },
+    {
+      "id": "2322",
+      "title": "SMB Market",
+      "slug": "smb-market",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 11,
+      "group": ""
+    },
+    {
+      "id": "2323",
+      "title": "Food",
+      "slug": "food",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 12,
+      "group": ""
+    },
+    {
+      "id": "2324",
+      "title": "Manufacturing",
+      "slug": "manufacturing",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 13,
+      "group": ""
+    },
+    {
+      "id": "2325",
+      "title": "Construction",
+      "slug": "construction",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 14,
+      "group": ""
+    },
+    {
+      "id": "2326",
+      "title": "Law Firms",
+      "slug": "law-firms",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 15,
+      "group": ""
+    },
+    {
+      "id": "2327",
+      "title": "Distribution",
+      "slug": "distribution",
+      "html": "",
+      "image": "",
+      "facts": [],
+      "order": 17,
+      "group": ""
+    }
+  ],
+  "founder": {
+    "name": "John Comfort",
+    "title": "President",
+    "bio": "Since John entered the military, he has had a passion and aptitude for solving information technology problems to enhance processes in the business environment. He has designed networks and infrastructure to withstand changes and attacks over time. John has developed systems of varying complexities and provided practical solutions for large and small clients for three decades. After listening to customers and their needs, Linked MSP was founded to address this underserved market.",
+    "photo": "/wp-content/uploads/2025/04/John-Comfort.jpg",
+    "linkedin": "https://www.linkedin.com/in/johncomfort/"
+  },
+  "about_hero": "/wp-content/uploads/2025/04/LinkedMSP-Team.webp",
+  "why_hero": "/wp-content/uploads/2025/04/business-meeting-with-good-IT-scaled.jpg",
+  "why_feature": "/wp-content/uploads/2025/04/Happy-business-people-at-a-meeting-sharing-their-computer-screens.-They-must-have-great-IT.jpg",
+  "pageControls": {
+    "Privacy Policy": [
+      {
+        "block_id": "01b56a35-dd19-4f6d-bee3-061d59b7b124",
+        "current_post_id": 3,
+        "simple-header": ""
+      },
+      {
+        "block_id": "e73634d6-3a57-4bcc-8604-402a39066201",
+        "current_post_id": 3
+      }
+    ],
+    "Linked MSP": [
+      {
+        "block_id": "8a4af4bb-e7d9-4cfd-9cc8-0e6295c28952",
+        "current_post_id": 14,
+        "header": "Setting new standards for excellence in IT & Cybersecurity.",
+        "content": "Managed IT and security solutions built for businesses and nonprofits of all sizes, government and tribal entities, healthcare, and more. ",
+        "cta1": "Why Linked MSP?",
+        "select_page1": "https://linkedmsp.com/why-outsource-it/",
+        "cta2": "Get Help Now",
+        "select_page2": "https://linkedmsp.com/get-it-help-now/"
+      },
+      {
+        "block_id": "13e427b7-0e01-4f0f-9891-50210c46277f",
+        "current_post_id": 14,
+        "title": "Trusted cybersecurity and IT Support in Uncertain Times",
+        "content": "<p>Today, the challenges facing small business and mid-sized companies are unprecedented. In the field of Information Technology Management (ITM), change takes place in what appears to be nanoseconds. Cyberattacks cripple unprotected organizations. Pandemics drive companies to work at home, with unease about the cybersecurity given to their employees ….and to their mission-critical data.<br>In uncertain times, companies turn to trusted sources to provide critical support. For nearly three decades, Linked MSP’s founder and his teams have delivered enterprise-quality IT and cybersecurity support to middle market and small business clients. Our clients, many who have been with us for years, trust us because we deliver on these simple promises:</p><ul><li><p>Proactive protection from cyberattacks,</p></li><li><p>Continuous, resilient operations,</p></li><li><p>Collaborative IT support, to unleash our clients’ strengths,</p></li><li><p>Commitment to deliver extraordinary support from a highly capable team of IT professionals.</p></li></ul>",
+        "welcome-image": "[2270]"
+      },
+      {
+        "block_id": "d51b71b5-a3b7-44b4-9e44-de7f8a1622d1",
+        "current_post_id": 14
+      },
+      {
+        "block_id": "cdf64551-c3f5-4a1a-9b62-cb1612917406",
+        "current_post_id": 14
+      }
+    ],
+    "News": [],
+    "Why Outsource IT?": [
+      {
+        "block_id": "b5d1395c-16e4-4688-9e06-70ffa1dd3fb2",
+        "current_post_id": 2282,
+        "page-content": "<p><br>Information Technology Management (ITM) is becoming more complex and more time consuming every year. Outsourcing IT delivers effective mission-critical support, while maximizing efficiency for clients.<br><br class=\"ProseMirror-trailingBreak\"></p>"
+      },
+      {
+        "block_id": "efbcc723-8cda-4d37-ba07-8d3afcb28e94",
+        "current_post_id": 2282,
+        "page-content": "<h2>Smarter, Scalable IT Solutions</h2><p>Gain access to up-to-date, enterprise-level best practices and IT expertise—without the overhead of building and maintaining a full internal team. Outsourcing your IT allows for more predictable, manageable costs and ensures continuity in service, security, and long-term strategic planning.</p><p>With Linked MSP as your partner, you’re not just outsourcing support—you’re investing in a smarter, more scalable approach to technology. We help preserve your institutional knowledge, streamline operations, and build on what makes your organization unique—so your IT evolves with you, not against you.</p><p>This is why organizations of all shapes and sizes—from small businesses to large enterprises—across California and beyond have trusted Linked MSP as their outsourced IT partner. Whether you're in healthcare, tribal governance, finance, or professional services, our tailored, scalable solutions are designed to support your growth, protect your data, and keep your operations running at peak performance.</p><h3>Linked MSP brings Enterprise Expertise, Right-Sized for You and Built for Long-Term Success</h3>",
+        "featured-image": "[2396]"
+      }
+    ],
+    "About Linked MSP": [
+      {
+        "block_id": "d2ec6c86-7936-4d25-83ec-cb4e306e553c",
+        "current_post_id": 2286,
+        "welcome-content": "<p>Linked MSP exists to both serve and guide our clients to better manage their complete IT needs and to leverage their IT system to support their strategic business initiatives. We believe that the best way to serve our clients is collaboratively. For clients with existing IT departments, we supplement their teams. For all clients, we strive to communicate before an issue becomes a threat, so that we can partner with our clients to implement solutions and to prevent future problems. Our founder, John Comfort has devoted nearly 3 decades of IT Consulting and Outsourced IT Support to serve and to guard our clients’ data and management information systems.</p>",
+        "founder-title": "Linked MSP Incorporates Four Key Goals",
+        "founder-content": "<ul>\n  <li>Bring enterprise-grade IT support to small and middle market clients.</li>\n  <li>Provide IT and cybersecurity excellence to our customers.</li>\n  <li>Provide cybersecurity and IT services that exceed expectations.</li>\n  <li>Educate, update, and communicate to clients so they can truly understand what is necessary for their IT environments to maintain a secure, competitive advantage.</li>\n</ul>\n"
+      }
+    ],
+    "Contact": [],
+    "Get IT Help Now": [
+      {
+        "block_id": "062f52f6-fa69-4dd2-8e92-3328084e3429",
+        "current_post_id": 2292,
+        "welcome-content": "<h3>Need IT Help Fast?</h3><p>Whether you’re facing a critical issue or just need quick support, our team is ready to jump in. We’ll assess your situation, respond with urgency, and get you back up and running—without the tech speak. Reliable IT help is just a click away.</p>"
+      },
+      {
+        "block_id": "6eb4dd8e-879b-4189-b5b1-f0a44b5bdcb1",
+        "current_post_id": 2292
+      }
+    ],
+    "": [],
+    "Thank You": [
+      {
+        "template_selected": 2830,
+        "current_post_id": 2482
+      }
+    ],
+    "Get Started": [],
+    "Active Threat": [
+      {
+        "block_id": "53439852-7f34-4518-8f37-df15a7a8f4f7",
+        "current_post_id": 2496,
+        "welcome-content": "<h3>Linked MSP’s Active Threat Response Team Is Here For You</h3><p>Linked MSP's proactive approach to managed IT services ensures that your organization stays protected against active cyber threats.</p>"
+      },
+      {
+        "block_id": "c9bc123b-4386-4b77-8c3a-a67f4769e483",
+        "current_post_id": 2496
+      },
+      {
+        "block_id": "bc8b5e7b-9240-4936-a859-7646fb6e3e5a",
+        "current_post_id": 2496,
+        "methodology": "[{\"title\":\"Initial Contact\",\"content\":\"<p>When you reach out to us regarding an active cybersecurity threat, our team will promptly respond to assess the situation.</p>\",\"methodology-title\":\"Initial Contact\\n\",\"methodology-content\":\"When you reach out to us regarding an active cybersecurity threat, our team will promptly respond to assess the situation.\"},{\"key\":\"632836b4d0f670\",\"title\":\"Immediate Action\",\"content\":\"<p>We will take immediate action to contain the threat, isolate affected systems, and prevent further infiltration into your network.</p>\",\"methodology-title\":\"Immediate Action\",\"methodology-content\":\"We will take immediate action to contain the threat, isolate affected systems, and prevent further infiltration into your network.\"},{\"key\":\"632836c56adee0\",\"title\":\"Threat Analysis\",\"content\":\"<p>Our experienced cybersecurity experts will conduct a thorough analysis of the threat to determine its nature, scope, and potential impact on your organization.</p>\",\"methodology-title\":\"Threat Analysis\",\"methodology-content\":\"Our experienced cybersecurity experts will conduct a thorough analysis of the threat to determine its nature, scope, and potential impact on your organization.\"},{\"key\":\"632836d75195b0\",\"title\":\"Incident Response Plan\",\"content\":\"<p>Based on our assessment, we will develop a tailored incident response plan to mitigate the threat and minimize disruption to your business operations.</p>\",\"methodology-title\":\"Incident Response Plan\",\"methodology-content\":\"Based on our assessment, we will develop a tailored incident response plan to mitigate the threat and minimize disruption to your business operations.\"},{\"key\":\"632836e8fac67c\",\"title\":\"Remediation and Recovery\",\"content\":\"<p>Our team will work diligently to remediate the affected systems, remove any malicious software, and restore normalcy to your IT infrastructure.</p>\",\"methodology-title\":\"Remediation and Recovery\",\"methodology-content\":\"Our team will work diligently to remediate the affected systems, remove any malicious software, and restore normalcy to your IT infrastructure.\"},{\"key\":\"632836f8380770\",\"title\":\"Continuous Monitoring & Improvement\",\"content\":\"<p>Our commitment to your organization’s security doesn’t end with incident resolution. We will implement continuous monitoring measures and recommend improvements to strengthen your defenses against future threats.</p>\",\"methodology-title\":\"Continuous Monitoring & Improvement\",\"methodology-content\":\"Our commitment to your organization’s security doesn’t end with incident resolution. We will implement continuous monitoring measures and recommend improvements to strengthen your defenses against future threats.\"}]"
+      }
+    ],
+    "Sitemap": [
+      {
+        "block_id": "3f55256f-04ee-452f-8975-fa5669bf7707",
+        "current_post_id": 2709,
+        "welcome-content": "<p>Use this page to quickly access all our services, IT support areas, cybersecurity solutions, industry-specific resources, recent articles, and more. Whether you're a business looking for managed IT support or a client browsing our latest updates, everything you need is just a click away.</p>"
+      },
+      {
+        "block_id": "0f16ebd5-d123-48f8-a30e-4b9a705f1313",
+        "current_post_id": 2709
+      }
+    ],
+    "LinkedMSP Team": [],
+    "Modern Data Center": []
+  },
+  "groupInfo": {
+    "Outsourced IT Support": {
+      "id": "86",
+      "slug": "outsourced-it-support"
+    },
+    "Cybersecurity Services": {
+      "id": "87",
+      "slug": "cybersecurity-services"
+    },
+    "Market-Specific Solutions": {
+      "id": "88",
+      "slug": "market-specific-solutions"
+    },
+    "Compliance": {
+      "id": "105",
+      "slug": "compliance"
+    }
+  },
+  "groups": [
+    {
+      "title": "Outsourced IT Support",
+      "id": "86",
+      "slug": "outsourced-it-support",
+      "description": "<p>Linked MSP provides mission-critical IT support for small and middle market clients, both traditional MSP (IT Managed Service Provider) support and consulting on special projects.</p>\n<p>For clients without an in-house IT team, we deliver fully outsourced IT services, or we collaborate with an existing IT department to drive information system excellence throughout an organization.</p>\n<p>Linked MSP’s Outsourced IT support focuses on delivering:</p>\n<ul>\n<li>Improved network performance and uptime,</li>\n<li>Reduced pressure on internal resources,</li>\n<li>Enhanced cybersecurity,</li>\n<li>Increased compliance and IP protection,</li>\n<li>Strategic insight on devices and applications.</li>\n</ul>"
+    },
+    {
+      "title": "Cybersecurity Services",
+      "id": "87",
+      "slug": "cybersecurity-services",
+      "description": "Cyberattacks are a constant threat – a fact of life; a harsh reality of doing business today. And when they happen, there can be a steep price to pay. Linked MSP follows the guidelines of the National Institute of Standards and Technology (NIST) to provide extraordinary security for our clients. Our critical priorities:\r\n<ul>\r\n \t<li>Reduce the risk of attacks,</li>\r\n \t<li>Minimize the damage done when attacked,</li>\r\n \t<li>Maximize recovery and uptime, and</li>\r\n \t<li>Support the adherence to compliance requirements.</li>\r\n</ul>\r\nWhether your users or assets are onsite, remote, or in the Cloud, Linked MSP provides enterprise-level security for your organization – from small law firms, to large wineries or multi-site tribal governments.\r\n\r\n<hr />\r\n\r\n<h2>The Linked MSP 6-Part Approach</h2>\r\nWe employ industry-leading tools and processes to direct and support our client’s cybersecurity strategies and plans. We start by following the National Institute for Standards and Technology (NIST) guidelines, a 6-function approach to cybersecurity:"
+    },
+    {
+      "title": "Market-Specific Solutions",
+      "id": "88",
+      "slug": "market-specific-solutions",
+      "description": "<p>Not all markets and industries share the same IT critical issues and urgent needs. One size does not fit all. Linked MSP customizes IT support and solutions based on industry-specific needs. We serve most industries and non-profits operating in the small and middle market space. We also have expertise in several key markets and industries in Northern California including:</p>\n<ul>\n<li><a href=\"https://linkedmsp.com/services/market-specific-solutions/#wine-industry\">Wine Industry</a>,</li>\n<li><a href=\"https://linkedmsp.com/services/market-specific-solutions/#tribal-government-tribal-entities\">Tribal Government &amp; Tribal Entities</a>,</li>\n<li><a href=\"https://linkedmsp.com/services/market-specific-solutions/#financial-and-banking\">Financial and Banking</a>,</li>\n<li><a href=\"https://linkedmsp.com/services/market-specific-solutions/#water-districts\">Water Districts</a>,</li>\n<li><a href=\"https://linkedmsp.com/services/market-specific-solutions/#large-private-estates\">Large Private Estates</a>,</li>\n<li><a href=\"https://linkedmsp.com/services/market-specific-solutions/#supply-chain\">Supply Chain</a>,</li>\n<li><a href=\"https://linkedmsp.com/services/market-specific-solutions/#more\">Small and Medium Size Businesses, such as; Healthcare, Food &amp; Manufacturing and Construction.</a></li>\n</ul>\n<p>For outsourced IT support, specialized consulting, or cybersecurity solutions, Linked MSP provides industry-specific solutions to meet your unique and specialized requirements.</p>"
+    },
+    {
+      "title": "Compliance",
+      "id": "105",
+      "slug": "compliance",
+      "description": "<p>Linked MSP helps organizations navigate complex regulatory landscapes, ensuring adherence to critical standards like <a href=\"https://linkedmsp.com/services/compliance/#nist\">NIST</a>, <a href=\"https://linkedmsp.com/services/compliance/#hipaa\">HIPAA</a>, <a href=\"https://linkedmsp.com/services/compliance/#pci\">PCI</a>, and <a href=\"https://linkedmsp.com/services/compliance/#cmmc\">CMMC</a>.</p>\n<p>For businesses without dedicated compliance resources, we provide end-to-end compliance services; for those with internal teams, we collaborate to strengthen governance, risk management, and data protection across the organization.</p>\n<p>Linked MSP’s Compliance services focus on delivering:</p>\n<ul>\n<li>Reduced regulatory and audit risk,</li>\n<li>Strengthened data privacy and security,</li>\n<li>Streamlined compliance processes and documentation,</li>\n<li>Improved stakeholder and customer trust,</li>\n<li>Ongoing alignment with evolving industry standards.</li>\n</ul>\n<p>&nbsp;</p>"
+    }
+  ],
+  "locations": [
+    {
+      "title": "Mendocino County",
+      "slug": "mendocino-county",
+      "featured": "<h2>Discovering Mendocino County: Nature, Resilience, and Remote Growth</h2>\r\n<strong>Mendocino County</strong> spans a diverse landscape of redwoods, coastlines, and rural towns. Known for its natural beauty, sustainable agriculture, and off-the-grid innovation, the region is experiencing growth in remote work and digital adoption.\r\n\r\nCore industries include:\r\n<ul>\r\n \t<li><strong>Wine and Cannabis Production</strong>: Mendocino is one of California’s oldest wine-growing regions and a leader in legal cannabis.</li>\r\n \t<li><strong>Tourism</strong>: Outdoor experiences and boutique accommodations attract global visitors.</li>\r\n \t<li><strong>Remote Workers and Digital Nomads</strong>: A growing influx due to lifestyle and broadband improvements.</li>\r\n \t<li><strong>Arts and Crafts</strong>: A rich creative community, especially in towns like Mendocino and Fort Bragg.</li>\r\n \t<li><strong>Public Sector and Nonprofits</strong>: Government agencies and nonprofits are major local employers.</li>\r\n</ul>\r\n<em>Sources: <a href=\"https://www.mendocinocounty.org/\" target=\"_blank\" rel=\"noopener\">Mendocino County</a>, <a href=\"https://www.visitmendocino.com/\" target=\"_blank\" rel=\"noopener\">Visit Mendocino</a></em>\r\n<h2>How Linked MSP Supports Mendocino County</h2>\r\nFrom coast to vineyard to rural outposts, Linked MSP provides scalable, remote-ready IT services to empower Mendocino County’s businesses and organizations.\r\n<ul>\r\n \t<li><strong>Farm and Cannabis Operations</strong>: IoT integration, compliance logging, and data protection.</li>\r\n \t<li><strong>Remote Professionals</strong>: VPNs, secure remote access, and cloud-based backup tools.</li>\r\n \t<li><strong>Creative Studios</strong>: Workflow automation, remote collaboration, and storage solutions.</li>\r\n \t<li><strong>Tourism Providers</strong>: Reservation systems, website uptime support, and cybersecurity.</li>\r\n \t<li><strong>Public Institutions</strong>: IT infrastructure upgrades and help desk services for government and nonprofits.</li>\r\n</ul>",
+      "intro": "In the past couple of years, many businesses located in Mendocino County have begun to face an increasing number of challenges. Many of these challenges they would never have encountered in the past. However, a lack of IT or Information Technology knowledge is leading to a challenging situation for many. Not to mention that the pace at which IT technology is changing makes keeping up with all the latest changes near impossible.",
+      "top": "The problem with businesses that are behind the IT curve is that they will often fall victim to malicious cyber-attacks. The attacks can cripple a business, steal their confidential information, and damage credibility.\r\n\r\nFurthermore, it has become increasingly easier for an attacker to mount an offensive against a business, becoming much harder to detect. These attacks are often launched from overseas, taking advantage of holes in the system that were left unpatched.\r\n\r\nThe risk of being attacked or hacked is further exacerbated by the need for employees to work from home. That means sensitive data is often transmitted over insecure Wi-Fi, and even the internet makes an attacker’s job in the right place at the right time to intercept it easier. Attackers can easily intercept email correspondence by hacking into a home network.\r\n\r\nLinked MSP is a service that helps businesses across Mendocino County ensure that their servers and, consequently, data are protected. We have a seasoned team of IT professionals who protect medium and small businesses just like yours.\r\n\r\nOur service offers business owners:\r\n\r\n- Proactive security of their network\r\n- Excellent IT support\r\n- Improve security and patching software\r\n- Help to mitigate attack vectors",
+      "image": "/wp-content/uploads/2025/04/lighthouse-4673565_1280-1.jpeg",
+      "top_image": "/wp-content/uploads/2025/04/fkjbdf_3bfuy-6.jpg",
+      "sections": [
+        {
+          "title": "Why Should Businesses Choose Linked MSP?",
+          "html": "Over the past few years, information technology, in general, has become increasingly more complex. While many businesses in Mendocino County have invested in the best they can afford, the pace of development outpaces their ability to keep up. That’s why outsourcing IT support can be a significant difference-maker for many businesses.\r\n\r\nAt Linked MSP, our team has been living and breathing IT for many years. Our years of industry experience are why the Linked MSP team is in the best position to help you. We work closely with businesses ensuring that their systems are prepared for everything. Segregation, firewalls, and other measures ensure that your data is secure.\r\n\r\nOne of our goals is to make sure that your business can operate for years to come uninterrupted, regardless of the threat. The key for us has over the years been the proactive monitoring of the network, servers, and users on the network to help thwart attacks promptly.\r\n\r\nOur team can also help supplement the in-house IT department in Mendocino County. That way, your team in-house can continue to focus on your company’s internal network security. If anything, this approach helps to mitigate many more attacks.",
+          "image": "/wp-content/uploads/2025/04/sdkjbdfuhdf_2b.jpg"
+        },
+        {
+          "title": "IT Security That Works",
+          "html": "Today, companies, regardless of their size or nature of business, are victims of cyber-attacks. Some of these attacks are meant to steal information; others will cripple a business’s operations. That’s why having a solid cyber-security plan is so important.\r\n\r\nAt Linked MSP in Mendocino County, our company provides clients enterprise-level cyber-security. The goal is to work on minimizing attacks and their impact on your business. In fact, we work hard to eliminate threats before they become a major problem for your organization. Furthermore, by strictly controlling the flow of information, we can prevent attacks and breaches from within.\r\n\r\nWe will create user-level accounts and policies for just about everyone in an organization.",
+          "image": "/wp-content/uploads/2025/04/fdkjnfg_fdb3-2.jpg"
+        },
+        {
+          "title": "Our Team will routinely:",
+          "html": "- Create user-level accounts for all employees, effectively limiting their access to what they need.\r\n- Install UPS and surge protectors.\r\n- Patch operating systems and associated applications.\r\n- Deploy firewalls.\r\n- Setup email filters and internet filters.\r\n- We also secure the wireless access points of a business.\r\n- Ensure that encryption is used by default.\r\n- Replace aging computer systems and software.\r\n- Train employees on handling sensitive data and cyber-security.",
+          "image": "/wp-content/uploads/2025/04/sdkjbfdouhf_3bfg.jpg"
+        },
+        {
+          "title": "Is Outsourced IT Support For My Business?",
+          "html": "As technology continues to evolve rapidly, managing Information Technology has become more complex than ever. In Mendocino County, many businesses have invested in modern tools and systems, but often find that the speed of technological change outpaces their ability to keep up. That’s why partnering with a trusted outsourced IT support team can be a game-changer — regardless of your company’s size.\r\n\r\nAt Linked MSP, we live and breathe IT. Our experienced team is equipped to handle your current needs while preparing your business for what’s next. We work closely with Mendocino-based business owners to strengthen infrastructure, secure networks, and ensure long-term resilience.\r\n\r\nOur proactive approach means your systems are constantly monitored and protected. We help prevent disruptions, mitigate risks, and respond to threats before they impact your operations — so your business stays up and running without interruption.\r\n\r\nAlready have an internal IT team? No problem. We often work alongside in-house staff, adding specialized expertise and offloading the day-to-day technical demands. This collaborative model lets your internal team stay focused while we help carry the load — saving time, reducing costs, and improving security.",
+          "image": "/wp-content/uploads/2025/04/dfkjbdfi_3b.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Petaluma",
+      "slug": "petaluma",
+      "featured": "<h2>Discovering Petaluma: Heritage Meets High-Tech</h2>\r\n<strong>Petaluma</strong>, one of Sonoma County’s most historic and culturally rich towns, is known for its Victorian architecture, vibrant arts scene, and emerging tech community. Strategically located near San Francisco, Petaluma thrives at the intersection of history and innovation.\r\n\r\nKey industries in Petaluma include:\r\n<ul>\r\n \t<li><strong>Technology and Software Development</strong>: Petaluma has become a home for startups and SaaS companies.</li>\r\n \t<li><strong>Agriculture and Food Production</strong>: Dairy, poultry, and organic produce fuel local food innovation.</li>\r\n \t<li><strong>Tourism and Arts</strong>: Live music, art walks, and boutique hospitality define downtown Petaluma.</li>\r\n \t<li><strong>Manufacturing</strong>: Petaluma supports advanced and green manufacturing efforts.</li>\r\n \t<li><strong>Healthcare</strong>: A strong regional network of providers and clinics serves the broader community.</li>\r\n</ul>\r\n<em>Sources: <a href=\"https://cityofpetaluma.org/\" target=\"_blank\" rel=\"noopener\">City of Petaluma</a>, <a href=\"https://sonomaedb.org/\" target=\"_blank\" rel=\"noopener\">Sonoma EDB</a></em>\r\n<h2>How Linked MSP Supports Petaluma</h2>\r\nWhether you’re managing production lines, running a creative studio, or developing the next big app, Linked MSP offers Petaluma businesses reliable, industry-specific IT support.\r\n<ul>\r\n \t<li><strong>Tech Firms</strong>: We support agile workflows with managed cloud services, VPNs, and DevOps integration.</li>\r\n \t<li><strong>Agriculture and Food</strong>: Secure supply chain tracking, inventory systems, and compliance-focused IT.</li>\r\n \t<li><strong>Arts and Event Venues</strong>: Streaming support, ticketing platforms, and AV tech support.</li>\r\n \t<li><strong>Medical Offices</strong>: HIPAA compliance, system backups, and patient data integrity solutions.</li>\r\n</ul>",
+      "intro": "Many small and medium-sized businesses in Petaluma are faced with challenges that are unlike what they have had to deal with in the past. Though the biggest challenge for most, at least small businesses, is utilizing IT or Information Technology, where the rate of change far outpaces many people’s ability to learn. That’s why it is up to a small group of tech-savvy businesses staffed by individuals who have been in the industry for decades to help business owners. Many business owners, unfortunately, fail to realize that cyberattacks are very real. When (cyber attacks) hit a business, it can cripple them to the extent they may even go bankrupt. Furthermore, the number of cyberattacks in recent years has more than quadrupled from previous years, mainly because many systems continue to remain vulnerable. Also, attacking a vulnerable system is easier than patching it or recovering from an attack. Add to that the number of people who are now working from home, and the risk of a data leak or devices being compromised with ransomware and phishing attacks is very real. Cyberattacks are real, and they can cripple just about any size or type of organization. The number of attacks in recent years has skyrocketed, mainly because businesses cannot keep up with the pace of technological development. Add to that an increasing number of people working from home, and there is always the risk of data leaks, devices being compromised, phishing attacks, ransomware and servers becoming a target for denial-of-service attacks, to name a few.",
+      "top": "Linked MSP has established itself as being one of the leading sources of support for businesses in Petaluma. As a company staffed by techies, we deliver enterprise-quality cybersecurity solutions and IT support to small and mid-tier businesses. Our clients have always trusted us to:\r\n\r\n- Protection from cyber-attacks.\r\n- Mitigate damage from an ongoing attack.\r\n- Proactive cyber-security.\r\n- Collaborative IT support.",
+      "image": "/wp-content/uploads/2025/04/Petaluma-e3b059f612328d51c3b6af2372701a2f-scaled-1.jpg",
+      "top_image": "/wp-content/uploads/2025/04/fkjbdf_3bfuy-5.jpg",
+      "sections": [
+        {
+          "title": "Outsourced IT Support That Works",
+          "html": "ITM, or Information Technology Management, has, over the years, become increasingly more complex. Many businesses in Petaluma continue to invest in the latest and greatest technology, but that isn’t always enough. Outsourcing IT ensures that mission-critical support is delivered when needed.\r\n\r\nLinked MSP has a history of providing clients in Petaluma with a competent outsourced IT department, helping businesses to manage their present and future IT needs. The company works with business leaders to prepare the business for challenges ahead, ensuring they have the support and security needed to grow.\r\n\r\nRegardless of the business you own, its operations can’t be interrupted. IT failures and breaches are simply unacceptable, which is why a proactive IT management solution is so important. When you have professionals like us continuously monitoring the network and devices, watching out for unusual activity, it ensures that your business can continue to perform optimally without a hitch.\r\n\r\nOur IT support can also help to supplement a medium-sized business’s internal IT department. Whether you have one or several people, partnering with us often brings a laundry list of expertise that may otherwise not be available. Furthermore, you can reduce the stress and reliance on what may not be a well-staffed internal team.",
+          "image": "/wp-content/uploads/2025/04/dfkjbdfi_3b.jpg"
+        },
+        {
+          "title": "IT Security That Works",
+          "html": "We are living in an age where cyber-attacks against organizations are real, and it isn’t just big businesses that need to worry about it. Small businesses are increasingly becoming a target, and they are often the victims that may end up having to shutter their operations.\r\n\r\nNot having the right cybersecurity plan can cost you big time. That’s why we work with businesses to provide them with enterprise-level cybersecurity. Our security plan has helped many businesses avert potentially devastating attacks, and when there is an attack, the damage or impact can be minimized.\r\n\r\nA significant part of providing cybersecurity is identifying a threat and then developing a strategy accordingly.",
+          "image": "/wp-content/uploads/2025/04/fdkjnfg_fdb3-2.jpg"
+        },
+        {
+          "title": "We work to protect businesses by deploying safeguards to ensure that critical infrastructure services aren’t damaged in the event of an attack.We make sure to do the following:",
+          "html": "- Create limited user-level accounts for everyone working for the business.\r\n- Install UPS and surge protectors.\r\n- Deploy software and hardware firewalls.\r\n- Patch the operating systems and applications.\r\n- Setup email and web filters.\r\n- Secure all wireless access points.\r\n- Deploy encryption.\r\n- Do away with old computers after scrubbing their hard drives.\r\n- Train employees on matters of handling sensitive data and cybersecurity.",
+          "image": "/wp-content/uploads/2025/04/sdkjbfdouhf_3bfg.jpg"
+        },
+        {
+          "title": "Why Should Businesses Choose Linked MSP?",
+          "html": "Today, the challenges faced by many small and midsized businesses in Petaluma are more complex than ever. One of the biggest obstacles is staying ahead of the ever-changing world of Information Technology. With innovation advancing at a rapid pace, it’s becoming increasingly difficult for business owners to keep up—especially without dedicated IT expertise. Meanwhile, many of the most skilled tech professionals are already working in larger firms or the broader tech industry, leaving a gap for local businesses.\r\n\r\nWhen companies fall behind on IT management and security, they become vulnerable to cyberattacks. These digital threats can cause significant disruption and damage a company’s credibility. In recent years, cybercrime has surged, with hackers often targeting businesses with outdated systems or weak security protocols—many of which could have been prevented through proactive IT support.\r\n\r\nThe risks grow even more when employees work remotely. Sensitive information accessed through unsecured home networks can be intercepted through phishing, ransomware, or denial-of-service (DDoS) attacks, creating a perfect storm for IT vulnerabilities.\r\n\r\nAt Linked MSP, we specialize in helping businesses in Petaluma navigate these challenges. We deliver enterprise-level cybersecurity and comprehensive IT support designed for small to mid-sized businesses—protecting your operations, your reputation, and your future growth.",
+          "image": "/wp-content/uploads/2025/04/dfkjbdfi_3b.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Sonoma",
+      "slug": "sonoma",
+      "featured": "<h2>Discovering Sonoma: Where Tradition Meets Innovation</h2>\r\nNestled in the heart of Northern California's Wine Country, <strong>Sonoma</strong> is a picturesque town renowned for its historic charm, world-class wineries, and vibrant community. From the iconic <strong>Sonoma Plaza</strong> to the rolling vineyards that define the landscape, Sonoma offers a blend of rich history and modern sophistication.\r\n\r\nBeyond its vinicultural fame, Sonoma boasts a diverse economy. Key industries include:\r\n<ul>\r\n \t<li><strong>Wine and Craft Beverages</strong>: Home to over 100 wineries and tasting rooms, Sonoma's wine industry is a significant economic driver.</li>\r\n \t<li><strong>Tourism and Hospitality</strong>: With its scenic beauty and cultural attractions, tourism plays a pivotal role in the local economy.</li>\r\n \t<li><strong>Health Services</strong>: A growing sector, providing essential services to the community.</li>\r\n \t<li><strong>Creative and Professional Services</strong>: Including design, marketing, and consulting firms that cater to both local and international clients.</li>\r\n \t<li><strong>Information Technology</strong>: A burgeoning field, with businesses leveraging tech solutions to enhance operations.</li>\r\n</ul>\r\n<em>Sources: <a href=\"https://www.sonomachamber.org/community-profile/\" target=\"_blank\" rel=\"noopener\">Sonoma Chamber of Commerce</a>, <a href=\"https://sonomaedc.org/data-center/industry\" target=\"_blank\" rel=\"noopener\">Sonoma Economic Development Board</a></em>\r\n<h2>How Linked MSP Supports Sonoma's Industries</h2>\r\nAt <strong>Linked MSP</strong>, we understand the unique challenges and opportunities that Sonoma's diverse industries present. Our tailored IT solutions are designed to empower local businesses:\r\n<ul>\r\n \t<li><strong>For Wineries and Craft Beverage Producers</strong>: We offer robust data management and cybersecurity solutions to protect proprietary information and streamline operations.</li>\r\n \t<li><strong>In Tourism and Hospitality</strong>: Our services ensure seamless guest experiences through reliable network infrastructure and support.</li>\r\n \t<li><strong>Healthcare Providers</strong>: We deliver compliant IT systems that prioritize patient confidentiality and efficient service delivery.</li>\r\n \t<li><strong>Creative and Professional Services</strong>: Our cloud solutions and collaborative tools enhance productivity and client engagement.</li>\r\n \t<li><strong>Tech Startups and IT Firms</strong>: We provide scalable IT infrastructure to support growth and innovation.</li>\r\n</ul>",
+      "intro": "Businesses in Sonoma are facing a new wave of IT challenges that demand more attention than ever before. As the pace of digital innovation accelerates, many small and midsize companies struggle to stay ahead of threats. Cyberattacks like ransomware, phishing, and data breaches have become more frequent—often targeting businesses without dedicated tech resources. With more employees working remotely, the risk of compromised devices and unsecured networks only increases. Without the right IT strategy and support, these evolving threats can seriously disrupt operations and put sensitive data at risk.",
+      "top": "Falling behind on IT can leave Sonoma businesses vulnerable to increasingly sophisticated cyberattacks. These threats don’t just disrupt operations—they can severely damage your reputation. As ransomware and malware attacks become more frequent and aggressive, hackers—often operating internationally—exploit overlooked vulnerabilities that could have been patched weeks ago.\r\n\r\nThe risks grow even more with a remote workforce. Sensitive data can be exposed over unsecure home networks, and hackers use phishing emails, unencrypted messages, and DDoS attacks to breach systems and shut down servers.\r\n\r\nAt Linked MSP, we help Sonoma-based businesses stay protected. Our team provides enterprise-level cybersecurity and IT support tailored to the needs of small and midsize organizations.\r\n\r\n<strong>We give business owners peace of mind by delivering:</strong>\r\n<ul>\r\n \t<li>Robust protection from cyber threats</li>\r\n \t<li>Damage control during active attacks</li>\r\n \t<li>Proactive security monitoring</li>\r\n \t<li>Collaborative, responsive IT support</li>\r\n</ul>",
+      "image": "/wp-content/uploads/2025/04/8e840f45e4bd9a274b7cba79508305a2-napa-sonoma-wine-country-1.avif",
+      "top_image": "/wp-content/uploads/2025/04/fkjbdf_3bfuy.jpg",
+      "sections": [
+        {
+          "title": "Why Should Businesses Choose Linked MSP?",
+          "html": "Information Technology Management (ITM) continues to grow in complexity, and businesses in Sonoma are no exception. Many companies invest heavily in new systems and tools—but without the right strategy and support, those investments can fall short. Outsourcing IT gives Sonoma businesses access to mission-critical expertise while boosting operational efficiency.\r\n\r\nAt Linked MSP, we act as your outsourced IT department—managing your current technology needs while preparing you for what’s next. As technology evolves and cybersecurity threats grow, we ensure your systems are secure, stable, and ready to scale.\r\n\r\nIn today’s fast-paced business environment, downtime from IT failures or security breaches isn’t just inconvenient—it’s costly. Our proactive IT management services monitor your systems in real-time, identifying and addressing issues before they disrupt your operations.\r\n\r\nFor businesses in Sonoma, outsourcing IT support means your internal teams can stay focused on what they do best. We complement your existing capabilities, delivering specialized support that saves time, reduces costs, and helps relieve the pressure on in-house staff.",
+          "image": "/wp-content/uploads/2025/04/dfkjbdfi_3b.jpg"
+        },
+        {
+          "title": "Outsourced IT Solutions",
+          "html": "In just a few short years, Information Technology Management (ITM) has evolved dramatically—becoming more intricate and essential than ever. In Sonoma, businesses are doing their best to stay ahead, often investing in advanced systems and tools. But to truly stay competitive and secure, having expert IT support is no longer optional—it’s critical.\r\n\r\nAt Linked MSP, we function as a dedicated outsourced IT department, built to support both your current operations and long-term goals. We help businesses navigate the rising complexity of technology with confidence—backed by robust cybersecurity, reliable infrastructure, and responsive support.\r\n\r\nOur proactive approach means monitoring your systems around the clock, identifying vulnerabilities, and resolving potential issues before they affect your business. No surprises. No downtime.\r\n\r\nFor companies in Sonoma, outsourcing IT isn’t just about convenience—it’s about strategy. We empower internal IT teams to focus on what they do best, while we enhance and extend their capabilities. The result? Smoother operations, stronger security, and less stress across the board.",
+          "image": "/wp-content/uploads/2025/04/sdkjbdfuhdf_2b.jpg"
+        },
+        {
+          "title": "IT Security That Works",
+          "html": "Cyberattacks are a growing threat to organizations of all sizes—and Sonoma-based businesses are no exception. Without a strong cybersecurity strategy, even a single vulnerability can lead to costly consequences. At Linked MSP, we bring enterprise-grade cybersecurity solutions to companies throughout Sonoma, helping them stay protected in an evolving digital landscape.\r\n\r\nOur approach goes beyond basic protection. We work closely with each business to identify potential risks and implement layered security strategies to defend against them. From controlling access to sensitive data to enforcing strong user-level permissions and background checks, we help you build a resilient foundation for your digital operations.\r\n\r\nA strong cybersecurity plan isn’t just protection—it’s peace of mind. Let us help you safeguard what matters most.",
+          "image": "/wp-content/uploads/2025/04/fdkjnfg_fdb3-2.jpg"
+        },
+        {
+          "title": "Our goal is to protect businesses by deploying appropriate safeguards ensuring the protection of critical infrastructure services. We will routinely do the following for clients:",
+          "html": "Here are a few cybersecurity best practices we implement for businesses in Sonoma:\r\n\r\n- Assign employee-specific user accounts with only the access they truly need\r\n\r\n- Install surge protectors and uninterruptible power supplies (UPS) to protect critical systems\r\n\r\n- Keep operating systems and applications fully patched and up to date\r\n\r\n- Use both hardware and software firewalls for multi-layered defense\r\n\r\n- Set up intelligent email and web filtering to block threats before they reach your team\r\n\r\n- Secure wireless access points and your entire business network infrastructure\r\n\r\n- Encrypt sensitive business data—whether it’s stored or in transit\r\n\r\n- Properly retire aging hardware by securely wiping all hard drives\r\n\r\n- Provide employee training on cybersecurity awareness and proper data handling",
+          "image": "/wp-content/uploads/2025/04/sdkjbfdouhf_3bfg.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Windsor",
+      "slug": "windsor",
+      "featured": "<h2>Discovering Windsor: Community, Growth, and Innovation</h2>\r\n<strong>Windsor</strong>, located in the heart of Sonoma County, blends small-town charm with a forward-thinking outlook. Known for its family-friendly atmosphere, thriving downtown green, and annual festivals, Windsor offers a high quality of life supported by a growing economic landscape.\r\n\r\nKey industries shaping Windsor's economy include:\r\n<ul>\r\n \t<li><strong>Tourism and Hospitality</strong>: Its proximity to Wine Country makes Windsor a hub for boutique hotels, local events, and unique dining experiences.</li>\r\n \t<li><strong>Light Manufacturing</strong>: Supporting wine-related and sustainable product industries.</li>\r\n \t<li><strong>Retail and Local Services</strong>: The town green area serves as a community and economic center.</li>\r\n \t<li><strong>Healthcare and Wellness</strong>: An expanding sector focused on the growing population.</li>\r\n \t<li><strong>Information Technology</strong>: More small businesses are adopting digital tools and remote-friendly infrastructure.</li>\r\n</ul>\r\n<em>Sources: <a href=\"https://www.townofwindsor.com/\" target=\"_blank\" rel=\"noopener\">Town of Windsor</a>, <a href=\"https://sonomaedb.org/\" target=\"_blank\" rel=\"noopener\">Sonoma County Economic Development Board</a></em>\r\n<h2>How Linked MSP Supports Windsor's Businesses</h2>\r\nLinked MSP delivers flexible, modern IT solutions to support Windsor's mix of retail, wellness, tourism, and tech ventures.\r\n<ul>\r\n \t<li><strong>Retail and Restaurants</strong>: We help optimize POS systems, guest Wi-Fi, and cybersecurity.</li>\r\n \t<li><strong>Healthcare and Wellness</strong>: Compliance-driven IT with secure record management and communication tools.</li>\r\n \t<li><strong>Event Venues and Hospitality</strong>: Reliable IT infrastructure for scheduling, booking, and customer management.</li>\r\n \t<li><strong>Local Startups</strong>: Scalable systems, cloud backups, and IT support tailored to remote teams and hybrid setups.</li>\r\n</ul>",
+      "intro": "Many small and medium-sized businesses in Windsor are unable to keep up with the rapid change in IT technology. Unfortunately, the inability to keep up with the latest changes to software, hardware and cyber-security often means that these businesses are at risk of cyber-attacks. While in the past, cyber-attacks were generally targeted against large multi-national corporations, today, even small businesses are becoming a target. Small business owners in Windsor need to realize that they can no longer leave their networks and IT infrastructure to chance. Add to that the increasing number of employees working from home and the multitude of external devices connected to a business's network. You have the perfect recipe for disaster without the proper cyber-security protocols in place. Today, small businesses are at risk of being compromised by phishing attacks, denial of service attacks, ransomware, etc. Every one of these attack vectors can be potentially devastating.",
+      "top": "Linked MSP is one of the leading sources of IT support for businesses across Windsor. We pride ourselves on delivering enterprise-level cyber-security and IT support measures to both small and large businesses alike.\r\n\r\nOur IT solutions include:\r\n<ul>\r\n \t<li>Proactive cyber-security.</li>\r\n \t<li>Prevention and protection from cyber-attacks.</li>\r\n \t<li>Mitigating damage from ongoing attacks.</li>\r\n \t<li>Collaborative IT support service.</li>\r\n</ul>",
+      "image": "/wp-content/uploads/2025/04/Windsor-691bbad0d92863535bbad0a949a0e2b1-2-1.webp",
+      "top_image": "/wp-content/uploads/2025/04/fkjbdf_3bfuy-4.jpg",
+      "sections": [
+        {
+          "title": "Outsourced IT Solutions",
+          "html": "ITM or Information Technology Management is a complex subject that has grown in complexity over the years. That’s why even though businesses in Windsor are investing in the latest and greatest IT technology, they still can’t be assured of security. Also, many times, these businesses can’t entirely leverage these new technologies’ performance and power metrics.\r\n\r\nAt Linked MSP, our teams have years of experience working as IT professionals; we are up to date on the latest technology, which allows us to meet the present and future needs of a business. Our goal is to ensure that businesses are always prepared for the challenges ahead, which means they always have the data security and support needed.\r\n\r\nRegardless of the type or size of business, no business can afford to have its operations interrupted because of breaches or failure of IT systems. Our proactive IT management service makes sure that there is always a team monitoring your network and connected devices for unusual activity. If detected, we quickly move into high gear to stop the possible attack.\r\n\r\nOur outsourced IT support can also help businesses by supplementing their internal IT teams. That way, internal teams can focus on their core areas of expertise and leave everything else to us. Businesses can save a great deal of time and money with this approach by benefiting from the best of both worlds.",
+          "image": "/wp-content/uploads/2025/04/dfkjbdfi_3b.jpg"
+        },
+        {
+          "title": "IT Security That Works",
+          "html": "Businesses in Windsor, regardless of size, are under a real threat of cyber-attacks, especially if their security is outdated. Furthermore, not having a security plan in place can end up costing businesses a lot of money. In some cases, it can even lead to a business having to shut down operations.\r\n\r\nLinked MSP works with businesses to ensure they are protected with enterprise-level cyber-security regardless of their size. A proactive approach helps to reduce the risk of attacks and minimizes any impact if an attack were to occur.\r\n\r\nWe work with businesses to help identify cyber-threats and then design a security strategy based on that. Our team also works on controlling key identifying information by running background checks and creating accounts with limited access.",
+          "image": "/wp-content/uploads/2025/04/fdkjnfg_fdb3-2.jpg"
+        },
+        {
+          "title": "We will routinely do the following:",
+          "html": "- Install UPS and surge protector systems.\r\n- Create accounts that limit access to users beyond their security clearance.\r\n- Deploy software and hardware firewalls.\r\n- Patch and update the operating system.\r\n- Setup email and web filters.\r\n- Secure the business’s wireless access points and overall corporate network.\r\n- Make sure that encryption is used to protect business information.\r\n- Get rid of aging computers after thoroughly scrubbing their hard drives.\r\n- Train employees on matters of cyber-security and handling sensitive data.",
+          "image": "/wp-content/uploads/2025/04/sdkjbfdouhf_3bfg.jpg"
+        },
+        {
+          "title": "Why Should Businesses Choose Linked MSP?",
+          "html": "Today, the challenges faced by many small and midsized businesses in Windsor are more complex than ever. One of the biggest obstacles is keeping up with the rapidly evolving world of Information Technology. With innovation accelerating at breakneck speed, business owners are finding it harder to stay ahead—especially without dedicated technical expertise. The reality is, most highly skilled IT professionals are already working in the tech sector, making it even more difficult for smaller companies to compete.\r\n\r\nWhen businesses fall behind on IT maintenance and security, they become prime targets for cyberattacks. These malicious breaches don’t just interrupt operations—they damage reputations and erode customer trust. In recent years, the number and severity of cyber threats have surged, with bad actors often operating internationally, exploiting vulnerabilities that could have been resolved with proactive IT support.\r\n\r\nThe risks are even greater now with so many employees working remotely. Sensitive company data is often accessed through unprotected home networks, leaving businesses exposed to phishing, ransomware, and denial-of-service (DDoS) attacks.\r\n\r\nAt Linked MSP, we proudly support businesses in Windsor with enterprise-grade IT solutions and cybersecurity services. We help small and mid-market companies secure their data, maintain operational continuity, and confidently navigate today’s complex digital landscape.",
+          "image": "/wp-content/uploads/2025/04/sdkjbdfuhdf_2b.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Healdsburg",
+      "slug": "healdsburg",
+      "featured": "<h2>Healdsburg: A Harmony of Agriculture, Hospitality, and Innovation</h2>\r\n<strong>Healdsburg</strong>, a charming town in Sonoma County, is known for its refined wine country ambiance and community-focused values. With boutique hotels, fine dining, and thriving vineyards, it's a favorite destination for visitors and a home for many flourishing businesses.\r\n\r\nHealdsburg's local economy includes:\r\n<ul>\r\n \t<li><strong>Wine and Agriculture</strong>: Family-owned vineyards and sustainable farming practices define the local identity.</li>\r\n \t<li><strong>Tourism</strong>: An upscale destination, the city supports a growing network of hotels, restaurants, and artisanal shops.</li>\r\n \t<li><strong>Retail and Local Services</strong>: A bustling downtown filled with independent retailers and service providers.</li>\r\n \t<li><strong>Creative and Tech Startups</strong>: A small but growing scene of entrepreneurs and remote professionals looking for quality of life and digital connectivity.</li>\r\n</ul>\r\n<em>Sources: <a href=\"https://www.ci.healdsburg.ca.us/\" target=\"_blank\" rel=\"noopener\">City of Healdsburg</a>, <a href=\"https://www.healdsburg.com/\" target=\"_blank\" rel=\"noopener\">Healdsburg Chamber of Commerce</a></em>\r\n<h2>Linked MSP's Role in Healdsburg's Business Growth</h2>\r\nLinked MSP brings enterprise-grade IT services to the heart of Healdsburg, helping its businesses remain competitive and secure:\r\n<ul>\r\n \t<li><strong>Vineyards and Wineries</strong>: We provide secure POS systems, inventory management, and data protection for wine producers.</li>\r\n \t<li><strong>Hospitality Businesses</strong>: IT support for online booking systems, digital concierge services, and back-office operations.</li>\r\n \t<li><strong>Retail and Local Services</strong>: Reliable network infrastructure, cloud backups, and endpoint security.</li>\r\n \t<li><strong>Remote Professionals and Tech Startups</strong>: Scalable infrastructure, cloud tools, and ongoing IT consultation to support flexible work models.</li>\r\n</ul>",
+      "intro": "Cyberattacks against organizations today are a reminder of the threats businesses face continually. Not having a security plan in place can be costly with long-term effects. Linked MSP brings enterprise-level cybersecurity practices to small and middle market clients, reducing the risk of attacks and minimizing impact should an attack occur.",
+      "top": "We deliver peace of mind for business owners by working to ensure:\r\n\r\n- Prevention of cyber-attacks.\r\n- Mitigate the damage done by an ongoing attack.\r\n- Offer proactive cyber-security.\r\n- Collaborative IT support.",
+      "image": "/wp-content/uploads/2025/04/Healdsburg-downtown-healdsburg-street-1.jpg",
+      "top_image": "/wp-content/uploads/2025/04/fkjbdf_3bfuy-3.jpg",
+      "sections": [
+        {
+          "title": "Why Should Businesses Choose Linked MSP?",
+          "html": "Today, the challenges faced by many midsized and small businesses in Healdsburg are unprecedented. One of the most significant challenges for businesses is Information Technology, mainly because the pace of change makes it hard for business owners to keep up. The only people capable of keeping up with this rapid pace of chance are tech-savvy individuals, many of whom are already employed in the tech industry.\r\n\r\nThe unfortunate situation caused by business owners not being ahead of the curve, so to speak, means that they often become victims of cyber attacks. Not only do these malicious attacks cripple an organization, but they tarnish its reputation. The number of attacks in recent years has skyrocketed, with tech-savvy attackers often based in other countries taking advantage of vulnerabilities that should otherwise have been patched months and sometimes years ago.\r\n\r\nThe risk of cyberattacks is further compounded by the number of people now working from home, accessing sensitive data via insecure home internet connections. Unencrypted emails and internet connections can be compromised in various ways, from phishing attacks to crippling ransomware attacks and DDOS or denial of service attacks, amongst others.\r\n\r\nAt Linked MSP, we are one of the leading sources of support for businesses in Healdsburg. We offer enterprise-quality cybersecurity and IT support to small and middle-market businesses.",
+          "image": "/wp-content/uploads/2025/04/dfkjbdfi_3b.jpg"
+        },
+        {
+          "title": "Outsourced IT Support for Healdsburg Businesses",
+          "html": "We’ve seen Information Technology Management (ITM) become a lot more complex in a few short years. However, businesses in Healdsburg are consistently investing in the latest and greatest they can afford. Outsourcing IT support delivers practical mission-critical support, which in turn maximizes efficiency.\r\n\r\nWe provide businesses with a highly competent outsourced IT department that will manage their present and future needs. Our team works with you to prepare your business for future challenges. The goal is iron-clad data security and much-needed support owing to the rising complexity of technology.\r\n\r\nOur team makes sure that your business isn’t interrupted by security breaches or IT failures. We take a proactive approach to IT management by continuously monitoring your network and all associated devices.\r\n\r\nOur outsourced IT support in Healdsburg also helps businesses supplement their regular IT teams. The in-house teams can focus on core areas of their expertise while we supplement their expertise, consequently saving time and money.",
+          "image": "/wp-content/uploads/2025/04/sdkjbdfuhdf_2b.jpg"
+        },
+        {
+          "title": "IT Security That Works",
+          "html": "Today, cyber attacks against businesses of all sizes are very real. Just about every business is under threat. That’s why having the right cyber security plan in place is so important. Not having one is no longer an option. Out-of-date security is just as good as not having security at all.\r\n\r\nAt Linked MSP in Healdsburg, we offer enterprise-level cyber security to businesses, regardless of their size. We minimize attacks and their impact on your organization.\r\n\r\nA significant part of providing this service is identifying a threat and then developing a security strategy to deal with it. One of the keys is identifying and controlling access to all critical information within the organization. It is essential to run background checks, create secure user-level accounts and policies across the organization for everyone.",
+          "image": "/wp-content/uploads/2025/04/fdkjnfg_fdb3-2.jpg"
+        },
+        {
+          "title": "We will routinely:",
+          "html": "- Create user-level accounts for all employees, effectively limiting their access to what they need.\r\n- Install UPS and surge protectors.\r\n- Patch operating systems and associated applications.\r\n- Deploy firewalls.\r\n- Setup email filters and internet filters.\r\n- We also secure the wireless access points of a business.\r\n- Ensure that encryption is used by default.\r\n- Replace aging computer systems and software.\r\n- Train employees on handling sensitive data and cyber-security.",
+          "image": "/wp-content/uploads/2025/04/sdkjbfdouhf_3bfg.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Santa Rosa",
+      "slug": "santa-rosa",
+      "featured": "<h2>Exploring Santa Rosa: The Urban Heart of Wine Country</h2>\r\n<strong>Santa Rosa</strong>, the largest city in Sonoma County, blends the vibrancy of urban life with the tranquil charm of wine country. Known for its cultural attractions, historic neighborhoods, and proximity to some of the region's most celebrated vineyards, Santa Rosa is a dynamic hub for both residents and businesses.\r\n\r\nSanta Rosa's economic landscape is driven by a range of industries, including:\r\n<ul>\r\n \t<li><strong>Healthcare</strong>: Home to several major medical centers and clinics, healthcare is a core economic pillar.</li>\r\n \t<li><strong>Technology and Innovation</strong>: A growing sector that includes software development, IT services, and tech startups.</li>\r\n \t<li><strong>Tourism and Hospitality</strong>: Fueled by wine tourism, local attractions, and natural beauty.</li>\r\n \t<li><strong>Manufacturing</strong>: Light manufacturing and food production play key roles in the local economy.</li>\r\n \t<li><strong>Education</strong>: Santa Rosa Junior College and other institutions contribute to a robust educational sector.</li>\r\n</ul>\r\n<em>Sources: <a href=\"https://www.srcity.org/\" target=\"_blank\" rel=\"noopener\">City of Santa Rosa</a>, <a href=\"https://www.santarosachamber.com/\" target=\"_blank\" rel=\"noopener\">Santa Rosa Metro Chamber</a></em>\r\n<h2>How Linked MSP Supports Santa Rosa Businesses</h2>\r\nAt <strong>Linked MSP</strong>, we offer reliable and proactive IT support tailored to Santa Rosa's diverse economy:\r\n<ul>\r\n \t<li><strong>Healthcare Providers</strong>: We implement HIPAA-compliant systems and offer 24/7 monitoring to ensure patient data stays secure.</li>\r\n \t<li><strong>Technology Firms</strong>: Scalable infrastructure, DevOps consulting, and cybersecurity tools to support growth.</li>\r\n \t<li><strong>Tourism &amp; Hospitality</strong>: Guest Wi-Fi, secure booking platforms, and reliable on-site support to improve customer experiences.</li>\r\n \t<li><strong>Educational Institutions</strong>: Support for remote learning tools, secure networks, and classroom technology.</li>\r\n \t<li><strong>Manufacturers</strong>: Automation integration, secure cloud solutions, and system uptime assurance.</li>\r\n</ul>",
+      "intro": "The challenges faced by small and midsize businesses in Santa Rosa are unlike anything in the past. However, one of the biggest challenges for businesses is IT or Information Technology, where the pace of change is making it nearly impossible for all but the most tech-savvy businesses to keep up. Cyberattacks are real, and they can cripple just about any size or type of organization. The number of attacks in recent years has skyrocketed, mainly because businesses cannot keep up with the pace of technological development. Add to that an increasing number of people working from home, and there is always the risk of data leaks, devices being compromised, phishing attacks, ransomware and servers becoming a target for denial-of-service attacks, to name a few.",
+      "top": "Linked MSP has always been one of the leading sources of critical support for businesses in Santa Rosa. We deliver enterprise-quality cyber-security and IT support solutions to middle market and small businesses. Many clients have been with us for years and trust us to deliver:\r\n\r\n- Protection from cyber-attacks.\r\n- Mitigate damage from an ongoing attack.\r\n- Proactive cyber-security.\r\n- Collaborative IT support.",
+      "image": "/wp-content/uploads/2025/04/shutterstock_1060891307__7605x5073____v1220x.jpg",
+      "top_image": "/wp-content/uploads/2025/04/fkjbdf_3bfuy-2.jpg",
+      "sections": [
+        {
+          "title": "Why Should Businesses Choose Linked MSP?",
+          "html": "Information Technology Management (ITM) has become exponentially more complex over the years, with businesses in Santa Rosa often investing in the latest and greatest. Outsourcing IT helps deliver effective mission-critical support, helping to maximize efficiency.\r\n\r\nLinked MSP provides clients with a competent outsourced IT department, which manages a business’s current and future IT needs. We prepare businesses for the challenges ahead to ensure that they have the data security and support needed as technology becomes more complex.\r\n\r\nThe pace of business today means that your business can’t afford to have its operations interrupted with IT failure or security breaches. Proactive IT management means that you have a team of professionals like us continuously monitoring the network and associated devices, looking for and checking unusual activity before impacting your operations.\r\n\r\nOutsourced IT support in Santa Rosa can help local businesses supplement their internal teams effectively by having those teams focus on the core areas of their expertise, with us, i.e. their outsourced partners supplementing the internal department’s expertise. In a way, companies that outsource their IT needs can end up saving time and money while reducing the stress and reliance on internal teams.",
+          "image": "/wp-content/uploads/2025/04/dfkjbdfi_3b.jpg"
+        },
+        {
+          "title": "Outsourced IT Solutions",
+          "html": "We’ve seen Information Technology Management (ITM) become a lot more complex in a few short years. However, businesses in Santa Rosa are consistently investing in the latest and greatest they can afford. Outsourcing IT support delivers practical mission-critical support, which in turn maximizes efficiency.\r\n\r\nWe provide businesses with a highly competent outsourced IT department that will manage their present and future needs. Our team works with you to prepare your business for future challenges. The goal is iron-clad data security and much-needed support owing to the rising complexity of technology.\r\n\r\nOur team makes sure that your business isn’t interrupted by security breaches or IT failures. We take a proactive approach to IT management by continuously monitoring your network and all associated devices.\r\n\r\nOur outsourced IT support in Santa Rosa also helps businesses supplement their regular IT teams. The in-house teams can focus on core areas of their expertise while we supplement their expertise, consequently saving time and money.",
+          "image": "/wp-content/uploads/2025/04/sdkjbdfuhdf_2b.jpg"
+        },
+        {
+          "title": "IT Security That Works",
+          "html": "Cyber attacks against organisations of all sizes are real, and all businesses are under threat, especially if their security is out of date. Not having the right cyber-security plan can be costly in the long term. At Linked MSP, we provide enterprise-level cyber-security to businesses of all sizes in Santa Rosa, which effectively reduces the risk of attacks while also minimizing its impact should they occur.\r\n\r\nA big part of providing cyber-security solutions is identifying a threat and then developing a security strategy to protect against it. Some of the keys to any business’s cyber-security are identifying and controlling access to key business information, making it a point to run background checks, creating user-level accounts for every employee, and policies for cyber-security.",
+          "image": "/wp-content/uploads/2025/04/fdkjnfg_fdb3-2.jpg"
+        },
+        {
+          "title": "Our goal is to protect businesses by deploying appropriate safeguards ensuring the protection of critical infrastructure services. We will routinely do the following for clients:",
+          "html": "- Create user-level accounts for employees, limiting their access beyond what they need.\r\n- Install surge protectors and UPS systems.\r\n- Patch all operating systems and any applications running.\r\n- Deploy hardware and software firewalls.\r\n- Setup email and web filters.\r\n- Secure the business’s wireless access - points and overall corporate network.\r\n- Make sure that encryption is used to protect business information.\r\n- Get rid of aging computers after thoroughly scrubbing their hard drives.\r\n- Train employees on matters of cyber-security and handling sensitive data.",
+          "image": "/wp-content/uploads/2025/04/sdkjbfdouhf_3bfg.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Napa",
+      "slug": "napa",
+      "featured": "<h2>Discovering Napa: Where Innovation Meets Elegance</h2>\r\nNapa, California is world-renowned for its wine country charm, but there's far more to this region than just vineyards. With a blend of natural beauty, thriving local businesses, and a strong sense of community, <strong>Napa</strong> offers a unique environment where tradition and modern enterprise coexist.\r\n\r\nIndustries that drive Napa's economy include:\r\n<ul>\r\n \t<li><strong>Viticulture and Winemaking</strong>: Napa Valley is a global leader in wine production, home to hundreds of wineries and estates.</li>\r\n \t<li><strong>Tourism and Hospitality</strong>: With its luxury resorts, gourmet dining, and scenic attractions, tourism is a key economic engine.</li>\r\n \t<li><strong>Healthcare Services</strong>: A strong healthcare network supports both residents and visitors alike.</li>\r\n \t<li><strong>Agriculture and Specialty Foods</strong>: Beyond wine, Napa is known for olives, cheeses, and farm-to-table products.</li>\r\n \t<li><strong>Professional and Technical Services</strong>: Including finance, legal, and IT consulting firms supporting the local ecosystem.</li>\r\n</ul>\r\n<em>Sources: <a href=\"https://www.cityofnapa.org/477/Economic-Development\" target=\"_blank\" rel=\"noopener\">City of Napa Economic Development</a>, <a href=\"https://napachamber.com/\" target=\"_blank\" rel=\"noopener\">Napa Chamber of Commerce</a></em>\r\n<h2>How Linked MSP Supports Napa's Local Businesses</h2>\r\nAt <strong>Linked MSP</strong>, we tailor IT services that align with Napa's unique blend of industries. Our solutions are scalable, secure, and designed to drive innovation.\r\n<ul>\r\n \t<li><strong>Wineries and Vineyards</strong>: We offer secure data management, inventory tracking systems, and cybersecurity protocols to protect proprietary information.</li>\r\n \t<li><strong>Tourism and Hospitality</strong>: Our IT infrastructure support ensures seamless booking, check-in systems, and reliable Wi-Fi experiences for guests.</li>\r\n \t<li><strong>Healthcare Providers</strong>: HIPAA-compliant systems and 24/7 support keep patient data safe and accessible.</li>\r\n \t<li><strong>Agri-businesses</strong>: We assist in integrating smart agriculture technologies and monitoring systems for food safety and production efficiency.</li>\r\n \t<li><strong>Professional Services</strong>: Secure cloud storage, workflow automation, and virtual collaboration tools to support legal, financial, and consulting firms.</li>\r\n</ul>",
+      "intro": "Today, businesses face an increasing number of challenges in Napa. Small and midsized businesses are facing an immense challenge. Information Technology is one of the biggest challenges to many businesses. One of the reasons for IT being a challenge is the immense pace at which it is changing. The rate and pace of change are making it near impossible for many business owners to keep up. However, the only individuals equipped to keep up with the change are IT or tech-savvy people, many of whom are employed in the tech industry.",
+      "top": "Being behind in IT means that businesses are easy victims of various malicious cyber attacks. Not only do these attacks cripple their business, but they also tarnish their credibility. Furthermore, since mounting a cyber attack has become easier, the frequency and aggression associated with malware and ransomware attacks have increased. Often these cyber attackers operate with impunity from countries outside of the US taking advantage of vulnerabilities that should have been patched weeks ago.\r\n\r\nThe risk of being hacked or hijacked is further compounded by a growing number of employees who are forced to work from home. Many times the sensitive data is exposed or at least potentially exposed across insecure domestic internet connections. Hackers can easily read unencrypted emails and hack into insecure home networks using phishing attacks and DDOS to cripple mail and web servers.\r\n\r\nAt Linked MSP, we have been helping businesses across Napa ensure that their business is shielded from such attacks. We offer excellent quality cybersecurity and IT support to middle market and small businesses.\r\n\r\nWe offer business owners peace of mind, ensuring:\r\n\r\n- Protection from cyber-attacks.\r\n- Mitigate damage from an ongoing attack.\r\n- Proactive cyber-security.\r\n- Collaborative IT support.",
+      "image": "/wp-content/uploads/2025/04/shutterstock_2262052357-min-1038x778-1-1.jpg",
+      "top_image": "/wp-content/uploads/2025/04/fkjbdf_3bfuy-1.jpg",
+      "sections": [
+        {
+          "title": "Is Outsourced IT Support For My Business?",
+          "html": "Over the years, Information Technology Management (ITM) has become increasingly more complex. The problem with many businesses in Napa is that even though they have invested in the latest and great technology, the pace of development has outpaced their ability to keep up. That’s why outsourcing IT support is so important for businesses of all sizes.\r\n\r\nSince we live and breathe IT, our team is in the best position to provide competently outsourced IT support to manage a business’s future and present needs. Our team works with business owners to prepare their systems and networks for the future. We ensure iron-clad data and system-level security, regardless of its complexity.\r\n\r\nWe ensure that clients can continue to operate their business uninterrupted by IT failures and breaches. Our team continuously monitors your network and associated devices, countering any attacks before they take a toll on your business.\r\n\r\nWe can also supplement your in-house IT support team in Napa. That way, the in-house teams can focus on their core areas of expertise while we supplement their expertise. This approach can save your business both time and money.",
+          "image": "/wp-content/uploads/2025/04/dfkjbdfi_3b.jpg"
+        },
+        {
+          "title": "IT Security That Works",
+          "html": "We can tell you from experience that cyber attacks are launched against businesses regardless of size. That’s why your business, like every other, is in danger of being attacked. Having a solid cyber security plan in place is more important than ever before because an out-of-date plan is like not having security at all!\r\n\r\nAt Linked MSP in Napa, our service provides enterprise-level cyber security regardless of how big or small. Our goal is to minimize attacks and their impact on a business. A big part of making sure that the service works is to identify and eliminate threats before they even start interfering with a business. The other key is to identify and strictly control access to all information deemed ‘critical’ within the organization. Our team needs to run background checks and create well-thought-of user-level accounts and policies for everyone part of the business",
+          "image": "/wp-content/uploads/2025/04/fdkjnfg_fdb3-2.jpg"
+        },
+        {
+          "title": "We Routinely:",
+          "html": "- Create user-level accounts for employees, limiting their access beyond what they need.\r\n- Install surge protectors and UPS systems.\r\n- Patch all operating systems and any applications running.\r\n- Deploy hardware and software firewalls.\r\n- Setup email and web filters.\r\n- Secure the business’s wireless access points and overall corporate network.\r\n- Make sure that encryption is used to protect business information.\r\n- Get rid of aging computers after thoroughly scrubbing their hard drives.\r\n- Train employees on matters of cyber-security and handling sensitive data.",
+          "image": "/wp-content/uploads/2025/04/sdkjbfdouhf_3bfg.jpg"
+        },
+        {
+          "title": "Why Should Businesses Choose Linked MSP?",
+          "html": "Information Technology Management (ITM) is becoming increasingly complex, and Napa’s diverse business community is feeling the pressure. From boutique wineries to healthcare providers and hospitality venues, companies are investing in advanced systems to stay competitive—but without a solid IT strategy and expert guidance, those investments can miss the mark. That’s where outsourcing IT becomes a game-changer for Napa-based businesses.\r\n\r\nAt Linked MSP, we serve as your dedicated outsourced IT department, handling your current tech needs while preparing your systems for what’s ahead. As cybersecurity threats grow and technology evolves, we make sure your infrastructure is secure, dependable, and built for long-term growth.\r\n\r\nIn Napa’s fast-moving business landscape, IT disruptions and security breaches can lead to costly downtime. Our proactive IT management services provide real-time monitoring and support, allowing us to resolve issues before they impact your day-to-day operations.\r\n\r\nBy outsourcing IT with Linked MSP, Napa businesses empower their internal teams to stay focused on their strengths. We bring in the specialized knowledge and support needed to reduce overhead, increase efficiency, and help your business thrive—without the stress of managing IT alone.",
+          "image": "/wp-content/uploads/2025/04/sdkjbdfuhdf_2b.jpg"
+        }
+      ]
+    }
+  ],
+  "active_hero": "/wp-content/uploads/2025/04/Active-Threat-Response-Team.webp",
+  "contact_hero": "/wp-content/uploads/2025/04/Contact.webp",
+  "help_hero": "/wp-content/uploads/2025/04/Get-IT-Help.webp",
+  "getstarted_hero": "/wp-content/uploads/2025/05/get-started.webp",
+  "group_hero_images": {
+    "outsourced-it-support": "/wp-content/uploads/2025/04/sdkjbf_2bf.jpg",
+    "cybersecurity-services": "/wp-content/uploads/2025/04/cybersecurity-square.jpg",
+    "market-specific-solutions": "/wp-content/uploads/2025/04/sdfkjbf_2bf.jpg",
+    "compliance": "/wp-content/uploads/2025/05/Compliance-service.webp"
+  },
+  "service_hero": "/wp-content/uploads/2025/04/sdkjbf_2bf.jpg",
+  "news_hero": "/wp-content/uploads/2025/04/News-Page.webp",
+  "getstarted_video": "/wp-content/uploads/2025/05/get-started.mp4",
+  "getstarted_poster": "/wp-content/uploads/2025/05/get-started-still.webp",
+  "groupEditorial": {
+    "outsourced-it-support": {
+      "intro": "Linked MSP provides mission-critical IT support on special projects as well as traditional MSP (IT Managed Service Provider) support. Outsourcing IT Support enables our clients to focus on what they do best, while relying on an experienced, collaborative IT resource to provide support in managing some or all of their IT needs.",
+      "title": "Outsourced IT Support"
+    },
+    "cybersecurity-services": {
+      "intro": "Cyberattacks against organizations today are a reminder of the threats businesses face continually. Not having a security plan in place can be costly with long-term effects. Linked MSP brings enterprise-level cybersecurity practices to small and middle market clients, reducing the risk of attacks and minimizing impact should an attack occur.\r\n\r\n<strong>Linked MSP provides enterprise-class cybersecurity services to protect your business assets on premise, remotely or in the cloud.</strong>",
+      "title": "Cybersecurity Services"
+    },
+    "market-specific-solutions": {
+      "intro": "Linked MSP serves a wide range of small and middle market companies. We customize solutions based on industry-specific needs. Here are several focus markets we support.",
+      "title": "Market-Specific Solutions",
+      "extra": "<h2>Other Industries We Have Helped</h2>\r\n<ul>\r\n \t<li>Insurance</li>\r\n \t<li>Non-Profits</li>\r\n \t<li>SMB Market</li>\r\n \t<li>Food</li>\r\n \t<li>Manufacturing</li>\r\n \t<li>Construction</li>\r\n \t<li>Law Firms</li>\r\n \t<li>Distribution</li>\r\n</ul>"
+    },
+    "compliance": {
+      "intro": "Linked MSP helps organizations navigate complex regulatory requirements like CMMC, NIST, HIPAA, and PCI. We partner with your Qualified Security Assessor to ensure you’re prepared for audits, while continuously monitoring both perimeter and internal systems to safeguard personal data and payment information from evolving cyber threats",
+      "title": "Compliance"
+    }
+  },
+  "cyberApproach": [
+    {
+      "id": "2839",
+      "title": "Govern",
+      "slug": "govern",
+      "html": "“Establish and monitor the organization’s cybersecurity risk management strategy, expectations, and policy.” – NIST\r\n<ul>\r\n \t<li>Understand the organization’s mission, context, and priorities</li>\r\n \t<li>Define cybersecurity strategy and supply chain risk management</li>\r\n \t<li>Assign clear roles, responsibilities, and authorities</li>\r\n \t<li>Establish and communicate cybersecurity policies</li>\r\n \t<li>Provide oversight and continuous monitoring of cybersecurity efforts</li>\r\n</ul>",
+      "image": "/wp-content/uploads/2025/05/Govern.webp"
+    },
+    {
+      "id": "2334",
+      "title": "Identify",
+      "slug": "identify",
+      "html": "<p>“Develop the organizational understanding to manage cybersecurity risk to systems, assets, data, and capabilities.” – NIST</p>\n<ul>\n<li>Identify and control who has access to key business information</li>\n<li>Conduct background checks</li>\n<li>Require individual user accounts for each employee</li>\n<li>Create policies and procedures for information security</li>\n</ul>",
+      "image": "/wp-content/uploads/2025/03/dfkjbdfi_3b.jpg"
+    },
+    {
+      "id": "2335",
+      "title": "Protect",
+      "slug": "protect",
+      "html": "<p>“Develop and implement the appropriate safeguards to ensure delivery of critical infrastructure services.” – NIST</p>\n<ul>\n<li>Limit employee access to data and information</li>\n<li>Install surge protectors and uninterruptible power supply (UPS)</li>\n<li>Patch your operating systems and applications</li>\n<li>Install and activate software and hardware firewalls on all your business networks</li>\n<li>Secure your wireless access point and networks</li>\n<li>Set up web and email filters</li>\n<li>Use encryption for sensitive business information</li>\n<li>Dispose of old computers and media safely</li>\n<li>Train your employees</li>\n</ul>",
+      "image": "/wp-content/uploads/2025/03/fkjbdf_3bfuy.jpg"
+    },
+    {
+      "id": "2336",
+      "title": "Detect",
+      "slug": "detect",
+      "html": "<p>“Develop and implement the appropriate activities to identify the occurrence of a cybersecurity event.” – NIST</p>\n<ul>\n<li>Install and update anti-virus, spyware, and other malware programs</li>\n<li>Maintain and monitor logs</li>\n<li>Review anomalies and other events</li>\n<li>Create and implement detection processes</li>\n</ul>",
+      "image": "/wp-content/uploads/2025/03/fdkjnfg_fdb3.jpg"
+    },
+    {
+      "id": "2337",
+      "title": "Respond",
+      "slug": "respond",
+      "html": "<p>“Develop and implement the appropriate activities to take action regarding a detected cybersecurity event.” – NIST</p>\n<ul>\n<li>Develop a plan for disasters and info security incidents</li>\n<li>Communicate to key stakeholders immediately and completely</li>\n<li>Mitigate impact of attacks</li>\n<li>Develop and implement improvements</li>\n</ul>",
+      "image": "/wp-content/uploads/2025/03/sdkjbdfuhdf_2b.jpg"
+    },
+    {
+      "id": "2338",
+      "title": "Recover",
+      "slug": "recover",
+      "html": "“Develop and implement the appropriate activities to maintain plans for resilience and to restore any capabilities or services that were impaired due to a cybersecurity event.” – NIST\r\n<ul>\r\n \t<li>Make full backups of important business data/info</li>\r\n \t<li>Make incremental backups of important business data/info</li>\r\n \t<li>Consider cyber insurance</li>\r\n \t<li>Make improvements to processes/procedures/tech</li>\r\n</ul>",
+      "image": "/wp-content/uploads/2025/03/sdkjbfdouhf_3bfg.jpg"
+    }
+  ],
+  "cyberIntro": {
+    "title": "The Linked MSP 6-Part Approach",
+    "html": "We employ industry-leading tools and processes to direct and support our client’s cybersecurity strategies by leveraging the <a href=\"https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0\" target=\"_blank\" title=\"Visit CISA.gov\">CISA CPG 2.0 Guidance</a> and the <a href=\"https://www.nist.gov/cyberframework\" target=\"_blank\" title=\"Visit NIST.gov\">NIST CSF 2.0 Framework</a>. The National Institute for Standards and Technology (NIST) guidelines are divided into six functions.",
+    "listIntro": "NIST developed this 6 function framework, in conjunction with several of the most sophisticated security organizations in the world. They created this framework in 2013, and the frameworks have been tested, reviewed, and revised since that time. The stated purposes of the NIST cybersecurity framework are to:"
+  },
+  "cyberExtra": [
+    {
+      "title": "It's not a question of IF you'll be threatened but a question of WHEN.",
+      "html": "<h3>You Can Reduce Your Risk</h3><p>According to the Online Trust Alliance (OTA), 93% of all breaches could have been prevented in the past year.</p><p>But if these attacks happen, you will be asked: “What did you do to minimize the impact of the attack on your business and on your customers?” How will you reply when you are asked what steps you took to minimize the impact of breaches? Will your answer be that you did nothing? Did you incorporate standards and best practices for cybersecurity? Do you really know WHAT you did? Did you take the right steps to avoid those breaches? Linked MSP provides a broad range of services designed to ensure a high level of security for your network and your data.</p>",
+      "image": "/wp-content/uploads/2025/04/cyber-security-business.jpg"
+    },
+    {
+      "title": "The Cost of Cyberattacks",
+      "html": "<p>Cyberattacks are a constant threat – a fact of life; a harsh reality of doing business today. And when they happen, there is a price to pay. The impact of these breaches are extraordinary: the total financial impact of ransomware attacks Is over $5 billion a year. When an attack happens, the effects, especially on small businesses can be devastating. 60% of small businesses that have experienced breaches close within six months.</p>",
+      "image": "/wp-content/uploads/2025/04/cybersecurity.jpg"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+/* LinkedMSP V7: page-wide fixes. Homepage selectors are deliberately untouched. */
+/* Original WordPress page intro: full viewport up to 760px. */
+.lm-pagehero{height:min(760px, calc(100svh - 85px));min-height:650px;max-height:760px;padding:60px 24px;position:relative;isolation:isolate}
+.lm-pagehero-image{position:absolute;inset:0;z-index:-3;background-position:center center;background-size:cover}
+.lm-pagehero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;pointer-events:none}
+.lm-pagehero-gradient{z-index:-1;pointer-events:none}
+/* Parent-page page navigation has a line only on interaction. */
+.lm-hero-links a{border-bottom:2px solid transparent;transition:border-color .25s ease,color .25s ease}
+.lm-hero-links a:hover,.lm-hero-links a:focus-visible,.lm-hero-links a:active{border-bottom-color:var(--lm-red);color:#fff}
+/* WordPress uses a pale-gray backdrop for the core-values cards. */
+.lm-about-values{max-width:none;background:var(--lm-gray)}
+.lm-about-values >.lm-section-title,.lm-about-values >.lm-stacked{max-width:1240px;margin-left:auto;margin-right:auto}
+.lm-about-values .lm-feature{background:white}
+/* Subpage mobile media and factoid overlap, matching original composition. */
+@media(max-width:1050px){
+ .lm-pagehero{height:min(760px,calc(100svh - 70px));min-height:620px;max-height:760px}
+}
+@media(max-width:720px){
+ .lm-pagehero{height:auto;max-height:none;min-height:min(700px,85svh);padding:76px 20px}
+ .lm-pagehero-video{object-fit:cover}
+ .lm-about-values{padding:42px 20px 60px}
+ .lm-about-values>.lm-stacked{gap:46px}
+ .lm-about-values .lm-feature,.lm-section-muted .lm-feature{overflow:visible;background:#fff}
+ .lm-about-values .lm-feature-media,.lm-section-muted .lm-feature-media{padding:0 0 0 24px;margin-right:-20px;overflow:visible;z-index:2}
+ .lm-about-values .lm-feature-media>img,.lm-section-muted .lm-feature-media>img{width:100%;max-height:none;height:auto;aspect-ratio:1.32;object-fit:cover;transform:none;display:block}
+ .lm-about-values .lm-fact,.lm-section-muted .lm-fact{position:relative;z-index:5;width:87%;max-width:none;margin:-55px auto 0 -24px;box-shadow:0 6px 15px #0002;padding:18px 14px;background:#e4e4e4}
+ .lm-about-values .lm-feature-copy,.lm-section-muted .lm-feature-copy{position:relative;background:white;padding:30px 24px 42px;z-index:1}
+}
+@media(prefers-reduced-motion:reduce){.lm-pagehero-video{animation:none}}
+/* V8: faithfully reconstruct service group layouts without affecting approved homepage. */
+.lm-service-body{background:var(--lm-gray);padding:95px 5.5vw 110px;position:relative;z-index:1}
+.lm-service-inner{max-width:1420px;margin:auto}
+.lm-service-body .lm-stacked{gap:115px}
+.lm-service-body .lm-feature{gap:0;background:#fff;min-height:450px;isolation:isolate;overflow:visible}
+.lm-service-body .lm-feature-copy{padding:55px 65px;position:relative;z-index:2;background:#fff}
+.lm-service-body .lm-feature-media{padding:0;min-height:420px;position:relative;z-index:3}
+.lm-service-body .lm-feature-media>img{width:100%;height:calc(100% + 24px);max-height:none;min-height:420px;object-fit:cover;display:block;transform:translate(22px,-25px);box-shadow:0 6px 20px #0002}
+.lm-service-body .lm-feature.reverse .lm-feature-media>img{transform:translate(-22px,-25px)}
+.lm-service-body .lm-fact{bottom:-28px;right:-20px;max-width:520px;width:84%;background:#fff}
+.lm-service-body .lm-feature.reverse .lm-fact{right:auto;left:0}
+.lm-service-body .rich ul{padding-left:0;list-style:none;margin:18px 0}
+.lm-service-body .rich li{list-style:none;padding:8px 0 8px 36px;position:relative}
+.lm-service-body .rich li:before{content:'';position:absolute;left:0;top:15px;width:17px;height:17px;background:url('/assets/bullet.webp') center/contain no-repeat}
+.lm-service-body .lm-feature-copy h3{color:#0278b3}
+.lm-service-body .lm-feature-copy .rich{font-size:17px;line-height:1.65}
+.lm-service-lastcta{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center;margin-top:120px;padding:45px 0}
+.lm-service-lastcta>img{max-width:550px;width:100%;box-shadow:0 0 18px #42424255}
+.lm-service-lastcta-content{background:#fff;padding:35px 42px;position:relative;z-index:2}
+.lm-service-lastcta-content h2{color:var(--lm-blue);font-size:30px;margin:0 0 16px}
+.lm-service-lastcta-content h2:after{content:'';display:block;width:105px;height:2px;background:var(--lm-red);margin-top:12px}
+.lm-service-lastcta-content p{line-height:1.7}
+.lm-service-lastcta-content .lm-btn{max-width:none;width:100%;margin-top:8px}
+.lm-approach-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 25px;margin:28px 0}
+.lm-approach-links a{text-align:center;font-weight:700}
+.lm-approach-links span{background:var(--lm-red);color:#fff;border-radius:100%;width:42px;height:42px;margin:0 auto 7px;display:grid;place-items:center}
+.lm-cyber-intro{margin-bottom:115px}
+.lm-nist-figure{max-width:470px;width:100%;height:auto;display:block;margin:15px auto}
+.lm-extraindustries{background:white;max-width:900px;margin:85px auto 30px;padding:45px 65px}
+.lm-extraindustries h2{color:var(--lm-blue)}
+@media(max-width:720px){
+ .lm-service-body{padding:30px 0 70px}
+ .lm-service-body .lm-stacked{gap:65px}
+ .lm-service-body .lm-feature{display:flex;flex-direction:column-reverse;gap:0;position:relative;width:calc(100% - 26px);margin:0 26px 0 0;background:transparent}
+ .lm-service-body .lm-feature.reverse{flex-direction:column-reverse}
+ .lm-service-body .lm-feature-media{order:unset!important;z-index:3;margin:0 -26px 0 35px;padding:0;min-height:auto}
+ .lm-service-body .lm-feature-media>img,.lm-service-body .lm-feature.reverse .lm-feature-media>img{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:1.32;object-fit:cover;transform:translateY(-20px)}
+ .lm-service-body .lm-feature-copy{order:unset!important;z-index:1;background:#fff;margin:0 0 0 22px;padding:30px 25px 48px}
+ .lm-service-body .lm-feature-copy .rich{font-size:16px}
+ .lm-service-body .lm-fact,.lm-service-body .lm-feature.reverse .lm-fact{position:relative;bottom:auto;right:auto;left:auto;z-index:5;width:85%;max-width:none;margin:-55px auto 0 -35px;background:#e4e4e4;padding:18px}
+ .lm-service-lastcta{display:flex;flex-direction:column;gap:0;margin-top:60px;padding:0 15px}
+ .lm-service-lastcta>img{width:95%;margin:0 auto;max-width:none}
+ .lm-service-lastcta-content{margin:-25px 0 0 25px;padding:28px}
+ .lm-extraindustries{margin:55px 20px 0;padding:30px}
+ .lm-approach-links{grid-template-columns:repeat(2,1fr)}
+ .lm-cyber-intro{margin-bottom:75px}
+}
+/* Service-group section tabs are decorated in the original design; About remains hover-only. */
+.lm-service-hero .lm-hero-links{max-width:1120px;margin:33px auto 0;column-gap:26px;row-gap:12px}
+.lm-service-hero .lm-hero-links a{border-bottom-color:var(--lm-red);padding:12px 0 6px;font-size:16px}
+.lm-service-hero .lm-hero-links a:hover,.lm-service-hero .lm-hero-links a:focus-visible{border-color:#fff}
+@media(min-width:1051px){.lm-service-hero .lm-hero-links{max-width:980px}.lm-service-hero .lm-hero-links a{flex:0 0 auto}}

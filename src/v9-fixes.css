@@ -1,0 +1,58 @@
+/* LinkedMSP V9 — faithful fixes to inner pages only; approved homepage deliberately untouched */
+/* News archive is a distinct original Tangible layout: left-aligned pale overlay and photographic tiles. */
+.lm-news-hero{height:min(760px,calc(100svh - 85px));min-height:640px;background-size:cover;background-position:center center;position:relative;display:flex;align-items:end;padding:0 5% 52px;isolation:isolate}
+.lm-news-hero-card{background:rgba(255,255,255,.80);padding:25px 32px 20px;width:min(780px,90%);position:relative;z-index:2}
+.lm-news-hero-card h1{font-size:32px;line-height:1.22;color:#0278b3;margin:0 0 7px;font-family:'Playfair Display',Georgia,serif}
+.lm-news-hero-card h1:after{content:'';display:block;width:85px;height:2px;background:#ec5b4e;margin:13px 0 6px}
+.lm-news-hero-card p{margin:0;line-height:1.6;font-size:16px;color:#111}
+.lm-news-archive{max-width:1200px;margin:65px auto 95px;padding:0 22px;display:grid;grid-template-columns:2fr 1fr;align-items:stretch;gap:30px}
+.lm-news-side{display:flex;flex-direction:column;gap:26px}
+.lm-news-tile{position:relative;min-height:205px;overflow:hidden;background:#1c3649}
+.lm-news-tile.featured{min-height:675px}
+.lm-news-tile>a{display:block;position:absolute;inset:0;color:white}
+.lm-news-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .6s ease}
+.lm-news-tile a:hover img,.lm-news-tile a:focus-visible img{transform:scale(1.08);filter:brightness(.76)}
+.lm-news-tile-content{position:absolute;bottom:0;left:0;right:0;padding:22px 22px 20px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:white}
+.lm-news-tile h2{font-size:18px;color:white;font-family:'Playfair Display',Georgia,serif;line-height:1.4;margin:12px 0 9px}
+.lm-news-tile.featured h2{font-size:29px;max-width:560px}
+.lm-news-category{display:inline-block;background:rgba(245,245,245,.94);color:#ec5b4e;font-size:12px;padding:7px 10px}
+.lm-news-rule{width:85px;height:2px;background:#ec5b4e;display:block;margin:14px auto 12px}
+.lm-news-tile p{font-size:12px;color:white;margin:0}
+/* Cybersecurity's opening image is vertically centered to the right rather than a full-bleed left poster. */
+.lm-service-body .lm-cyber-intro{display:grid;grid-template-columns: 46% 54%;align-items:center;min-height:690px}
+.lm-service-body .lm-cyber-intro>.lm-feature-media{grid-column:1;grid-row:1;min-height:0;display:flex;align-items:center;justify-content:center;align-self:center;padding:60px 35px 50px 15px}
+.lm-service-body .lm-cyber-intro>.lm-feature-media img{transform:none;height:auto;width:100%;min-height:0;max-height:510px;object-fit:contain;box-shadow:0 7px 24px #0002}
+.lm-service-body .lm-cyber-intro>.lm-feature-copy{grid-column:2;grid-row:1;padding:45px 35px}
+.lm-approach-links{grid-template-columns:repeat(4,1fr);gap:24px 13px}
+.lm-approach-links a{display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;min-width:0;text-decoration:none}
+.lm-approach-links a .lm-approach-chevron{position:absolute;top:14px;right:-9px;color:#0278b3;font-size:25px;font-style:normal;line-height:1}
+.lm-approach-links span{margin:0 auto 7px}
+.lm-approach-links strong{color:#0278b3;font-size:16px}
+/* The original get started footer panel features the blue keyboard key, not airplane footage. */
+.lm-service-lastcta{gap:8%;margin-top:120px}
+.lm-service-lastcta>img{object-fit:cover}
+.lm-service-lastcta-content{padding:36px 45px}
+/* Original get-started intro uses translucent bottom-left content block against video, never centered white-on-blue text. */
+.lm-get-started-hero{position:relative;min-height:760px;height:min(760px,calc(100svh - 85px));display:flex;align-items:flex-end;padding:0 5% 50px;isolation:isolate;overflow:hidden}
+.lm-get-started-hero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.lm-get-started-card{width:min(790px,90%);background:rgba(255,255,255,.84);padding:24px 32px;color:#111}
+.lm-get-started-card h1{font:600 34px/1.2 'Playfair Display',Georgia,serif;color:#0278b3;margin:0}
+.lm-get-started-card h1:after{content:'';display:block;background:#ec5b4e;width:85px;height:2px;margin:15px 0 22px}
+.lm-get-started-card h2{font-size:24px;color:#0278b3;margin:0 0 20px}
+.lm-get-started-card .rich h3{display:none}
+.lm-get-started-card p{margin:0 0 5px;line-height:1.65}
+@media(max-width:1050px){.lm-service-body .lm-cyber-intro{grid-template-columns:42% 58%}.lm-service-body .lm-cyber-intro>.lm-feature-copy{padding:30px 22px}.lm-news-archive{grid-template-columns:1.3fr 1fr}}
+@media(max-width:720px){
+ .lm-news-hero,.lm-get-started-hero{height:auto;min-height:650px;padding:0 20px 35px;align-items:flex-end}
+ .lm-news-hero-card,.lm-get-started-card{width:100%;padding:20px 23px}
+ .lm-news-hero-card h1,.lm-get-started-card h1{font-size:27px}
+ .lm-news-archive{display:flex;flex-direction:column;gap:25px;padding:0 20px;margin:35px auto}
+ .lm-news-tile.featured{min-height:410px}.lm-news-side{gap:25px}.lm-news-tile{min-height:280px}
+ .lm-service-body .lm-cyber-intro{display:flex;flex-direction:column;background:transparent;min-height:0}
+ .lm-service-body .lm-cyber-intro>.lm-feature-media{order:0!important;display:block;width:calc(100% + 10px);padding:0;margin:0 -10px 0 22px;align-self:stretch;min-height:0;z-index:3}
+ .lm-service-body .lm-cyber-intro>.lm-feature-media img{width:100%;height:auto;object-fit:cover;max-height:none;transform:translateY(-18px)}
+ .lm-service-body .lm-cyber-intro>.lm-feature-copy{order:1!important;margin:-10px 0 0 20px;padding:28px 23px 38px;background:white;z-index:2}
+ .lm-approach-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 14px}
+ .lm-approach-links a .lm-approach-chevron{right:0}
+ .lm-get-started-card h2{font-size:20px}
+}

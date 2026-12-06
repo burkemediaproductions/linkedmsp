@@ -1,0 +1,111 @@
+/* V12 faithful additions: header dropdowns, live footer, special heroes, contact and threat form. */
+.lm-parent-toggle{display:flex;align-items:center;gap:8px;appearance:none;border:0;padding:15px 0;background:transparent;color:var(--lm-dark);font-family:Raleway,Arial,sans-serif;font-weight:700;font-size:14px;line-height:inherit;white-space:nowrap;cursor:pointer;position:relative;box-shadow:none!important;text-transform:none}
+.lm-parent-toggle:hover,.lm-parent-toggle:focus-visible{background:transparent;color:var(--lm-blue)}
+.lm-parent-toggle:after{content:'';height:2px;background:var(--lm-blue);bottom:7px;left:0;width:0;position:absolute;transition:width .25s}
+.lm-parent-toggle.current:after,.lm-parent-toggle:hover:after{width:calc(100% - 20px)}
+.lm-parent-toggle svg{transition:transform .2s}
+.expanded .lm-parent-toggle svg{transform:rotate(180deg)}
+.is-scrolled .lm-parent-toggle{color:#fff}
+/* Do not let hovering parent labels hide touch-activated submenu. */
+.lm-navitem.has-children{isolation:isolate}
+
+/* Cost section: precise original image / landscape aspect ratio and original factoid overlay */
+.lm-cyber-cost-section{grid-template-columns:1fr 1fr;gap:0;padding:110px 45px 115px;margin-top:110px;background:#fff}
+.lm-cyber-cost-copy{padding:0 70px 0 45px}
+.lm-cyber-cost-media{padding:0;align-self:center;min-width:0;overflow:visible}
+.lm-cyber-cost-media img{height:auto;width:100%;max-height:none;aspect-ratio:2/1;object-fit:cover;object-position:center;box-shadow:0 4px 18px #0002}
+.lm-cyber-cost-fact{width:78%;left:16%;bottom:-50px;background:#fff;padding:18px 20px}
+.lm-cyber-cost-fact p{font-size:14px;line-height:1.55}
+.lm-cyber-cost-fact small{font-size:13px}
+.lm-cyber-cost-rule{margin:14px 0 12px}
+
+/* Original live-site footer: a single large blue field, centered contact and three menus. */
+.lm-footer{background:#3c5261;color:#fff;padding:28px 24px 85px;text-align:center;min-height:470px}
+.lm-footer-copy{font-size:16px;margin:0 0 18px;color:#fff}
+.lm-footer-contact{display:flex;justify-content:center;gap:30px;align-items:center;margin:0 auto 48px;flex-wrap:wrap}
+.lm-footer-contact a{font:500 18px/1.6 Raleway,Arial,sans-serif;color:#fff;text-decoration:none}
+.lm-footer-contact a:hover{text-decoration:underline}
+.lm-footer-columns{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:70px}
+.lm-footer-columns h3{font-family:Georgia,serif;color:#fff;text-transform:uppercase;font-size:16px;margin:0 0 22px}
+.lm-footer-columns a{display:block;color:#fff;font:500 16px/1.65 Raleway,Arial,sans-serif;text-decoration:none;margin:8px 0}
+.lm-footer-columns a:hover,.lm-footer-columns a:focus-visible{text-decoration:underline}
+.lm-footer-credit{display:flex;align-items:center;justify-content:center;gap:15px;margin:36px auto 0;font-size:16px}
+.lm-footer-credit img{height:auto;width:210px;max-width:45vw;object-fit:contain}
+
+/* Active Threat + Contact: distinct transparent lower-left white card over unfiltered photo. */
+.lm-editorial-hero{height:760px;min-height:600px;position:relative;background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:0 5% 50px;isolation:isolate}
+.lm-editorial-hero:before{content:none}
+.lm-editorial-card{background:rgba(255,255,255,.85);color:#171717;padding:28px 32px;max-width:800px;width:50%;z-index:2}
+.lm-editorial-card h1{font-size:clamp(28px,2.7vw,39px);color:var(--lm-blue);margin:0 0 25px}
+.lm-editorial-card h1:after{content:'';display:block;background:var(--lm-red);height:3px;width:80px;margin-top:15px}
+.lm-editorial-card h2{font-size:clamp(22px,2vw,29px);color:var(--lm-blue);margin:8px 0 22px}
+.lm-editorial-card p{font-size:16px;line-height:1.65;color:#161616;margin:0}
+.lm-methodology .lm-response-cta{margin:65px auto 0}
+
+/* Contact information panel and representative image above the full-sized form. */
+.lm-contact-info{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:45px;max-width:1350px;margin:0 auto;padding:90px 5vw 105px}
+.lm-contact-info>img{width:100%;height:auto;object-fit:cover;max-height:500px;box-shadow:0 5px 18px #0001}
+.lm-contact-info-card{background:#e4e4e4;padding:28px 32px;box-shadow:0 5px 20px #0001;text-align:center}
+.lm-contact-info-card a{display:block;color:#087eaf;text-decoration:none;font-size:20px;line-height:1.75}
+.lm-contact-info-card a:hover{text-decoration:underline}
+
+/* Original Gravity Forms structure reconstructed for Netlify with explicit form handling. */
+.lm-lead-form-section{padding:85px 20px 110px;background:#e4e4e4}
+.lm-lead-form-section form{max-width:810px;margin:0 auto;background:#fff;padding:55px 35px 60px}
+.lm-lead-form-section form h2,.lm-lead-form-section form h3{font-family:'Playfair Display',Georgia,serif;color:var(--lm-blue);font-size:27px;font-weight:700;margin:0 0 18px}
+.lm-form-rule{height:2px;background:var(--lm-red);width:100%;margin:0 0 46px}
+.lm-lead-fields{display:flex;flex-direction:column;gap:22px}
+.lm-lead-fields label,.lm-lead-fields legend{color:#3c5261;font:500 16px/1.5 Raleway,Arial,sans-serif}
+.lm-lead-fields fieldset{border:0;margin:0;padding:0;min-width:0}
+.lm-lead-fields fieldset legend{margin-bottom:10px}
+.lm-lead-fields input:not([type=radio]):not([type=checkbox]),.lm-lead-fields textarea,.lm-lead-fields select{display:block;width:100%;border:1px solid #e1e1e1;border-radius:5px;background:#f8f8f8;padding:12px;margin:6px 0 0;color:#222;font:inherit;min-height:44px;box-sizing:border-box}
+.lm-lead-fields textarea{resize:vertical}
+.lm-name-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lm-choices{border-top:2px solid var(--lm-red)!important;padding-top:30px!important;margin-top:12px!important}
+.lm-choices label{display:flex;align-items:flex-start;gap:12px;margin:12px 0;cursor:pointer}
+.lm-choices input[type=radio],.lm-choices input[type=checkbox]{width:18px;height:18px;flex:none;margin-top:3px;accent-color:var(--lm-blue)}
+.lm-choices a{text-decoration:underline;color:var(--lm-blue)}
+.lm-form-conditional{background:#fbfbfb;padding:24px 22px;display:flex;flex-direction:column;gap:22px;border-left:3px solid var(--lm-red)}
+.lm-form-conditional h3{margin:0}
+.lm-form-emergency{margin:0;color:#993b30;font-size:14px;line-height:1.5}
+.lm-lead-submit{display:inline-flex;justify-content:center;align-items:center;margin-top:15px;min-width:160px}
+
+@media(max-width:1050px){
+ .lm-cyber-cost-section{padding:65px 25px 95px;gap:0}
+ .lm-cyber-cost-copy{padding:0 32px 0 15px}
+ .lm-editorial-hero{height:680px;min-height:560px}
+ .lm-editorial-card{width:60%}
+}
+@media(max-width:1050px){.lm-nav.mobile-open .lm-parent-toggle{color:#424242}.lm-nav.mobile-open .lm-parent-toggle:hover{color:var(--lm-blue)}}
+@media(max-width:720px){
+ .lm-parent-toggle{color:#424242;justify-content:space-between;width:100%;padding:14px 8px;font-size:16px}
+ .lm-parent-toggle.current{color:var(--lm-blue)}
+ .lm-navitem .lm-dropdown{position:static;display:none;opacity:1;visibility:visible;transform:none;box-shadow:none;background:#eaeaea;padding:4px 8px}
+ .lm-navitem.expanded .lm-dropdown{display:block}
+ .lm-navitem .lm-dropdown a{color:#253748}
+ .lm-footer{padding:35px 20px 60px;min-height:0}
+ .lm-footer-contact{flex-direction:column;gap:4px;margin-bottom:38px}
+ .lm-footer-columns{grid-template-columns:1fr;gap:25px}
+ .lm-footer-columns h3{margin-bottom:12px}
+ .lm-footer-columns a{margin:6px 0}
+ .lm-footer-credit{flex-direction:column;margin-top:45px}
+ .lm-footer-credit img{max-width:230px;width:65vw}
+ .lm-editorial-hero{height:auto;min-height:600px;align-items:flex-end;padding:0 5% 30px;background-position:center}
+ .lm-editorial-card{width:100%;max-width:none;padding:22px 24px}
+ .lm-editorial-card h1{font-size:30px}
+ .lm-editorial-card h2{font-size:24px}
+ .lm-editorial-card p{font-size:15px}
+ .lm-contact-info{display:flex;flex-direction:column;gap:25px;padding:55px 18px}
+ .lm-contact-info>img{order:0;width:100%}
+ .lm-contact-info-card{order:1;width:100%;padding:22px 12px}
+ .lm-contact-info-card a{font-size:17px}
+ .lm-lead-form-section{padding:55px 15px 75px}
+ .lm-lead-form-section form{padding:30px 19px 40px}
+ .lm-name-grid{grid-template-columns:1fr;gap:10px}
+ .lm-cyber-cost-section{display:flex;flex-direction:column;gap:0;margin:65px 0 85px;padding:0 20px;background:transparent}
+ .lm-cyber-cost-media{order:0!important;width:100%;margin:0}
+ .lm-cyber-cost-media img{width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;max-height:none}
+ .lm-cyber-cost-fact{position:relative;left:auto;bottom:auto;margin:-45px 18px 0;width:auto;padding:20px;background:#e4e4e4}
+ .lm-cyber-cost-copy{order:1!important;background:#fff;width:100%;padding:34px 25px 38px}
+ .lm-cyber-cost-copy h3{font-size:29px}
+}

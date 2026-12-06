@@ -1,0 +1,788 @@
+[
+  {
+    "id": "3",
+    "title": "Privacy Policy",
+    "slug": "privacy-policy",
+    "url": "/privacy-policy/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "14",
+    "title": "Linked MSP",
+    "slug": "linked-msp",
+    "url": "/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Managed IT and security solutions built for businesses and nonprofits of all sizes, government and tribal entities, healthcare, and more. </p>"
+      },
+      {
+        "heading": "",
+        "html": "<p>Today, the challenges facing small business and mid-sized companies are unprecedented. In the field of Information Technology Management (ITM), change takes place in what appears to be nanoseconds. Cyberattacks cripple unprotected organizations. Pandemics drive companies to work at home, with unease about the cybersecurity given to their employees ….and to their mission-critical data.<br>In uncertain times, companies turn to trusted sources to provide critical support. For nearly three decades, Linked MSP’s founder and his teams have delivered enterprise-quality IT and cybersecurity support to middle market and small business clients. Our clients, many who have been with us for years, trust us because we deliver on these simple promises:</p><ul><li><p>Proactive protection from cyberattacks,</p></li><li><p>Continuous, resilient operations,</p></li><li><p>Collaborative IT support, to unleash our clients’ strengths,</p></li><li><p>Commitment to deliver extraordinary support from a highly capable team of IT professionals.</p></li></ul>"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2084",
+    "title": "Fully Outsourced IT",
+    "slug": "fully-outsourced-it",
+    "url": "/service/fully-outsourced-it/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>For clients choosing to fully outsource their IT department, Linked MSP provides a full range of critical IT support.</p>\n<ul>\n  <li>Business Technology Consulting</li>\n  <li>Hardware and Software Evaluation</li>\n  <li>Network Assessments</li>\n  <li>Desktop and Server Virtualization</li>\n  <li>Network Design</li>\n  <li>Cloud Strategies</li>\n  <li>IT Relocation</li>\n</ul>\n<p>This includes:</p>\n<p>A key element of fully managing a client’s IT department is communication. Linked MSP communicates regularly and clearly, to keep stakeholders and internal leadership teams informed. Our team of IT professionals are proficient in understanding what, why, and how to manage our client’s IT network and infrastructure. We work very hard to make sure that our clients are always fully aware and engaged in the process of understanding their IT systems as well.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>For clients choosing to fully outsource their IT department, Linked MSP provides a full range of critical IT support.</p>\n<ul>\n  <li>Business Technology Consulting</li>\n  <li>Hardware and Software Evaluation</li>\n  <li>Network Assessments</li>\n  <li>Desktop and Server Virtualization</li>\n  <li>Network Design</li>\n  <li>Cloud Strategies</li>\n  <li>IT Relocation</li>\n</ul>\n<p>This includes:</p>\n<p>A key element of fully managing a client’s IT department is communication. Linked MSP communicates regularly and clearly, to keep stakeholders and internal leadership teams informed. Our team of IT professionals are proficient in understanding what, why, and how to manage our client’s IT network and infrastructure. We work very hard to make sure that our clients are always fully aware and engaged in the process of understanding their IT systems as well.</p>"
+    }
+  },
+  {
+    "id": "2085",
+    "title": "Strategy and Planning",
+    "slug": "strategy-and-planning",
+    "url": "/service/strategy-and-planning/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Linked MSP provides strategic guidance and technical expertise to your company. We offer a broad range of services to help clients in Information Services strategy and Planning.</p>\n<ul>\n  <li>Business Technology Consulting</li>\n  <li>Reviewing information service needs</li>\n  <li>Project Implementation</li>\n  <li>Risk Avoidance</li>\n  <li>Cloud strategies</li>\n  <li>Network design and mapping</li>\n  <li>General projects and consulting</li>\n</ul>\n<p>These services include:</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>Linked MSP provides strategic guidance and technical expertise to your company. We offer a broad range of services to help clients in Information Services strategy and Planning.</p>\n<ul>\n  <li>Business Technology Consulting</li>\n  <li>Reviewing information service needs</li>\n  <li>Project Implementation</li>\n  <li>Risk Avoidance</li>\n  <li>Cloud strategies</li>\n  <li>Network design and mapping</li>\n  <li>General projects and consulting</li>\n</ul>\n<p>These services include:</p>"
+    }
+  },
+  {
+    "id": "2086",
+    "title": "Application Support",
+    "slug": "application-support",
+    "url": "/service/application-support/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Linked MSP assists clients in their implementation of business and security-related applications. We help our customers evaluate differences in applications, especially relating to matters of network optimization, user productivity and cybersecurity. We provide assistance upgrading your business applications and facilitate the implementation of cybersecurity strategies to enhance application security.</p>\n<ul>\n  <li>Strategy</li>\n  <li>Upgrades &amp; Patches</li>\n  <li>Outside Resources</li>\n  <li>Security</li>\n  <li>Software And Application Evaluation</li>\n</ul>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>Linked MSP assists clients in their implementation of business and security-related applications. We help our customers evaluate differences in applications, especially relating to matters of network optimization, user productivity and cybersecurity. We provide assistance upgrading your business applications and facilitate the implementation of cybersecurity strategies to enhance application security.</p>\n<ul>\n  <li>Strategy</li>\n  <li>Upgrades &amp; Patches</li>\n  <li>Outside Resources</li>\n  <li>Security</li>\n  <li>Software And Application Evaluation</li>\n</ul>"
+    }
+  },
+  {
+    "id": "2087",
+    "title": "Remote Workforce Support",
+    "slug": "remote-workforce-support",
+    "url": "/service/remote-workforce-support/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>As a result of increased time and financial costs of commuting and especially in light of the current Covid-19 circumstances, Linked MSP provides solutions and support for remote workers, including people who are temporarily working at home. Unfortunately, during a crisis such as the Coronavirus, the risk of cyberattacks and other IT problems increases, particularly with the many varied security and connectivity solutions that your work-at-home team is following. We help your remote teams enjoy the same security and high level support that they have become accustomed to inside an office. However, there are several critical steps that companies must take to ensure security and continuity of service.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>As a result of increased time and financial costs of commuting and especially in light of the current Covid-19 circumstances, Linked MSP provides solutions and support for remote workers, including people who are temporarily working at home. Unfortunately, during a crisis such as the Coronavirus, the risk of cyberattacks and other IT problems increases, particularly with the many varied security and connectivity solutions that your work-at-home team is following. We help your remote teams enjoy the same security and high level support that they have become accustomed to inside an office. However, there are several critical steps that companies must take to ensure security and continuity of service.</p>"
+    }
+  },
+  {
+    "id": "2088",
+    "title": "Collaborative IT Resource",
+    "slug": "collaborative-it-resource",
+    "url": "/service/collaborative-it-resource/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "If you have an in-house IT department, you want to leverage their expertise for your competitive advantage – not simply having them focused on “break/fix” or cybersecurity issues. In this case, we walk alongside your existing IT department to help them become a strength you can leverage to drive system innovation throughout your company.\r\n\r\nLinked MSP provides a wide range of IT support on special projects as well as traditional MSP (IT Managed Service Provider) support.\r\n\r\nThis includes:\r\n<ul>\r\n \t<li>Business Technology Consulting</li>\r\n \t<li>Hardware and Software Evaluation</li>\r\n \t<li>Network Assessments</li>\r\n \t<li>Desktop and Server Virtualization</li>\r\n \t<li>Network Design</li>\r\n \t<li>Cloud Strategies</li>\r\n \t<li>IT Relocation</li>\r\n</ul>"
+      }
+    ],
+    "meta": {
+      "service_description": "If you have an in-house IT department, you want to leverage their expertise for your competitive advantage – not simply having them focused on “break/fix” or cybersecurity issues. In this case, we walk alongside your existing IT department to help them become a strength you can leverage to drive system innovation throughout your company.\r\n\r\nLinked MSP provides a wide range of IT support on special projects as well as traditional MSP (IT Managed Service Provider) support.\r\n\r\nThis includes:\r\n<ul>\r\n \t<li>Business Technology Consulting</li>\r\n \t<li>Hardware and Software Evaluation</li>\r\n \t<li>Network Assessments</li>\r\n \t<li>Desktop and Server Virtualization</li>\r\n \t<li>Network Design</li>\r\n \t<li>Cloud Strategies</li>\r\n \t<li>IT Relocation</li>\r\n</ul>"
+    }
+  },
+  {
+    "id": "2089",
+    "title": "Network Support",
+    "slug": "network-support",
+    "url": "/service/network-support/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Linked MSP provides for the ongoing health and security of your network. Our goal is to optimize and maintain network reliability and uptime. Should disruptions occur, Linked MSP will review and troubleshoot the issue and identify recommendations for remediation. Linked MSP also implements proactive strategies to enhance network responsiveness.</p>\n<ul>\n  <li>Reliability, Resiliency, Recoverability</li>\n  <li>Visibility</li>\n  <li>Network Design</li>\n  <li>Connectivity, Speed, Uptime</li>\n  <li>Scalability</li>\n  <li>Network Assessments</li>\n  <li>IT Relocation</li>\n</ul>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>Linked MSP provides for the ongoing health and security of your network. Our goal is to optimize and maintain network reliability and uptime. Should disruptions occur, Linked MSP will review and troubleshoot the issue and identify recommendations for remediation. Linked MSP also implements proactive strategies to enhance network responsiveness.</p>\n<ul>\n  <li>Reliability, Resiliency, Recoverability</li>\n  <li>Visibility</li>\n  <li>Network Design</li>\n  <li>Connectivity, Speed, Uptime</li>\n  <li>Scalability</li>\n  <li>Network Assessments</li>\n  <li>IT Relocation</li>\n</ul>"
+    }
+  },
+  {
+    "id": "2090",
+    "title": "Device Support",
+    "slug": "device-support",
+    "url": "/service/device-support/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>As requested by our clients, Linked MSP will assist in determining and evaluating procurement strategies for technology investments. For environments that have more complex compliance requirements, we scan ALL network devices for potential vulnerabilities. Additionally, we install upgrades, set up new desktops, laptops, printers and other network devices as requested.</p>\n<ul>\n  <li>Strategy</li>\n  <li>Purchase</li>\n  <li>Upkeep</li>\n  <li>Outside Resources</li>\n  <li>Security</li>\n  <li>Desktop &amp; Server Virtualization</li>\n  <li>Hardware assessment and evaluation</li>\n</ul>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>As requested by our clients, Linked MSP will assist in determining and evaluating procurement strategies for technology investments. For environments that have more complex compliance requirements, we scan ALL network devices for potential vulnerabilities. Additionally, we install upgrades, set up new desktops, laptops, printers and other network devices as requested.</p>\n<ul>\n  <li>Strategy</li>\n  <li>Purchase</li>\n  <li>Upkeep</li>\n  <li>Outside Resources</li>\n  <li>Security</li>\n  <li>Desktop &amp; Server Virtualization</li>\n  <li>Hardware assessment and evaluation</li>\n</ul>"
+    }
+  },
+  {
+    "id": "2091",
+    "title": "Cloud Migration Strategies",
+    "slug": "cloud-migration-strategies",
+    "url": "/service/cloud-migration-strategies/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Linked MSP provides strategic guidance on moving the right IT systems to the cloud. Not all systems may be appropriate for being moved to the cloud, but as cloud systems and security has improved dramatically, the resistance to cloud-based systems is easing. As security measures for cloud systems have improved dramatically, the barriers are also lowering.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "Linked MSP provides strategic guidance on moving the right IT systems to the cloud. Not all systems may be appropriate for being moved to the cloud, but as cloud systems and security has improved dramatically, the resistance to cloud-based systems is easing. As security measures for cloud systems have improved dramatically, the barriers are also lowering."
+    }
+  },
+  {
+    "id": "2097",
+    "title": "Small and Medium Businesses",
+    "slug": "small-and-medium-businesses",
+    "url": "/service/small-and-medium-businesses/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Regardless of the size of your business, cybercriminals target any vulnerable network. A single unprotected or improperly secured edge device can be all they need to access an entire system. Cyberattacks can occur in several different ways including internet-sourced hacking, malware, ransomware, and other dangerous methods that can damage your network and your reputation. Linked MSP specializes in helping small to medium sized businesses properly prepare and proactively protect their network and their assets.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "Regardless of the size of your business, cybercriminals target any vulnerable network. A single unprotected or improperly secured edge device can be all they need to access an entire system. Cyberattacks can occur in several different ways including internet-sourced hacking, malware, ransomware, and other dangerous methods that can damage your network and your reputation. Linked MSP specializes in helping small to medium sized businesses properly prepare and proactively protect their network and their assets."
+    }
+  },
+  {
+    "id": "2098",
+    "title": "Wine Industry",
+    "slug": "wine-industry",
+    "url": "/service/wine-industry/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>As wineries and vineyards invest in new technologies to monitor and collect vital data through the grape growing and winemaking process, it is important to remember that any devices that connect to the network or the Internet are potential points of entry for cybersecurity threats. The same holds true in the tasting rooms and retail counters - wherever customer transactions occur. Linked MSP has served a number of California wineries in Sonoma County, Napa County, and throughout California. We understand the unique challenges for cybersecurity and data management that wineries face.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>As wineries and vineyards invest in new technologies to monitor and collect vital data through the grape growing and winemaking process, it is important to remember that any devices that connect to the network or the Internet are potential points of entry for cybersecurity threats. The same holds true in the tasting rooms and retail counters - wherever customer transactions occur. Linked MSP has served a number of California wineries in Sonoma County, Napa County, and throughout California. We understand the unique challenges for cybersecurity and data management that wineries face.</p>"
+    }
+  },
+  {
+    "id": "2099",
+    "title": "Tribal Government & Tribal Entities",
+    "slug": "tribal-government-tribal-entities",
+    "url": "/service/tribal-government-tribal-entities/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Tribal government and the gaming industry face significant threats to their data networks and are subject to compliance regulations. There are rigid standards and harsh penalties for non-compliance. Personal information, gaming operations, network infrastructure and company reputations could all be compromised, without appropriate cybersecurity measures in place. Key vectors include outdated software, incomplete administrative policies, weak passwords, lack of email filtering, and web content filtering. It is important to remember that people and culture are a vital part of proper security protocols. With our track record of success with clients in this industry, Linked MSP is familiar with the unique challenges not only for the gaming industry but also for Tribal Governments, Tribal Departments, Gaming Commissions, Casinos, Gas Stations &amp; Convenience Stores, Lending Operations, Farming Operations and other Business Ventures.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>Tribal government and the gaming industry face significant threats to their data networks and are subject to compliance regulations. There are rigid standards and harsh penalties for non-compliance. Personal information, gaming operations, network infrastructure and company reputations could all be compromised, without appropriate cybersecurity measures in place. Key vectors include outdated software, incomplete administrative policies, weak passwords, lack of email filtering, and web content filtering. It is important to remember that people and culture are a vital part of proper security protocols. With our track record of success with clients in this industry, Linked MSP is familiar with the unique challenges not only for the gaming industry but also for Tribal Governments, Tribal Departments, Gaming Commissions, Casinos, Gas Stations &amp; Convenience Stores, Lending Operations, Farming Operations and other Business Ventures.</p>"
+    }
+  },
+  {
+    "id": "2100",
+    "title": "Water Districts",
+    "slug": "water-districts",
+    "url": "/service/water-districts/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>According to a recent article published by Berkeley Law, &quot;Water data has become quite a hot topic in California, and rightly so: throughout the state, decision-makers desperately need better information to guide their efforts to better manage this resource. Recent legislation has gotten us to the starting line, but how well new data platforms ultimately serve water management will depend on clear thinking and bold action during implementation.&quot;</p>\n<p>California’s Open and Transparent Water Data Act (AB 1755), passed in 2016, focuses on data integration and interoperability, with implications for Water Districts to &quot;get up to speed&quot; on managing their own data, so they can integrate with the state. Linked MSP has worked with water districts and we understand not only the broad IT challenges water districts face to conform to California law, but also the day-to-day cybersecurity and data management challenges faced by water districts in our state.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>According to a recent article published by Berkeley Law, &quot;Water data has become quite a hot topic in California, and rightly so: throughout the state, decision-makers desperately need better information to guide their efforts to better manage this resource. Recent legislation has gotten us to the starting line, but how well new data platforms ultimately serve water management will depend on clear thinking and bold action during implementation.&quot;</p>\n<p>California’s Open and Transparent Water Data Act (AB 1755), passed in 2016, focuses on data integration and interoperability, with implications for Water Districts to &quot;get up to speed&quot; on managing their own data, so they can integrate with the state. Linked MSP has worked with water districts and we understand not only the broad IT challenges water districts face to conform to California law, but also the day-to-day cybersecurity and data management challenges faced by water districts in our state.</p>"
+    }
+  },
+  {
+    "id": "2101",
+    "title": "Financial and Banking",
+    "slug": "financial-and-banking",
+    "url": "/service/financial-and-banking/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Financial providers and Banks have several unique needs when it comes to needs for outsourced IT. They have special needs, in particular in three key areas:</p>\n<p>1) Compliance. Banks have strict compliance regulations they must follow (e.g. GLBA, FISMA). Government entities impose rules to help ensure that customer data is protected, and crime is prevented. The FDIC has further requirements for compliance as well.</p>\n<p>2) Security. Data security and cybersecurity are important for all companies in all industries. For banks, data security is even more crucial. Banks have among the most critical cyber needs for all industries.</p>\n<p>3) Experience. Banking has specific software and digital infrastructure practices and needs. Taking the time to train internal or external IT staff on how banking works and how to use the appropriate software can be a huge time commitment. Outsourcing IT support (some or all) to a company with banking experience, like Linked MSP, can reduce the learning time required in partnering with an outsourced IT partner.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>Financial providers and Banks have several unique needs when it comes to needs for outsourced IT. They have special needs, in particular in three key areas:</p>\n<p>1) Compliance. Banks have strict compliance regulations they must follow (e.g. GLBA, FISMA). Government entities impose rules to help ensure that customer data is protected, and crime is prevented. The FDIC has further requirements for compliance as well.</p>\n<p>2) Security. Data security and cybersecurity are important for all companies in all industries. For banks, data security is even more crucial. Banks have among the most critical cyber needs for all industries.</p>\n<p>3) Experience. Banking has specific software and digital infrastructure practices and needs. Taking the time to train internal or external IT staff on how banking works and how to use the appropriate software can be a huge time commitment. Outsourcing IT support (some or all) to a company with banking experience, like Linked MSP, can reduce the learning time required in partnering with an outsourced IT partner.</p>"
+    }
+  },
+  {
+    "id": "2102",
+    "title": "Large Private Estates",
+    "slug": "large-private-estates",
+    "url": "/service/large-private-estates/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Linked MSP also works with large private estates and residences to provide enterprise-level cybersecurity and outsourced IT services to entities that require more stringent support. We work with personal estates and their IT teams to not only provide the latest in cybersecurity, but we also increase data speed, improve uptime, and provide strategy, device and application support that require a more sophisticated and structured approach.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>Linked MSP also works with large private estates and residences to provide enterprise-level cybersecurity and outsourced IT services to entities that require more stringent support. We work with personal estates and their IT teams to not only provide the latest in cybersecurity, but we also increase data speed, improve uptime, and provide strategy, device and application support that require a more sophisticated and structured approach.</p>"
+    }
+  },
+  {
+    "id": "2103",
+    "title": "Healthcare & Medical Practices",
+    "slug": "healthcare-medical-practices",
+    "url": "/service/healthcare-medical-practices/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Healthcare providers and medical practices face an ever-increasing litany of security and compliance challenges regarding data and IT systems management. This includes protecting and managing patient files and confidential patient information, implementing dual data sources to ensure near universal uptime, remaining compliant with the many laws and practices regarding managing personal health data, and securing the network from internal and external cyberattacks. Medical practices must take extra precautions to ensure the security and integrity of both systems and healthcare data. With our experience in environments under HIPAA requirements, we guide our Healthcare clients to implement a secure IT ecosystem in order to maximize data uptime, remain in compliance, and minimize the risk and impact of cyberattacks.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>Healthcare providers and medical practices face an ever-increasing litany of security and compliance challenges regarding data and IT systems management. This includes protecting and managing patient files and confidential patient information, implementing dual data sources to ensure near universal uptime, remaining compliant with the many laws and practices regarding managing personal health data, and securing the network from internal and external cyberattacks. Medical practices must take extra precautions to ensure the security and integrity of both systems and healthcare data. With our experience in environments under HIPAA requirements, we guide our Healthcare clients to implement a secure IT ecosystem in order to maximize data uptime, remain in compliance, and minimize the risk and impact of cyberattacks.</p>"
+    }
+  },
+  {
+    "id": "2104",
+    "title": "Supply Chain",
+    "slug": "supply-chain",
+    "url": "/service/supply-chain/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Cybersecurity is critical to insuring continuity and resiliency within the supply chain and &quot;cannot be viewed as an IT problem only&quot; (NIST Cyber Supply Chain Best Practices). Protection of CUI requires a layered approach to security that restricts the access to and dissemination of confidential data from unauthorized access. Areas of defenses such as physical access, logical access, janitorial services, other 3rd party vendors, require documentation and policies on how your organization has met these requirements securely. We provide services to assist you in aligning your technology environment with the NIST 800-171 / CMMC Level 3 including network engineering, updating of existing systems, implementation of new technologies, documentation, and ongoing maintenance. Our goal is to insure you remain compliant throughout the technology lifecycle.</p>"
+      }
+    ],
+    "meta": {
+      "service_description": "Cybersecurity is critical to insuring continuity and resiliency within the supply chain and \"cannot be viewed as an IT problem only\" (NIST Cyber Supply Chain Best Practices). Protection of CUI requires a layered approach to security that restricts the access to and dissemination of confidential data from unauthorized access. Areas of defenses such as physical access, logical access, janitorial services, other 3rd party vendors, require documentation and policies on how your organization has met these requirements securely. We provide services to assist you in aligning your technology environment with the NIST 800-171 / CMMC Level 3 including network engineering, updating of existing systems, implementation of new technologies, documentation, and ongoing maintenance. Our goal is to insure you remain compliant throughout the technology lifecycle."
+    }
+  },
+  {
+    "id": "2212",
+    "title": "7 Basic Cybersecurity Measures from the Internet Security Alliance",
+    "slug": "7-basic-cybersecurity-measures-from-the-internet-security-alliance",
+    "url": "/7-basic-cybersecurity-measures-from-the-internet-security-alliance/",
+    "type": "post",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "The Internet Security Alliance (ISA) recently developed a list of 7 Basic cybersecurity measures. Here are their recommendations:\n<ol>\n \t<li>Have an information security policy;</li>\n \t<li>Patch your systems and applications, and probably do it automatically;</li>\n \t<li>Require multi-factor authentication;</li>\n \t<li>Restrict employee’s ability to surf the web on company computers;</li>\n \t<li>Train employees on cybersecurity practices;</li>\n \t<li>Scan and filter email and web traffic;</li>\n \t<li>Set up logging and store the data for the long-term</li>\n</ol>\n<h2>Solutions Are Ready.</h2>\n<a role=\"button\" href=\"https://www.linkedmsp.com/contact/\">\nConnect With Us.\n</a>"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2214",
+    "title": "FCC Recommendations for Cybersecurity",
+    "slug": "fcc-recommendations-for-cybersecurity",
+    "url": "/fcc-recommendations-for-cybersecurity/",
+    "type": "post",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>The FCC recently developed 10 recommendations to help Small and Midsize Businesses with cybersecurity. Here are their recommendations:</p><p style=\"padding-left: 40px;\"><strong>1. Train employees in security principles</strong></p><p>Establish basic security practices and policies for employees, such as requiring strong passwords, and establish appropriate Internet use guidelines that detail penalties for violating company cybersecurity policies. Establish rules of behavior describing how to handle and protect customer information and other vital data.</p><p style=\"padding-left: 40px;\"><strong>2. Protect information, computers, and networks from cyberattacks</strong></p><p>Keep clean machines: having the latest security software, web browser, and operating system are the best defenses against viruses, malware, and other online threats. Set antivirus software to run a scan after each update. Install other key software updates as soon as they are available.</p><p style=\"padding-left: 40px;\"><strong>3. Provide firewall security for your Internet connection</strong></p><p>A firewall is a set of related programs that prevent outsiders from accessing data on a private network. Make sure the operating system’s firewall is enabled or install free firewall software available online. If employees work from home, ensure that their home system(s) are protected by a firewall.</p><p style=\"padding-left: 40px;\"><strong>4. Create a mobile device action plan</strong></p><p>Mobile devices can create significant security and management challenges, especially if they hold confidential information or can access the corporate network. Require users to password-protect their devices, encrypt their data, and install security apps to prevent criminals from stealing information while the phone is on public networks. Be sure to set reporting procedures for lost or stolen equipment.</p><p style=\"padding-left: 40px;\"><strong>5. Make backup copies of important business data and information</strong></p><p>Regularly backup the data on all computers. Critical data includes word processing documents, electronic spreadsheets, databases, financial files, human resources files, and accounts receivable/payable files. Backup data automatically if possible, or at least weekly and store the copies either offsite or in the cloud.</p><p style=\"padding-left: 40px;\"><strong>6. Control physical access to your computers and create user accounts for each employee</strong></p><p>Prevent access or use of business computers by unauthorized individuals. Laptops can be particularly easy targets for theft or can be lost, so lock them up when unattended. Make sure a separate user account is created for each employee and require strong passwords. Administrative privileges should only be given to trusted IT staff and key personnel.</p><p style=\"padding-left: 40px;\"><strong>7. Secure your Wi-Fi networks</strong></p><p>If you have a Wi-Fi network for your workplace, make sure it is secure, encrypted, and hidden. To hide your Wi-Fi network, set up your wireless access point or router, so it does not broadcast the network name, known as the Service Set Identifier (SSID). Password protect access to the router.</p><p style=\"padding-left: 40px;\"><strong>8. Employ best practices on payment cards</strong></p><p>Work with banks or processors to ensure the most trusted and validated tools and anti-fraud services are being used. You may also have additional security obligations pursuant to agreements with your bank or processor. Isolate payment systems from other, less secure programs and don’t use the same computer to process payments and surf the Internet.</p><p style=\"padding-left: 40px;\"><strong>9. Limit employee access to data and information, limit authority to install software</strong></p><p>Do not provide any one employee with access to all data systems. Employees should only be given access to the specific data systems that they need for their jobs, and should not be able to install any software without permission.</p><p style=\"padding-left: 40px;\"><strong>10. Passwords and authentication</strong></p><p>Require employees to use unique passwords and change passwords every three months. Consider implementing multi-factor authentication that requires additional information beyond a password to gain entry. Check with your vendors that handle sensitive data, especially financial institutions, to see if they offer multi-factor authentication for your account.</p>\t\t\n\t\t\t<h2>Solutions Are Ready.</h2>\t\t\n\t\t\t<a href=\"https://www.linkedmsp.com/contact/\" role=\"button\">\n\t\t\t\t\t\tConnect With Us.\n\t\t\t\t\t</a>"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2216",
+    "title": "Us Dept of Commerce Standards and Best Practices for Cybersecurity",
+    "slug": "us-dept-of-commerce-standards-and-best-practices-for-cybersecurity",
+    "url": "/us-dept-of-commerce-standards-and-best-practices-for-cybersecurity/",
+    "type": "post",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>The US Department of Commerce recently identified Best Practices for cybersecurity. Linked MSP follows this 5 Part process.</p><p><strong>1. Identify</strong></p><ul><li>Identify and control who has access to your biz information</li><li>Conduct background checks</li><li>Require individual user accounts for each employees</li><li>Create policies and procedures for information security</li></ul><p><strong>2. Protect</strong></p><ul><li>Limit employee access to data and information</li><li>Install surge protectors and uninterruptible power supplies (UPS)</li><li>Patch your operating systems and applications</li><li>Install and activate software and hardware firewalls on all your biz networks</li><li>Secure your wireless access point and networks</li><li>Set up web and email filters</li><li>Use encryption for sensitives business information</li><li>Dispose of old computers and media safely<br />Train your employees</li></ul><p><strong>3. Detect</strong></p><ul><li>Install and update anti-virus, -spyware, and other -malware programs</li><li>Maintain and monitor logs</li></ul><p><strong>4. Respond</strong></p><ul><li>Develop a plan for disasters and information security incidents</li></ul><p><strong>5. Recover</strong></p><ul><li>Make full backups of important business data/information</li><li>Make incremental backups of important business data/information</li><li>Consider cyber insurance</li><li>Make improvements to processes/procedures/technologies</li></ul>\t\t\n\t\t\t<h2>Solutions Are Ready.</h2>\t\t\n\t\t\t<a href=\"https://www.linkedmsp.com/contact/\" role=\"button\">\n\t\t\t\t\t\tConnect With Us.\n\t\t\t\t\t</a>"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2220",
+    "title": "Critical Mistakes Companies Make in Cybersecurity …and How to Prevent",
+    "slug": "critical-mistakes-companies-make-in-cybersecurity-and-how-to-prevent",
+    "url": "/critical-mistakes-companies-make-in-cybersecurity-and-how-to-prevent/",
+    "type": "post",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<h1><img src=\"https://www.linkedmsp.com/wp-content/uploads/2020/04/dajb_34bg-300x175.jpg\" alt=\"security\" width=\"300\" height=\"175\" /></h1><p>Did you know? </p><ul><li aria-level=\"1\">In 2020, the average business cost of a cyberattack was $3.4 million and it took over 200 days to detect the breach. (Source: IBM)</li><li aria-level=\"1\">Ransomware attacks cost businesses over $20 billion in 2020, having grown by over 50 times in just 4 years. (Source: Cybersecurity Ventures)</li><li aria-level=\"1\">Speaking to the urgent demand for cybersecurity help, in the US, there are over 500,000 OPEN cybersecurity jobs waiting to be filled. (Source: Net Sparker)</li><li aria-level=\"1\">The average cost for ransom with a ransomware attack increased from $5,000 in 2018 to $200,000 in 2020. (Source: National Security Institute)</li><li aria-level=\"1\">Public companies lose an estimated 8.6% of their value after a cyber breach. (Source: Comparitech)</li></ul><p><b>7 Critical and Preventable</b><b> IT </b><b>Mistakes</b></p><ul><li aria-level=\"1\"><b>Not Identifying </b><b>cybersecurity</b><b> risks and vulnerabilities</b>.<ul><li aria-level=\"2\">The greatest threat to your network is from negligent, potentially well-intentioned employees who simply fail to follow your own agreed-upon protocol. The National Institute of Standards and Technologies (NIST) determined “Identify” within their Cybersecurity Framework to be the first step that companies must take to reduce their risk and thwart potential attacks.</li><li aria-level=\"2\"><b>What can you do?</b> Develop a thorough organizational understanding of your own systems, people, assets, data and capabilities. Also, set protocol and permissions for which employees can access what information. </li></ul></li></ul><ul><li aria-level=\"1\"><b>Failing to protect critical</b><b> IT </b><b>systems with updated and enterprise-quality solutions</b>.<ul><li aria-level=\"2\">In the realm of cybersecurity, many small businesses fail to adopt a layered approach to cybersecurity, causing unmitigated vulnerabilities. NIST’s second function within their Cybersecurity Framework is “Protect”.  </li><li aria-level=\"2\"><b>What can you do?</b> Implement processes that support your ability to limit or contain the impact of a potential cybersecurity event. A layered approach provides protection of your assets in key areas.  Many common “protection services” for small businesses do not provide multi-layer protection.  Sadly, many small companies have a false reliance using “off the shelf” cybersecurity and anti-virus products. </li></ul></li></ul><ul><li aria-level=\"1\"><b>Implementing Detection systems that are insufficient for their business</b>.<ul><li aria-level=\"2\">Slow, incomplete, or ineffective detection systems provide a false sense of security.  Many “out of the box” detection systems do <i>not </i>respond quickly enough with a prompt to act, or they respond <i>so frequently</i> that companies simply disregard them.  As a result, the detection system is of almost no value to the company. “Detect” is the third function of their Cybersecurity framework.</li><li aria-level=\"2\"><b>What can you do?</b> Develop and implement appropriate activities to identify the occurrence of a cybersecurity event, and focus on detection systems that specifically address your unique needs. The key is to spend enough on a state-of-the art detection and notification capabilities that will provide the proper alerts and recommend the best action. </li></ul></li></ul><ul><li aria-level=\"1\"><b>Inability to respond quickly or effectively during or after a cyber event</b>.<ul><li aria-level=\"2\">When a cybersecurity incident occurs, you must be able to respond quickly and contain the impact of the event. One recent example is a client who found themselves the victim of a ransomware attack.  Before calling Linked MSP, they were about to make a bad decision to power off their servers.  Fortunately, they called and advice was given to prevent further damage as well as providing a course of action to recover. “Respond” is the fourth function of the NIST Cybersecurity framework. </li><li aria-level=\"2\"><b>What can you do? </b>Develop and implement appropriate activities Run Books or Security Plans to act regarding a detected cybersecurity incident.  Successful responses flow from thorough response planning. Spend time with your IT team discussing what <i>could </i>happen and developing clearly communicated strategies and documentation. </li></ul></li></ul><ul><li aria-level=\"1\"><b>Failure to have strong </b><b>r</b><b>ecovery strategies in place </b><b><i>before</i></b><b> a cyber event</b>.<ul><li aria-level=\"2\">If data is lost, it is critical to recover that lost data as quickly as possible.  Two important data recovery processes that are commonly overlooked are: 1) maintaining a secure offsite backup, and 2) validation that the data backup is recoverable. NIST’s fifth and final function within their Cybersecurity Framework is “Recover”.  </li><li aria-level=\"2\"><b>What can you do?</b> Develop a plan with appropriate activities that you will use to prioritize the recovery process.  Maintain documentation to efficiently restore services that are impaired due to a cybersecurity incident. </li></ul></li></ul><ul><li aria-level=\"1\"><b>Insufficient training of employees to spot malicious emails</b>.<ul><li aria-level=\"2\">Cyber Attackers have become incredibly sophisticated.  Gone are the days when you might receive an obviously suspicious email saying, “your cousin is in dire straits in a foreign country and you must pay cash now to free them from peril.” Today, a phishing email may look like it comes from your boss, your best client, or even your bank. </li><li aria-level=\"2\"><b>What can you do</b>? Explore email phishing education programs and training for your team. Some Cybersecurity partners (such as Linked MSP) provide this service as part of their monthly client support. </li></ul></li></ul><ul><li aria-level=\"1\"><b>Taking the wrong actions when you discover potential malicious emails</b>. <ul><li aria-level=\"2\">One of the most dangerous things an employee can do to a spam email is simply click “unsubscribe”! By clicking on that link, they could activate the downloading of malware, ransomware, or other viruses onto a computer!</li><li aria-level=\"2\"><b>What can you do</b>? Seek a meeting with a cybersecurity expert.  Linked MSP is one of many potential partners available to you to guide you and educate you on steps to take to improve your cybersecurity effectiveness. Take advantage of the resources available to you. </li></ul></li></ul><p><i>Linked MSP is an Outsourced IT and Cybersecurity partner, supporting companies and non-profit organizations with 10-500 employees in a wide range of industries. Linked MSP is based in Northern California and </i><i>serves</i><i> clients in the Western US. They serve in many different roles to guide clients.  To meet with their team, visit </i><a href=\"https://www.linkedmsp.com/\"><i>www.linkedmsp.com</i></a><i> to learn more. </i></p>\t\t\n\t\t\t<h2>Solutions Are Ready.</h2>\t\t\n\t\t\t<a href=\"https://www.linkedmsp.com/contact/\" role=\"button\">\n\t\t\t\t\t\tConnect With Us.\n\t\t\t\t\t</a>"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2229",
+    "title": "Mendocino County",
+    "slug": "mendocino-county",
+    "url": "/location/mendocino-county/",
+    "type": "location",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2230",
+    "title": "Petaluma",
+    "slug": "petaluma",
+    "url": "/location/petaluma/",
+    "type": "location",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2231",
+    "title": "Sonoma",
+    "slug": "sonoma",
+    "url": "/location/sonoma/",
+    "type": "location",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2232",
+    "title": "Windsor",
+    "slug": "windsor",
+    "url": "/location/windsor/",
+    "type": "location",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2233",
+    "title": "Healdsburg",
+    "slug": "healdsburg",
+    "url": "/location/healdsburg/",
+    "type": "location",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2234",
+    "title": "Santa Rosa",
+    "slug": "santa-rosa",
+    "url": "/location/santa-rosa/",
+    "type": "location",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2235",
+    "title": "Napa",
+    "slug": "napa",
+    "url": "/location/napa/",
+    "type": "location",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2280",
+    "title": "News",
+    "slug": "news",
+    "url": "/news/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2282",
+    "title": "Why Outsource IT?",
+    "slug": "why-outsource-it",
+    "url": "/why-outsource-it/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "Page Content",
+        "html": "<p><br>Information Technology Management (ITM) is becoming more complex and more time consuming every year. Outsourcing IT delivers effective mission-critical support, while maximizing efficiency for clients.<br><br class=\"ProseMirror-trailingBreak\"></p>"
+      },
+      {
+        "heading": "Page Content",
+        "html": "<h2>Smarter, Scalable IT Solutions</h2><p>Gain access to up-to-date, enterprise-level best practices and IT expertise—without the overhead of building and maintaining a full internal team. Outsourcing your IT allows for more predictable, manageable costs and ensures continuity in service, security, and long-term strategic planning.</p><p>With Linked MSP as your partner, you’re not just outsourcing support—you’re investing in a smarter, more scalable approach to technology. We help preserve your institutional knowledge, streamline operations, and build on what makes your organization unique—so your IT evolves with you, not against you.</p><p>This is why organizations of all shapes and sizes—from small businesses to large enterprises—across California and beyond have trusted Linked MSP as their outsourced IT partner. Whether you're in healthcare, tribal governance, finance, or professional services, our tailored, scalable solutions are designed to support your growth, protect your data, and keep your operations running at peak performance.</p><h3>Linked MSP brings Enterprise Expertise, Right-Sized for You and Built for Long-Term Success</h3>"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2286",
+    "title": "About Linked MSP",
+    "slug": "about",
+    "url": "/about/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Linked MSP exists to both serve and guide our clients to better manage their complete IT needs and to leverage their IT system to support their strategic business initiatives. We believe that the best way to serve our clients is collaboratively. For clients with existing IT departments, we supplement their teams. For all clients, we strive to communicate before an issue becomes a threat, so that we can partner with our clients to implement solutions and to prevent future problems. Our founder, John Comfort has devoted nearly 3 decades of IT Consulting and Outsourced IT Support to serve and to guard our clients’ data and management information systems.</p>"
+      },
+      {
+        "heading": "",
+        "html": "<ul>\n  <li>Bring enterprise-grade IT support to small and middle market clients.</li>\n  <li>Provide IT and cybersecurity excellence to our customers.</li>\n  <li>Provide cybersecurity and IT services that exceed expectations.</li>\n  <li>Educate, update, and communicate to clients so they can truly understand what is necessary for their IT environments to maintain a secure, competitive advantage.</li>\n</ul>\n"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2290",
+    "title": "Contact",
+    "slug": "contact",
+    "url": "/contact/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Whether you’re facing a critical IT issue or just have a quick question, we’re here to help. Linked MSP is a fully remote team of experts ready to support your business wherever you are. Reach out using the form below, give us a call, or send us an email — we’re just a click away.</p>"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2292",
+    "title": "Get IT Help Now",
+    "slug": "get-it-help-now",
+    "url": "/get-it-help-now/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<h3>Need IT Help Fast?</h3><p>Whether you’re facing a critical issue or just need quick support, our team is ready to jump in. We’ll assess your situation, respond with urgency, and get you back up and running—without the tech speak. Reliable IT help is just a click away.</p>"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2320",
+    "title": "Insurance",
+    "slug": "insurance",
+    "url": "/service/insurance/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2321",
+    "title": "Non-Profits",
+    "slug": "non-profits",
+    "url": "/service/non-profits/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2322",
+    "title": "SMB Market",
+    "slug": "smb-market",
+    "url": "/service/smb-market/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2323",
+    "title": "Food",
+    "slug": "food",
+    "url": "/service/food/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2324",
+    "title": "Manufacturing",
+    "slug": "manufacturing",
+    "url": "/service/manufacturing/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2325",
+    "title": "Construction",
+    "slug": "construction",
+    "url": "/service/construction/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2326",
+    "title": "Law Firms",
+    "slug": "law-firms",
+    "url": "/service/law-firms/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2327",
+    "title": "Distribution",
+    "slug": "distribution",
+    "url": "/service/distribution/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2343",
+    "title": "SIEM Application Integration",
+    "slug": "siem-application-integration",
+    "url": "/service/siem-application-integration/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2344",
+    "title": "Endpoint Security",
+    "slug": "endpoint-security",
+    "url": "/service/endpoint-security/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2345",
+    "title": "Content Filtering",
+    "slug": "content-filtering",
+    "url": "/service/content-filtering/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2346",
+    "title": "Email Phishing & Security Training",
+    "slug": "email-phishing-security-training",
+    "url": "/service/email-phishing-security-training/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2347",
+    "title": "Active Directory Auditing",
+    "slug": "active-directory-auditing",
+    "url": "/service/active-directory-auditing/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2348",
+    "title": "Vulnerability Scanning",
+    "slug": "vulnerability-scanning",
+    "url": "/service/vulnerability-scanning/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2349",
+    "title": "Systems Configuration Change Tracking",
+    "slug": "systems-configuration-change-tracking",
+    "url": "/service/systems-configuration-change-tracking/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2482",
+    "title": "Thank You",
+    "slug": "thank-you",
+    "url": "/thank-you/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [],
+    "meta": {}
+  },
+  {
+    "id": "2491",
+    "title": "Get Started",
+    "slug": "get-started",
+    "url": "/get-started/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<h3>Ready to take your IT to the next level?</h3><p>We consider it a privilege to offer professionally managed IT services to you and your company. Whether you're facing a current challenge or planning ahead, we're here to listen and help. </p>"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2496",
+    "title": "Active Threat",
+    "slug": "active-threat",
+    "url": "/active-threat/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<h3>Linked MSP’s Active Threat Response Team Is Here For You</h3><p>Linked MSP's proactive approach to managed IT services ensures that your organization stays protected against active cyber threats.</p>"
+      },
+      {
+        "heading": "Methodology",
+        "html": "[{\"title\":\"Initial Contact\",\"content\":\"<p>When you reach out to us regarding an active cybersecurity threat, our team will promptly respond to assess the situation.</p>\",\"methodology-title\":\"Initial Contact\\n\",\"methodology-content\":\"When you reach out to us regarding an active cybersecurity threat, our team will promptly respond to assess the situation.\"},{\"key\":\"632836b4d0f670\",\"title\":\"Immediate Action\",\"content\":\"<p>We will take immediate action to contain the threat, isolate affected systems, and prevent further infiltration into your network.</p>\",\"methodology-title\":\"Immediate Action\",\"methodology-content\":\"We will take immediate action to contain the threat, isolate affected systems, and prevent further infiltration into your network.\"},{\"key\":\"632836c56adee0\",\"title\":\"Threat Analysis\",\"content\":\"<p>Our experienced cybersecurity experts will conduct a thorough analysis of the threat to determine its nature, scope, and potential impact on your organization.</p>\",\"methodology-title\":\"Threat Analysis\",\"methodology-content\":\"Our experienced cybersecurity experts will conduct a thorough analysis of the threat to determine its nature, scope, and potential impact on your organization.\"},{\"key\":\"632836d75195b0\",\"title\":\"Incident Response Plan\",\"content\":\"<p>Based on our assessment, we will develop a tailored incident response plan to mitigate the threat and minimize disruption to your business operations.</p>\",\"methodology-title\":\"Incident Response Plan\",\"methodology-content\":\"Based on our assessment, we will develop a tailored incident response plan to mitigate the threat and minimize disruption to your business operations.\"},{\"key\":\"632836e8fac67c\",\"title\":\"Remediation and Recovery\",\"content\":\"<p>Our team will work diligently to remediate the affected systems, remove any malicious software, and restore normalcy to your IT infrastructure.</p>\",\"methodology-title\":\"Remediation and Recovery\",\"methodology-content\":\"Our team will work diligently to remediate the affected systems, remove any malicious software, and restore normalcy to your IT infrastructure.\"},{\"key\":\"632836f8380770\",\"title\":\"Continuous Monitoring & Improvement\",\"content\":\"<p>Our commitment to your organization’s security doesn’t end with incident resolution. We will implement continuous monitoring measures and recommend improvements to strengthen your defenses against future threats.</p>\",\"methodology-title\":\"Continuous Monitoring & Improvement\",\"methodology-content\":\"Our commitment to your organization’s security doesn’t end with incident resolution. We will implement continuous monitoring measures and recommend improvements to strengthen your defenses against future threats.\"}]"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2709",
+    "title": "Sitemap",
+    "slug": "sitemap",
+    "url": "/sitemap/",
+    "type": "page",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>Use this page to quickly access all our services, IT support areas, cybersecurity solutions, industry-specific resources, recent articles, and more. Whether you're a business looking for managed IT support or a client browsing our latest updates, everything you need is just a click away.</p>"
+      }
+    ],
+    "meta": {}
+  },
+  {
+    "id": "2844",
+    "title": "CMMC",
+    "slug": "cmmc",
+    "url": "/service/cmmc/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>The Cybersecurity Maturity Model Certification (CMMC) ensures that contractors working with the Department of Defense meet strict cybersecurity standards. As a Registered Practitioner Organization, Linked MSP helps your organization prepare for CMMC assessments, manage and maintain requirements, and improve your security posture.</p>\n<img style=\"max-width: 180px;\" src=\"https://linkedmsp.com/wp-content/uploads/2026/01/CyberAB_RPO_Badge-300x300.png\" alt=\"CyberAB RPO Badge\" />\n<ul>\n<li>Assess current cybersecurity practices</li>\n<li>Implement required security controls</li>\n<li>Prepare documentation for audits</li>\n<li>Provide ongoing compliance support</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.acq.osd.mil/cmmc/\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at CMMC</a></p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>The Cybersecurity Maturity Model Certification (CMMC) ensures that contractors working with the Department of Defense meet strict cybersecurity standards. As a Registered Practitioner Organization, Linked MSP helps your organization prepare for CMMC assessments, manage and maintain requirements, and improve your security posture.</p>\n<img style=\"max-width: 180px;\" src=\"https://linkedmsp.com/wp-content/uploads/2026/01/CyberAB_RPO_Badge-300x300.png\" alt=\"CyberAB RPO Badge\" />\n<ul>\n<li>Assess current cybersecurity practices</li>\n<li>Implement required security controls</li>\n<li>Prepare documentation for audits</li>\n<li>Provide ongoing compliance support</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.acq.osd.mil/cmmc/\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at CMMC</a></p>"
+    }
+  },
+  {
+    "id": "2845",
+    "title": "NIST",
+    "slug": "nist",
+    "url": "/service/nist/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>The National Institute of Standards and Technology (NIST) Cybersecurity Framework provides a flexible approach to managing cybersecurity risk. Linked MSP helps you align your organization to NIST standards, from governance to recovery.</p>\n<p><img class=\"alignnone size-medium wp-image-2841\" src=\"https://linkedmsp.com/wp-content/uploads/2025/05/NIST-Graphic-300x290.webp\" alt=\"NIST Cybersecurity Framework circle showing Govern, Identify, Protect, Detect, Respond, and Recover segments\" width=\"300\" height=\"290\" /></p>\n<ul>\n<li>Identify assets and risks</li>\n<li>Develop protection strategies</li>\n<li>Implement detection and response measures</li>\n<li>Enhance recovery capabilities</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.nist.gov/cyberframework\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at NIST</a></p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>The National Institute of Standards and Technology (NIST) Cybersecurity Framework provides a flexible approach to managing cybersecurity risk. Linked MSP helps you align your organization to NIST standards, from governance to recovery.</p>\n<p><img class=\"alignnone size-medium wp-image-2841\" src=\"https://linkedmsp.com/wp-content/uploads/2025/05/NIST-Graphic-300x290.webp\" alt=\"NIST Cybersecurity Framework circle showing Govern, Identify, Protect, Detect, Respond, and Recover segments\" width=\"300\" height=\"290\" /></p>\n<ul>\n<li>Identify assets and risks</li>\n<li>Develop protection strategies</li>\n<li>Implement detection and response measures</li>\n<li>Enhance recovery capabilities</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.nist.gov/cyberframework\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at NIST</a></p>"
+    }
+  },
+  {
+    "id": "2846",
+    "title": "HIPAA",
+    "slug": "hipaa",
+    "url": "/service/hipaa/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>The Health Insurance Portability and Accountability Act (HIPAA) protects sensitive health information. Linked MSP, a HIPAA compliant organization, works with healthcare providers and their partners to secure electronic health records and maintain HIPAA compliance.</p>\n<script async defer src=\"https://www.hipaatraining.com/badge-script\"></script>\n<div class=\"hipaa-badge\" data-href=\"https://www.hipaatraining.com/badge\" data-color=\"orig\" data-type=\"3\" data-width=\"200px\" data-height=\"120px\"></div>\n<ul>\n<li>Conduct HIPAA risk assessments</li>\n<li>Implement administrative, physical, and technical safeguards</li>\n<li>Train staff on HIPAA requirements</li>\n<li>Support incident response and breach notification</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.hhs.gov/hipaa/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at HHS</a></p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>The Health Insurance Portability and Accountability Act (HIPAA) protects sensitive health information. Linked MSP, a HIPAA compliant organization, works with healthcare providers and their partners to secure electronic health records and maintain HIPAA compliance.</p>\n<script async defer src=\"https://www.hipaatraining.com/badge-script\"></script>\n<div class=\"hipaa-badge\" data-href=\"https://www.hipaatraining.com/badge\" data-color=\"orig\" data-type=\"3\" data-width=\"200px\" data-height=\"120px\"></div>\n<ul>\n<li>Conduct HIPAA risk assessments</li>\n<li>Implement administrative, physical, and technical safeguards</li>\n<li>Train staff on HIPAA requirements</li>\n<li>Support incident response and breach notification</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.hhs.gov/hipaa/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at HHS</a></p>"
+    }
+  },
+  {
+    "id": "2847",
+    "title": "PCI",
+    "slug": "pci",
+    "url": "/service/pci/",
+    "type": "service",
+    "excerpt": "",
+    "sections": [
+      {
+        "heading": "",
+        "html": "<p>The Payment Card Industry Data Security Standard (PCI DSS) secures credit card transactions and protects cardholder data. Linked MSP, a Qualified Integrator and Reseller, helps businesses achieve PCI compliance by securing networks and meeting all required standards.</p>\n<p><img style=\"max-width:150px\" src=\"https://linkedmsp.com/wp-content/uploads/2026/01/badge-qir-300x298.webp\" alt=\"PCI Qualified Integrator and Reseller (QIR)\" /></p>\n<ul>\n<li>Assess PCI compliance gaps</li>\n<li>Secure networks and payment systems</li>\n<li>Implement encryption and access controls</li>\n<li>Support compliance reporting and audits</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.pcisecuritystandards.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at PCI Security Standards Council</a></p>"
+      }
+    ],
+    "meta": {
+      "service_description": "<p>The Payment Card Industry Data Security Standard (PCI DSS) secures credit card transactions and protects cardholder data. Linked MSP, a Qualified Integrator and Reseller, helps businesses achieve PCI compliance by securing networks and meeting all required standards.</p>\n<p><img style=\"max-width:150px\" src=\"https://linkedmsp.com/wp-content/uploads/2026/01/badge-qir-300x298.webp\" alt=\"PCI Qualified Integrator and Reseller (QIR)\" /></p>\n<ul>\n<li>Assess PCI compliance gaps</li>\n<li>Secure networks and payment systems</li>\n<li>Implement encryption and access controls</li>\n<li>Support compliance reporting and audits</li>\n</ul>\n<p><a class=\"btn\" href=\"https://www.pcisecuritystandards.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Learn More at PCI Security Standards Council</a></p>"
+    }
+  }
+]

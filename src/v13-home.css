@@ -1,0 +1,51 @@
+/* V13 homepage fidelity pass from user's WordPress walkthrough. Scope: homepage content below hero. */
+.lm-home-solutions{background:#fff;padding:68px 5.3vw 75px}
+.lm-home-solutions-pretitle{text-align:center;margin:0;color:#424242;font:400 19px/1.5 'Playfair Display',Georgia,serif}
+.lm-home-solutions>.lm-section-title{margin:4px auto 72px}
+.lm-home-service-list{max-width:1460px;margin:0 auto;display:grid;gap:105px}
+.lm-home-service{display:grid;grid-template-columns:55% 45%;align-items:stretch;background:#e4e4e4;position:relative;min-height:470px;isolation:isolate;overflow:visible}
+.lm-home-service-content{padding:65px 60px 46px 66px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;position:relative;z-index:2;min-width:0}
+.lm-home-service-content h3{color:#0278b3;font-size:clamp(27px,2.25vw,36px);margin:0 0 24px;line-height:1.25}
+.lm-home-service-content h3:after{content:'';display:block;width:100px;height:2px;background:#ec5b4e;margin:13px 0 0}
+.lm-home-service-content .rich{font:400 16px/1.72 Raleway,Arial,sans-serif;max-width:680px}
+.lm-home-service-content .rich p{margin:0 0 20px}
+.lm-home-service-content .rich h2,.lm-home-service-content .rich h3,.lm-home-service-content .rich h4{font-size:clamp(21px,1.65vw,27px);color:#0278b3;margin:24px 0 14px}
+.lm-home-service-content .rich ul{padding:0;margin:12px 0 20px;list-style:none}
+.lm-home-service-content .rich li{list-style:none;position:relative;margin:0 0 9px;padding-left:27px;line-height:1.6}
+.lm-home-service-content .rich li:before{content:'';position:absolute;left:0;top:.49em;width:14px;height:16px;background:url('/assets/bullet.webp') center/contain no-repeat}
+.lm-home-service-content .rich a{color:#0278b3}
+.lm-home-service-content>.lm-btn{min-width:190px;margin-top:4px;padding:13px 22px}
+.lm-home-service-media{position:relative;min-width:0;z-index:3;align-self:stretch}
+.lm-home-service-media img{width:calc(100% + 20px);height:calc(100% + 26px);position:relative;top:-20px;left:0;max-width:none;object-fit:cover;display:block;box-shadow:0 8px 22px #0001}
+/* The live video shows the panel-image composition repeating across all service groups. */
+.lm-home-latest{background:#e4e4e4;padding:65px 5.3vw 80px}
+.lm-home-latest-inner{max-width:1350px;margin:0 auto}
+.lm-home-latest .lm-section-title{margin-bottom:40px}
+.lm-home-news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.lm-home-newsitem{background:#f4f5f6;border-bottom:3px solid #ec5b4e;padding:30px 33px 28px;min-height:170px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.lm-home-newsitem .lm-kicker{margin:0 0 16px;font-size:12px;color:#ec5b4e}
+.lm-home-newsitem h3{margin:0 0 22px;font-size:clamp(21px,1.85vw,29px);line-height:1.25}
+.lm-home-newsitem h3 a{color:#0278b3;text-decoration:none}
+.lm-home-newsitem h3 a:hover{text-decoration:underline}
+.lm-home-newsitem>a{color:#0278b3;font-size:14px}
+.lm-home-more-news{margin:0;padding:0}
+.lm-home-more-news .lm-btn{margin-top:0}
+@media(max-width:1100px){
+ .lm-home-service{grid-template-columns:52% 48%}
+ .lm-home-service-content{padding:42px 34px}
+ .lm-home-service-content .rich{font-size:15px}
+}
+@media(max-width:720px){
+ .lm-home-solutions{padding:48px 20px 65px}
+ .lm-home-solutions>.lm-section-title{margin-bottom:46px}
+ .lm-home-service-list{gap:60px}
+ .lm-home-service{display:flex;flex-direction:column;background:#e4e4e4;min-height:0;margin-right:-20px}
+ .lm-home-service-media{order:0;margin:0 0 0 24px;z-index:3}
+ .lm-home-service-media img{top:-10px;left:0;width:100%;height:auto;max-width:100%;aspect-ratio:1.4;object-fit:cover}
+ .lm-home-service-content{order:1;padding:28px 28px 35px 24px;margin:-12px 20px 0 0;z-index:2}
+ .lm-home-service-content .rich{font-size:15px}
+ .lm-home-service-content h3{font-size:28px}
+ .lm-home-latest{padding:48px 20px 65px}
+ .lm-home-news-grid{grid-template-columns:1fr;gap:17px}
+ .lm-home-newsitem{min-height:155px;padding:25px}
+}
